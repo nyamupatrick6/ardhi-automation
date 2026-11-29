@@ -1,6 +1,69 @@
 {
-  "generatedAt": "2026-11-29T02:15:39.505Z",
+  "generatedAt": "2026-11-29T10:34:41.674Z",
   "candidates": [
+    {
+      "id": "t_1224959312",
+      "title": "Shauri Moyo School Land Grabbed - the-star.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZFktUTdBeWhIcE54SDZlakpJTVVTY2FoeTZQS1NhSUp1SVJNM0RfSzE5ei0wa1NFQnV5bmZiZWl4UzNhemVjaGFFcjRPdXdlU0gtLXhZbUZmVnhSQVdRdzRVZUQ5MVdzc0p4cmZycmJ1TTViUndnZ2w2Q0FwLXZvcEJMWGxKRUVW?oc=5",
+      "pubDate": "Sun, 29 Nov 2026 03:30:00 GMT",
+      "discoveredAt": "2026-11-29T10:33:32.682Z",
+      "sourceName": "the-star.co.ke",
+      "discoveredVia": {
+        "query": "site:the-star.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "The Star Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [
+        {
+          "seriesPartId": 7,
+          "seriesPartTitle": "Public land grabs (riparian/road reserves)",
+          "matchedKeywords": [
+            "land grab"
+          ],
+          "weight": 1
+        }
+      ],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 2
+    },
+    {
+      "id": "t_415110385",
+      "title": "I was an innocent buyer of illegal Weston land - DP Ruto - the-star.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQXdxUWk1RUF6RGZfd0NvbS1qNno2MzJBU3pvU1pTUE9LN3VodjJsSU5sVExKcXFOV01GbDhpYXVRNmg5Z2h1RU9CN3pnYlNTNFZmbldWUG5nX1FsOUJFVUxzcFVFSXc5bkg4aEhiOU8zX0VaZnMyRC1QMGhCMjVyYWROeWNsMTJCQ0duMnozVWhNY05ZM1VOM0kyOEJIOFdYeEhicS1mbw?oc=5",
+      "pubDate": "Sun, 29 Nov 2026 01:19:55 GMT",
+      "discoveredAt": "2026-11-29T10:33:32.682Z",
+      "sourceName": "the-star.co.ke",
+      "discoveredVia": {
+        "query": "site:the-star.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "The Star Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_392859558",
+      "title": "I'll crush all land cartels, Farida Karoney pledges during vetting - the-star.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOajNJeXdDdnQxVjdDVmdhZ0pWbGYyUVhUQnBjbWU5T05aVVhKZnVjVndyeFdpZTJkMEVzeWp5ekZVUGhLaWh5emRuMVNDejJpbzU5Y05zcmhnTHBEamE3LWI5Nkcza2ZxS3NOYlhzY0o5bThjR1pKUF9ZVDZwbGhNUG5nT1VDR1NydzNrMVJ4RjNES2xyVGMydjI1V0taYUwwTTRzOUdPbzd2RUE0UkxLQw?oc=5",
+      "pubDate": "Sat, 28 Nov 2026 20:41:01 GMT",
+      "discoveredAt": "2026-11-29T10:33:32.682Z",
+      "sourceName": "the-star.co.ke",
+      "discoveredVia": {
+        "query": "site:the-star.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "The Star Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
     {
       "id": "t_2105119557",
       "title": "A title deed is more than a piece of paper. It is a shield against eviction, a key to opportunity and a legacy for generations. With nearly 2M titles delivered, Ruto is turning the dream of secure land ownership into reality for families across Kenya. #RutosLandAns - X",
