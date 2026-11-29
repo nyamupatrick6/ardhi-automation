@@ -1,6 +1,176 @@
 {
-  "generatedAt": "2026-11-29T10:34:41.674Z",
+  "generatedAt": "2026-11-29T18:52:18.514Z",
   "candidates": [
+    {
+      "id": "t_1049961011",
+      "title": "Govt issues 315 title deeds to resolve historical land ownership disputes in Murang’a - Kenya News Agency",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT241cjRRVkZtaThSaUl1V1AyMWZteGh1Zkc2RFFQMUt5cUNiZUVVdWFSOEpnUnp0Ui1KTFZmYWNGWDg5VDd5RG9KY1BjdDYzQlhRMWNpaTdpYUh5alNPMXp2UDlpTm80WjRoOU5mWmhGWWNCODRzeXFXNTBGUFVrRjNKSDZRWWJyMFdIQnptQk1sVWJ4dUkxYlpNZ19UQmdtOW1zNEFuNFZSNVFQOHl5djBDTQ?oc=5",
+      "pubDate": "Sun, 29 Nov 2026 14:33:46 GMT",
+      "discoveredAt": "2026-11-29T18:51:11.922Z",
+      "sourceName": "Kenya News Agency",
+      "discoveredVia": {
+        "query": "site:kenyanews.go.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Kenya News Agency",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [
+        {
+          "standaloneTitle": "You Think You Own That Land? Think Again",
+          "matchedKeywords": [
+            "land ownership dispute"
+          ],
+          "weight": 1
+        }
+      ],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 2
+    },
+    {
+      "id": "t_1745929279",
+      "title": "land dispute - the-star.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9DZFgtUDY3S0JINDNWYWZsakN4aDdXOFVtM1ViTkFGOElVNzhPa003Tjg0S2daZ0Q0QUVoTXVQc3JrdDhGOEpGeDVVdXJUNmpPRTdCdERRbVJoajg?oc=5",
+      "pubDate": "Sun, 29 Nov 2026 00:02:16 GMT",
+      "discoveredAt": "2026-11-29T18:51:05.398Z",
+      "sourceName": "the-star.co.ke",
+      "discoveredVia": {
+        "query": "site:the-star.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "The Star Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_473393183",
+      "title": "Land Fraud - the-star.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5DYzhiMFpCdUp2ZXFabGVPZkREWVFNeUI1UTd3Rm9OTkxCUy1rQTNlblpBZ09MLW9hc1pnY18zdVFjU3AwTGVNOVRFUk5DQ0ZHNC1FWF9uSlc?oc=5",
+      "pubDate": "Sun, 29 Nov 2026 01:05:53 GMT",
+      "discoveredAt": "2026-11-29T18:51:05.398Z",
+      "sourceName": "the-star.co.ke",
+      "discoveredVia": {
+        "query": "site:the-star.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "The Star Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_815028472",
+      "title": "Land security is the foundation of lasting prosperity. Nearly 2M titles delivered means more families can invest in their property, grow businesses and pass a legally protected inheritance to their children. Ruto is putting ownership at the heart of development. # - X",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zQUJLTlEtTWtaNHlPQm5mQWR3eVFteG9lT0x0Q2t2WHYtT2lsaWZpVzIyMjJHUXFkc0VxYVRoNlpWV2hCUE5FMjExcFRxNzZoTFhEY3dsanlQVE5ZZEJuY0JTdWMyb0hmYlY0N2M0X1A?oc=5",
+      "pubDate": "Sat, 28 Nov 2026 13:01:22 GMT",
+      "discoveredAt": "2026-11-29T18:51:20.907Z",
+      "sourceName": "X",
+      "discoveredVia": {
+        "query": "Kenya land (site:twitter.com OR site:x.com)",
+        "origin": "X (Twitter)",
+        "originType": "social_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_353461913",
+      "title": "From Track Measurement Trolleys to Railway Digital Twins: A New Era for Track Center Distance Analysis - Railway-News",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMF9ZRFlxQm9aWjVCd2hpemVQSm9FMEJVMUtESTJTcVhEN3MtS2ZXWmxOb2xhbzJrR1J2ZGM0a0lTdW9LamgwN3hCQU5oS2JmOWhsMTRod19Zb2NxWW9xLUplcEpGcGhxcTFqeWNJZ0tXZVVwSXNQNTdSZ2tlNVFYODdnVXFnVWNwQklwbGYtcEFpUk9sS2dYTV9MU0pkTG9GWFhLOGhyWC1YZnFlZlg2QmVyR1dhSi1FNDR2RGkyVE1ZZkhvT0E?oc=5",
+      "pubDate": "Fri, 27 Nov 2026 07:52:55 GMT",
+      "discoveredAt": "2026-11-29T18:52:14.709Z",
+      "sourceName": "Railway-News",
+      "discoveredVia": {
+        "query": "digital twin surveying",
+        "origin": "tech_watch_term",
+        "originType": "tech_watch"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_497091222",
+      "title": "Judges, communities call for safeguards in climate projects to protect land rights - The Standard",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdXZkeTZXd3VPYzF3elhlRnloZUdub0JCeU0wMG9EVHQ2V1k2c1Nra0hUWm1yU1JCdTFuYjRQYWFpai1Oc05nbUg1dTNZRjdpZkZkNWJmTDNKd3lBbkk2V2JlaXJKVmhqTzYzQ2dBQzNRanA2LW9NSFBUajkyczNDUm1Mem02c3dlRGg5UjFKU2h1a3BNMnIxSmpEanlDR1FHY28wLXRlNWtNcFEyT3pQUUtvVlBnenJicHdaSElxdW9HUVhLalBlVFlIUmpUMjhEUmNPLXNCRmgzTTFGZHBEWV9HN08xLXM?oc=5",
+      "pubDate": "Sun, 29 Nov 2026 09:35:00 GMT",
+      "discoveredAt": "2026-11-29T18:51:04.512Z",
+      "sourceName": "The Standard",
+      "discoveredVia": {
+        "query": "site:standardmedia.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Standard Digital - Land & Property",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_1073807925",
+      "title": "Ruto eyes forest land for Sh140m Malava modern market - The Standard",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTlRVRy04WnE5aWgtU09YZkFsSlFiYS1sMUo2bE16OWY5akJLakNSYzhmN0luN3V0ZnJiOTlKZmlVY1QtOU1zM0IyWUhBekRHSHZUUUxDNXdQcUhoanBOYXVUd2Zlaktud19ma2xWSzJGaHNnNldFVWVjVERhM2F0bTlRR1M3Qjd4WDZyVWMwQk1HMHk5d3FVV2ttdmZJMjhPTGpZaENwMFhiRkZwc2N6WFhR?oc=5",
+      "pubDate": "Sun, 29 Nov 2026 10:07:00 GMT",
+      "discoveredAt": "2026-11-29T18:51:04.512Z",
+      "sourceName": "The Standard",
+      "discoveredVia": {
+        "query": "site:standardmedia.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Standard Digital - Land & Property",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_1086448484",
+      "title": "Ruto Orders Clearance of Forest Land for Market Construction - Kenyans.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNlFnNC1oZHBQUXVOYkNWdHZaOE1DakZINUthY0QteFRwblFfVHQxR1pmVW1CSVdVcE9MVjVsQzNkZjhfMFhwcmJvRXVLc3BtSVIzemNqSTBLVzBWaUw0VndMUGtkc1dBVlhuSHN2a2czcE82djdFd19RZXZyYUtUZUVRZ0ZQS2JqVjJobWpUNFEwVzlTYlZiLTNESkQ4TmFBZzREZlNWMDdoQQ?oc=5",
+      "pubDate": "Sun, 29 Nov 2026 10:49:27 GMT",
+      "discoveredAt": "2026-11-29T18:51:08.002Z",
+      "sourceName": "Kenyans.co.ke",
+      "discoveredVia": {
+        "query": "site:kenyans.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Kenyans.co.ke",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_1595397523",
+      "title": "𝗚𝗼𝘃𝘁 𝗶𝘀𝘀𝘂𝗲𝘀 𝟯𝟭𝟱 𝘁𝗶𝘁𝗹𝗲 𝗱𝗲𝗲𝗱𝘀 𝘁𝗼 𝗿𝗲𝘀𝗼𝗹𝘃𝗲 𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗰𝗮𝗹 𝗹𝗮𝗻𝗱 𝗼𝘄𝗻𝗲𝗿𝘀𝗵𝗶𝗽 𝗱𝗶𝘀𝗽𝘂𝘁𝗲𝘀 𝗶𝗻 𝗠𝘂𝗿𝗮𝗻𝗴’𝗮 More than 300 families in Gatanga Constituency, Murang’a County, have received title deeds in a government initiative aimed at re - Facebook",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZHUwTG5SMTd3RUVXTWNRUFdYQVhyOGJOdFlIczBMVmhFUzM1ZkRRUDlxUllEVWlwT3FtWnZYQm8xV3RhNlp6bEl3X2drbmVvRUc2UnRoTjl5bW9pUEdhX1NsQkRITEtCX0ZqdEU4NFBIdHlCNzJfQlR3VnROSlFjSzZ3OUcxbTZUUlVpQU8taTUxU0NtQTUtNlNUN283eV9ITmRQR1RoQWduTTNkekNrUzhvYnU2cXp3VWRqQ1VDYUcyRmFHTmV3Tll4SFJUeEpLaXVweXhRYjZKY0UxNVE?oc=5",
+      "pubDate": "Sun, 29 Nov 2026 11:42:50 GMT",
+      "discoveredAt": "2026-11-29T18:51:12.839Z",
+      "sourceName": "Facebook",
+      "discoveredVia": {
+        "query": "Ministry of Lands, Public Works, Housing and Urban Development Kenya",
+        "origin": "Ministry of Lands, Public Works, Housing and Urban Development",
+        "originType": "facebook_page"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
     {
       "id": "t_1224959312",
       "title": "Shauri Moyo School Land Grabbed - the-star.co.ke",
