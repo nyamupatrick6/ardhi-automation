@@ -1,6 +1,240 @@
 {
-  "generatedAt": "2026-11-30T09:56:43.808Z",
+  "generatedAt": "2026-11-30T23:06:45.188Z",
   "candidates": [
+    {
+      "id": "t_502049350",
+      "title": "Wives for hire: Secret lovers in fraudulent sale of family land - Daily Nation",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQV9xX1RuOF9Ia2dKRWo3cG9wdl83cERocE8xdkRXYUdGbXVIMklmUTJCVE92a1FHaTRndkYwTXVpRFF5MXMtY2JSdVJBZXRGTlR0WE5razdjNXh3SWNoVkQtTmpIYzByTXBkMmdQbU5GQmM2dng2a3VYcndHZ2cxSkFad0ItNEpVNENqRnp0VTNMUlYxTUExOGEwQ1dnQ0JLcUFCc2FCNA?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 03:00:00 GMT",
+      "discoveredAt": "2026-11-30T23:05:31.705Z",
+      "sourceName": "Daily Nation",
+      "discoveredVia": {
+        "query": "site:nation.africa (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Daily Nation - Land & Property",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_2070999324",
+      "title": "BUG-000179410 for ArcGIS Online /> - Esri",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQekJpRk5jQm53X3BQRmk0VHQxeXFRdTdUVTlLQ2ZNY3RiVnlCREFxd1VNajJTaEUtWGc2TWZqTThEeXVaOGVlZFNVRmIyMWJsWWFxRE5KYm9zZWhvR0p1dV9BeUVJSFd6Ym93Y0FQUWhNaXpweW5pOEh5X2ZWZG9VSWZGNXoyRUNNeUhoQlZaTW5CQjRMZ0hTUUpCZ1V4aGFoaXBVc0VmVQ?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 10:44:57 GMT",
+      "discoveredAt": "2026-11-30T23:06:25.107Z",
+      "sourceName": "Esri",
+      "discoveredVia": {
+        "query": "site:esri.com (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "Esri",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_2064055061",
+      "title": "BUG-000188884 for ArcGIS Hub /> - Esri",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLXZPZnBDTEU0QlFBYTRQNEZIdVhfa3pqZnloUXlORkdyRDZtRlZKV2Q4ejFNTGI4aUNYVXJYYjlOU0Z5QU9Ob3E2SE1FakVJVWtZb0hOZmVTdlV6MDhIVW9YRU91T1VYOVpvTlVFTXZEb296a2o0SkNQcVQzZFlQWkRRZ0lMb3JCUEZzMnhxdHlSeXpiSDVHYmZ1NndBWlI5c2NraWtBWQ?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 10:44:57 GMT",
+      "discoveredAt": "2026-11-30T23:06:25.107Z",
+      "sourceName": "Esri",
+      "discoveredVia": {
+        "query": "site:esri.com (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "Esri",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_594737014",
+      "title": "BUG-000188804 for ArcGIS Field Maps /> - Esri",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYm1iVG0ySEsyM3hIWmNaZWozdEF5LUxFRnlvX2N1RU9ldHRBVlRZRnV2Y2RJaUg1V3p2dllXbmxiaXlHcVhqa25Lc0ZlcFBXdVZUeVNLQkZKUDRlQ3diUmo3dHplZUdlS1Z4TmswQXVHbG5SWXZIc3YyWm9HY09jTGp1cUNUSi1mTmF1S0E2RUExdXhxcUZwbkpnMkF4ZnlJNFJKc2VuUQ?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 10:44:57 GMT",
+      "discoveredAt": "2026-11-30T23:06:25.107Z",
+      "sourceName": "Esri",
+      "discoveredVia": {
+        "query": "site:esri.com (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "Esri",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_1104457958",
+      "title": "BUG-000184208 for ArcGIS Pro /> - Esri",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdy10SmtPdzM5ZWMybGVWMzc1RmFpS1V2WmJsSzdxSURUV05CelRSc3dsbkhsRkVKc0JuVXltbHNFNjZPT1dJRTlaSnJCQ3RaZngzb29Od2pWeVc1TlpBdUhYdFV3blZwbFpEN1ltQjF1cE9uMHNqNVFOSGJrVWFQNVhkckdJamdIdWZ5c24yMFFFUHZzN3RsNFVlbVpuNzdBOGRRQ19xTQ?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 10:44:58 GMT",
+      "discoveredAt": "2026-11-30T23:06:25.107Z",
+      "sourceName": "Esri",
+      "discoveredVia": {
+        "query": "site:esri.com (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "Esri",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_165135080",
+      "title": "BUG-000188487 for ArcGIS Pro /> - Esri",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNm13WDcyaDAxYkVfM0pFUUFPVFZxaXZDYU9ITFZVVUZoUmdvR2RaSkc1R3pJRHFIZ1BZX25Uem1xRk1CbnVwaWVuN1BtYWdTSHZUeGVtc19laTgyTnBsdExYZjJqRHA4dUxfRmdWTElDWDRjeFFXeHdsU2VSdTFoTVJDSFpiakQwdzhSeVpJVGs3MGhFdGZ6QWtRM3JqdFBfVlNJdjNMbw?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 10:42:57 GMT",
+      "discoveredAt": "2026-11-30T23:06:25.107Z",
+      "sourceName": "Esri",
+      "discoveredVia": {
+        "query": "site:esri.com (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "Esri",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_619853528",
+      "title": "BUG-000188459 for ArcGIS Maps SDK for JavaScript /> - Esri",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbDZSRmEzNkFqd1Ywc0NhYVNndXYxZy0yME1LanlBeV9VQ0pGV2NXUnJLVlFDU1FTT0RKSF96R1R6eGRQd2NYV0poeEhiMnVpWFNlYW5hSVhMeUV4M3BEZmRJVnBkX3RJS05nZ0laMWNxQUZpWTJtRnR6S0tQU3lhVmJuUjJsWUtqR183V1p2SUNqUTNqdGl0SVpKNXRRdWE5ajdIazdR?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 10:44:57 GMT",
+      "discoveredAt": "2026-11-30T23:06:25.107Z",
+      "sourceName": "Esri",
+      "discoveredVia": {
+        "query": "site:esri.com (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "Esri",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_1672635257",
+      "title": "land case - the-star.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ZM3BtcWFGNFluU3Bta0s3LWJsMDFIUWlVZE4xS0kyQkwwb3VJMURGQnZvaFZpMXZwOE9TdGpPMXhrRUlUekNpUWVkWEJ1TGs2Yl9pTDliTQ?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 12:46:40 GMT",
+      "discoveredAt": "2026-11-30T23:05:33.351Z",
+      "sourceName": "the-star.co.ke",
+      "discoveredVia": {
+        "query": "site:the-star.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "The Star Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_1284160132",
+      "title": "KWS wins Sh440 million Tsavo lodge eviction row - Business Daily",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOS1RSYlBHOVNPWkJoNnNuNVpySFcyRlRiQkwta19SU1YxdjMxalFseURlS2RpMk5KVU4tR1VYblNLTXUtSk1FNnZsdFgwcmZRS3lUQWY3TTJQYXlzbUJvQTRCQ19QUDROQmo0U3BHRGRJMjBUWTgwd3RjeUdaaGtmdThtY3Q3WHVyMUEtaHB4eFg4YzVfQVBMWWRBN0RLeFIzcUNiUw?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 15:00:00 GMT",
+      "discoveredAt": "2026-11-30T23:05:35.162Z",
+      "sourceName": "Business Daily",
+      "discoveredVia": {
+        "query": "site:businessdailyafrica.com (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Business Daily Africa",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_462100264",
+      "title": "KPA to pay Ugandan firm Sh162m for land after court loss - Business Daily",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQnlhX2ZjWFJVZDdDWFhNcWxVWjg1VUlKeGtqN0tsd0NaQkJCVEpnQnE3aVVuMWRDWUYwaWwyU1RBbGNJVWY1aXFuVjh3dG52anpibVJIdXpoaEltNS1PSjlvNWttTEd0aEtsdVFoc0ZjSXpnaUVSRS1CWEliTUVieEVPMUNIUlZXXzZVR1VqSzlfTnpWZlpxMjY3WW0xdjFVRlZWS2Z4NkJFR25sQmFWdlF2ZFBsUzdpdW1uOHl4WUw?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 12:00:00 GMT",
+      "discoveredAt": "2026-11-30T23:05:35.162Z",
+      "sourceName": "Business Daily",
+      "discoveredVia": {
+        "query": "site:businessdailyafrica.com (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Business Daily Africa",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_1519706262",
+      "title": "How Britons made Sh1.8n profit in Centum Vipingo land deal - Business Daily",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUS1DZWxKbkxKMUQ0azItQXJBOXVVMUY0SDhhek1iYVJqem1MNjlfU2ExYlMyOVdMUzYyaGt2dnF1NjZvN2xwSExGaXk1WjVMb3lSRmpiMGJKMEQwSXF1QUZmUHdJeXliaWl3Z3F1MndjR3pSTEJEclk5R1A2WTZvN3NHNzh0VkxyUzVzRFR2RHNZblVHNGdQcDUzNDg4NEMyUHlMX3FRQWFfelpNZlUtXzFUVUs3UzdmWUZQX2d4VTQ?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 13:00:00 GMT",
+      "discoveredAt": "2026-11-30T23:05:35.162Z",
+      "sourceName": "Business Daily",
+      "discoveredVia": {
+        "query": "site:businessdailyafrica.com (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Business Daily Africa",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_1685100219",
+      "title": "Displacement Looms as Govt Plans to Acquire Land for New AP Training Campus - Kenyans.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQkUxdy1SZWhua0NZaERsUXBPVHNPSXlnOGh2dUtFcjZkb3F0RVQ3d192QVVRaUt5b1ZVaXlaWHg5RmxsdUpPSzZ4VWtzb3ZxTkhCU2NBdUtxMVBrc3dNcklBdmdWYTV6cVZuSmZGRWlSYVVqSThqUVRqQjNLR0FMNmhJNnBCaGkwaUpQNE1qWUZLU0x2R3BVanhudE5RVVZiRVg1bw?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 12:17:00 GMT",
+      "discoveredAt": "2026-11-30T23:05:36.019Z",
+      "sourceName": "Kenyans.co.ke",
+      "discoveredVia": {
+        "query": "site:kenyans.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Kenyans.co.ke",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_1830618248",
+      "title": "Well-Wishers Buy Land, Build 3-Bedroom House for Family of Young Woman Found Distressed at KU Gate - Tuko News",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTDBlMXoxYWlsN0VsRXVWakJDMXhpQ2tGRV9xZ1FYRkhmM1dGUlo2MHhPMXBtVmJqd0h6WUF6aGhxRkZVNTJpNFlwN2hQNEZwN3BONmozYlRrd2MwOHd5SGI4dGFYTFN0enp3LTVEZXpJVWNLWHRGeUFIOXZPLWRtY0pnUjNGQ0J3QVlRS0ltdTFBZXNIamx1cGpLWnZVeEI5R3NCeTBiTnk0a2R4ZTdxdGhqOUNMRGlRcFF4SFNOeWNmX0w2?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 13:46:10 GMT",
+      "discoveredAt": "2026-11-30T23:05:36.880Z",
+      "sourceName": "Tuko News",
+      "discoveredVia": {
+        "query": "site:tuko.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Tuko Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
     {
       "id": "t_2069551459",
       "title": "Court halts Malindi airport compensation process until land tribunal is constituted - The Eastleigh Voice",
