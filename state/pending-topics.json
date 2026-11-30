@@ -1,6 +1,60 @@
 {
-  "generatedAt": "2026-11-29T18:52:18.514Z",
+  "generatedAt": "2026-11-30T01:03:50.969Z",
   "candidates": [
+    {
+      "id": "t_671589528",
+      "title": "Kenyatta family sued over land - www.the-star.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVkRzeWtOOEpmemtPOWYzMHltM1NmVldaallEZW9HRXBweTN4OGh3RkMzbU9pcHd5NFZHbjdBSmZzdG1MbkRINkRzS0hDM3V6cUVLTlJMOFgxaGdWbkozUlpVYWdhRHVTU2MwV2hoV2pHMC1JYlRZbm5xSVFOVDc4YzEwb3N5d1U?oc=5",
+      "pubDate": "Sun, 29 Nov 2026 00:17:30 GMT",
+      "discoveredAt": "2026-11-30T01:02:39.118Z",
+      "sourceName": "www.the-star.co.ke",
+      "discoveredVia": {
+        "query": "site:the-star.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "The Star Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_915821423",
+      "title": "CS Matiang'i resolves land feuds in months - the-star.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeDVFazRteG1RSFh6TDdlQTIxSnlkZ3hUZFVMYlVNM0F5ZWxvQzVRTS0xMUVCTW80ck82N3dUWGRUNkxQV1ZYSEdVZXp1Rm9KX3Naazl5cy1jdHVzeThJRWdyUDlnbF8xeDJlUllmTkZDbEFXanVTYzM3THgzaEZtalhGQ09fQ2h4d0wxZ1N2ZkJtc3lpUkE?oc=5",
+      "pubDate": "Sat, 28 Nov 2026 01:28:58 GMT",
+      "discoveredAt": "2026-11-30T01:02:39.119Z",
+      "sourceName": "the-star.co.ke",
+      "discoveredVia": {
+        "query": "site:the-star.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "The Star Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_2133435083",
+      "title": "𝗚𝗼𝘃𝘁 𝗶𝘀𝘀𝘂𝗲𝘀 𝟯𝟭𝟱 𝘁𝗶𝘁𝗹𝗲 𝗱𝗲𝗲𝗱𝘀 𝘁𝗼 𝗿𝗲𝘀𝗼𝗹𝘃𝗲 𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗰𝗮𝗹 𝗹𝗮𝗻𝗱 𝗼𝘄𝗻𝗲𝗿𝘀𝗵𝗶𝗽 𝗱𝗶𝘀𝗽𝘂𝘁𝗲𝘀 𝗶𝗻 𝗠𝘂𝗿𝗮𝗻𝗴’𝗮 More than 300 families in Gatanga Constituency, Murang’a County, have received title deeds in a government initiative aimed at re - Facebook",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZWg2OTdXbV8yYmQ0VnJEU0plUjF5QWVXbG1acERObjdQWTYyclppUEN6NHN2TVBURDRvOFFrNE5oczVzS0p5ZkxjZWFtVjVlSl9Nc1gtaFR1Ui1qdTZralVoeUs4V2N6WVNOcjBmQ2lNQU1pT1J5WUNPVzV0d1N0Y3NIazNHbEtSSG1vbm0ycmlEcmtncXlJekpHOW52SnA2UUZIMUpZR1prVHF4azBMVkVUOFZQY1dQUk5BMmhzSDF1TWQzelBrMFBULXUyUlE4eDRPZ2IxVHpPc2tkT18w?oc=5",
+      "pubDate": "Sun, 29 Nov 2026 11:42:50 GMT",
+      "discoveredAt": "2026-11-30T01:02:46.603Z",
+      "sourceName": "Facebook",
+      "discoveredVia": {
+        "query": "Ministry of Lands, Public Works, Housing and Urban Development Kenya",
+        "origin": "Ministry of Lands, Public Works, Housing and Urban Development",
+        "originType": "facebook_page"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
     {
       "id": "t_1049961011",
       "title": "Govt issues 315 title deeds to resolve historical land ownership disputes in Murang’a - Kenya News Agency",
