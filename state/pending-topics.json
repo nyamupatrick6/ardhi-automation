@@ -1,6 +1,78 @@
 {
-  "generatedAt": "2026-11-30T01:03:50.969Z",
+  "generatedAt": "2026-11-30T09:56:43.808Z",
   "candidates": [
+    {
+      "id": "t_2069551459",
+      "title": "Court halts Malindi airport compensation process until land tribunal is constituted - The Eastleigh Voice",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPLVhLcmgzS3NnaVI3SURualRrMkp4YmdwdTNrWGVrMTdVM09zN1ZJR3J6eE41YmdlM3gzQUVVbW1hTFZSNHRwVVBHTmNfTlBNYkFOSmZSZm1QVE1DRzdHalJrM094TGtHRE5kUEZxTHh2aXBqNGFJdWZwZWFGTWZBbW5WckdfUWZHRlB4RV9xUnNMeFVEUkFyRXhNQ2xkeTV1RTcwX0NyYU5IdTFMODhlTlZJQmZ5QlJqY0p2Rmk4TzJ1Ynk5Q2VjaFJ5dw?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 07:00:36 GMT",
+      "discoveredAt": "2026-11-30T09:55:24.464Z",
+      "sourceName": "The Eastleigh Voice",
+      "discoveredVia": {
+        "query": "National Land Commission (NLC) Kenya",
+        "origin": "National Land Commission (NLC)",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_1623583515",
+      "title": "land fraud - the-star.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAyLUxpY0t2ZXJiRVFpU2oweUxsa1dLUF8tR2NuVmY4dlhuUHczR3pNWWZaeHJVN3NMUE9yamJvSmJ4UnFBZ2JhM2pTbGZPMWRVck1wdnFKQmw?oc=5",
+      "pubDate": "Sun, 29 Nov 2026 16:54:52 GMT",
+      "discoveredAt": "2026-11-30T09:55:30.797Z",
+      "sourceName": "the-star.co.ke",
+      "discoveredVia": {
+        "query": "site:the-star.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "The Star Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_1630386441",
+      "title": "Ruto Orders Clearance of Forest Land for Market Construction https://t.co/V6xriy2wZg - X",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBudGZfUDRUXzFSYjNXWFF0Y3NPWlJOQUdOOElINjV2RE84WVJFVTdtN19qaDllV0EzNFBYR2hFZjh6eGJrUkltd3d4bEF6S0o3dTk0SERsd3I2TEd4?oc=5",
+      "pubDate": "Sun, 29 Nov 2026 10:51:36 GMT",
+      "discoveredAt": "2026-11-30T09:55:46.417Z",
+      "sourceName": "X",
+      "discoveredVia": {
+        "query": "Kenya land (site:twitter.com OR site:x.com)",
+        "origin": "X (Twitter)",
+        "originType": "social_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_1336812754",
+      "title": "| Land & Property Diary | 29NOV 2026 [Part 1] - YouTube",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlalB0YXRCN1hjalBkUml6Z2NQckg2dnc1RjV3Z0ZJWHRZTkxvVEVhRkVwMmxabzVUUWNvdm1NQzNCTkkwVjdyVkV6aFRFTlNTYjB0UVJn?oc=5",
+      "pubDate": "Sun, 29 Nov 2026 15:36:43 GMT",
+      "discoveredAt": "2026-11-30T09:55:47.313Z",
+      "sourceName": "YouTube",
+      "discoveredVia": {
+        "query": "Kenya land site:youtube.com",
+        "origin": "YouTube",
+        "originType": "social_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
     {
       "id": "t_671589528",
       "title": "Kenyatta family sued over land - www.the-star.co.ke",
