@@ -1,6 +1,132 @@
 {
-  "generatedAt": "2026-11-30T23:06:45.188Z",
+  "generatedAt": "2026-12-01T11:55:08.620Z",
   "candidates": [
+    {
+      "id": "t_1176269055",
+      "title": "Land Fraud Investigations Unit - the-star.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5NSjNBQ3lFSnY0NTMzTUVDU08zMkM2LVB1MUh6eEtJMDBXZ1U5a2pEalJNUlk0UVdIQi1SbUx1RVBaTTN0S0lFaUpFRXdlc294QmZmc3hBMFNsb2pXWUdobE14Q0VFalk1SkU1SVFHakwzYWdSM2NyaQ?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 02:18:57 GMT",
+      "discoveredAt": "2026-12-01T11:53:54.701Z",
+      "sourceName": "the-star.co.ke",
+      "discoveredVia": {
+        "query": "site:the-star.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "The Star Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_1055872481",
+      "title": "FROM LAND DISPUTES TO MENTAL WELLNESS: OUR VIHIGA FM TAKEOVER. 📻🤝 Our Vihiga office hit the Vihiga FM airwaves with a promise of a better future by promoting mental wellness through substance avoidance. We joined Shinda Youth Foundatio - X",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9CWDhzSERUemkwdGg4U3pDSVNoTTRLWU1SRDRyeXNRU3RhTHFXQTFWbjZIdjh1SFRSY2pkOVdKWUh3S2hpbkhUeENaVjZ0aGd0QUxvekxxeW1OSjZoTUdWOGJR?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 05:10:29 GMT",
+      "discoveredAt": "2026-12-01T11:54:09.795Z",
+      "sourceName": "X",
+      "discoveredVia": {
+        "query": "Kenya land (site:twitter.com OR site:x.com)",
+        "origin": "X (Twitter)",
+        "originType": "social_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_2045275684",
+      "title": "ArcGIS Server 12.1 Mosaic Dataset with Source Data in Cloud Storage Publishing Patch - Esri",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPN1ZvOV9oVnM3M0lKVGNJUWdscVdkRE1Ub1BMNTFkTGJWc2hVY2V4TVFLZmtJbTFIU0VUZDhVejN3dUpKUUN1eXFRUHQwQ0FITnIxN1MzSENsdHZhcTlWa1RtbWpXczM3ZXFOXzBHWEVtcW9RdEhNT084dklzQ0ktQ0FzV1pGNG14ZFAtVW96amExdWJfM1hfRnBWUy1wOEpXMFNsaEF2X3VjNGFoRDBEQ2ZOOTF0Rmt2T2Q1ckM4UkdKenNzdWVOYnVjcnNnVDh5UGc?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 03:46:43 GMT",
+      "discoveredAt": "2026-12-01T11:54:47.158Z",
+      "sourceName": "Esri",
+      "discoveredVia": {
+        "query": "site:esri.com (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "Esri",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_1527649911",
+      "title": "Learn Essential Skills for Imagery in ArcGIS Online - Esri",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMEY4Si1ydHlxUkFTa2FkNHRfM0Y0VUxxa0R1TnFpS1l0MWFhOG56ZHN5cUlTVVRaa01QdVhGclZPWENjWFgtYmw1U2J4YVNTOTFncG5YMmdBeTQ1VlR5dmNqaU50LUsyeDYxRlp2MEpESEo4X2NHVkU4aXoxMmQtVjNBX2o0RjZ5TW12cE5ldmZsMXM0QjZhZlhnNGZIWVE2NlEzcDRwWnBEWnNfT1RKU202aWtOdw?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 08:46:38 GMT",
+      "discoveredAt": "2026-12-01T11:54:47.158Z",
+      "sourceName": "Esri",
+      "discoveredVia": {
+        "query": "site:esri.com (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "Esri",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_1494834912",
+      "title": "Awards for leading lights of the geospatial community - Spatial Source",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRGl2Z2J0d051cWdQSnltQkwxVk5qUGVpZUxNLWxFVjRVbG9POWpEQzhaODJzYjNhV1NBdEhvUF9RRV9RLTZWel9RQTNNaXNrYlZrSGp1Y2xBMXRacFRBSXU2b2JGQUlwWmc1T1h4VWJUWkxCQm5OYi1idDhnNjRyMGktWS1OM2tOb3JnSmtjMHY?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 03:44:39 GMT",
+      "discoveredAt": "2026-12-01T11:54:54.047Z",
+      "sourceName": "Spatial Source",
+      "discoveredVia": {
+        "query": "Spatial Source",
+        "origin": "Spatial Source",
+        "originType": "tech_publication"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_1678588755",
+      "title": "Mombasa welcomes luxury yacht as Kenya targets growth in cruise tourism - Kenya News Agency",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVHFFRURPdVkyLW1Sd0x0TVBhOEhfM3dESk9qVjRHcFBlVENPalI2Qm5NcGZCRm0zcmI4VzRaYXZoM25Pc2ltRWt6a3ZjQ2Y5Z2U4ZWhTYThoN0hNN0hhVTR1VURydTVHTE1PVzlqOVowZW1HalFOV25uZXk2Y2ZHaWZvQ1E4VlZOaGRGWmE2ZXZpcUxnaElZZnZVWFVXek45bWc?oc=5",
+      "pubDate": "Sun, 29 Nov 2026 14:40:24 GMT",
+      "discoveredAt": "2026-12-01T11:54:01.321Z",
+      "sourceName": "Kenya News Agency",
+      "discoveredVia": {
+        "query": "site:kenyanews.go.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Kenya News Agency",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_387358151",
+      "title": "Investors are expanding free roads using government land,but Kenyans will now pay tolls-Ndindi Nyoro - YouTube",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tZGNMUkthNU5xaDBrbFlZV1RiZElwNE52N3ZzX3k2WWYzMDZhYzR5OTU3RndqOHYzWTJ0aU5qS1FBWDhfMEFtNm5ubmNuRVQwV1dnRERB?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 07:19:00 GMT",
+      "discoveredAt": "2026-12-01T11:54:11.596Z",
+      "sourceName": "YouTube",
+      "discoveredVia": {
+        "query": "Kenya land site:youtube.com",
+        "origin": "YouTube",
+        "originType": "social_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
     {
       "id": "t_502049350",
       "title": "Wives for hire: Secret lovers in fraudulent sale of family land - Daily Nation",
