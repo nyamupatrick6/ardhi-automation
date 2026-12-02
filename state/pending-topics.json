@@ -1,6 +1,186 @@
 {
-  "generatedAt": "2026-12-01T11:55:08.620Z",
+  "generatedAt": "2026-12-02T10:02:27.804Z",
   "candidates": [
+    {
+      "id": "t_367712893",
+      "title": "Court halts Malindi airport compensation process until land tribunal is constituted - The Eastleigh Voice",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOanZOd1RZNTNIWHFRR0d3LVJfNWtPMXNBZjlhaWhJbGo0dC1sUFVDZ3NDR1VQMFQ4WHQxeHlKNERTdzZkZWpZdWpOdUI2ZE84aXJjMFRlemcwZ1RxYmVwMVBia09tTGIzdmg5cUVKckxRbnZuX21xM0tCcTZFYnUyZGh0V1p0Q2VLLWx5N3pKa3NQM0haR0RJVEdnc1ljLVJSdDgwekYtVFFpWThwRUR3cXk2WUM1djFwVWUzTW1weWFrZzRyY1RILW9qX1hPRjhWZ1A1YUpNUE5GTWlVUFZLbF9B?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 14:55:25 GMT",
+      "discoveredAt": "2026-12-02T10:01:11.575Z",
+      "sourceName": "The Eastleigh Voice",
+      "discoveredVia": {
+        "query": "National Land Commission (NLC) Kenya",
+        "origin": "National Land Commission (NLC)",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_841425083",
+      "title": "Revealing Hidden Patterns in Imagery with Convolution in ArcGIS GeoAnalytics Engine 2.2 - Esri",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPbEgtUjdJclBBNk1PcEswdzVUOF85TWE4S1dpSDNaZVZRS3FOTlphWGRCTHVmTmRyMG0yNzBXQy1NRl91T0hzZjBJaXAyQ2lPZjRSOGNlcWdCSlZISm16TzAzdkxWRzQxaEFBak5vUlQza2JIWDJDaF9yTldKZVVwX1ZtQktIMmZ5QUx2MGlqenB0RnJpc0hocjcxSXAtb3JGUS11ekpjb0hpSERjLUttY3VuQk9XXzFTUjVSVElyV216c1NMQUd1dGNJTkFFMncyVUlEODJDczZpV0ZwNUdmU3I2bDBjRElMc3BUV2tHbzQ?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 00:00:53 GMT",
+      "discoveredAt": "2026-12-02T10:02:08.609Z",
+      "sourceName": "Esri",
+      "discoveredVia": {
+        "query": "site:esri.com (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "Esri",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_598776465",
+      "title": "Basilica of Vitruvius to be preserved as a digital twin - GIM International",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZGRRNjdzZ2xjSThZcGtEcm4xd2JyX3R1SThqLVRpZ21nR210QWhadFNKSHVXR2d6ZjY1dHRTSmtKMHd2TWY0VlVJenNBRVFSU1BmLVluMjg4Y2JJelhkUUkyRG5vYzVvV0M0ZllKQ3dObUhKYmZ1LVRJWEMzcFNaM3cxdTY4MmZETEtCUE5ab2VBVk81YV9NYXlR?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 08:06:57 GMT",
+      "discoveredAt": "2026-12-02T10:02:10.246Z",
+      "sourceName": "GIM International",
+      "discoveredVia": {
+        "query": "GIM International",
+        "origin": "GIM International",
+        "originType": "tech_publication"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_1971047563",
+      "title": "Esri and NVIDIA bring geospatial reasoning to EO satellites - GIM International",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaHJlbVAwNEFFazl5cGFndHNKRG5HZFFad20wSWZyemlpZlp3VWZjelBTdDdYQVlHVDhaaEYxTURPcmlTMDBRaDVscGpWbzJLN2prRTdVQzNxUUhvZFJJRzNVRHhZRWZqVFZLdjFrMjAxUjJad01DYkVEbFZ0bHpZUVFQbXpwMVRCRFRweEVWUk8wb1BQWmlJdjZUZ1ZCTTA?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 09:56:38 GMT",
+      "discoveredAt": "2026-12-02T10:02:10.246Z",
+      "sourceName": "GIM International",
+      "discoveredVia": {
+        "query": "GIM International",
+        "origin": "GIM International",
+        "originType": "tech_publication"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_1546283289",
+      "title": "'Mathe wa Ngara' loses cars, several land parcels to State - Daily Nation",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRlV2X0NwZ3RXTUtVMER1TUNqU05jRjJwU1l0VGNTbnAxWmZ2N3RTUUROQzExQk1MdTNhRnVQRmR1WHVLbEJtLTItdm91amlWb1kzUDhFN1g1ZjMxWHZfZ1ZxT1hIMjcxX2xYSG1ieWdLQ05VckhQeUd3S0ppQUJxYWl0OW8tdUlySnRkZGFpZ2h6am9TNWYwZTZrMi1mZw?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 16:15:40 GMT",
+      "discoveredAt": "2026-12-02T10:01:15.725Z",
+      "sourceName": "Daily Nation",
+      "discoveredVia": {
+        "query": "site:nation.africa (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Daily Nation - Land & Property",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_334034649",
+      "title": "Why Karen's Sh8 billion land tussle is headed to Supreme Court - farmers.standardmedia.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNazRnemJheG1kVXpta256bEU5dldhQTFqd3p5ME83eENNcFJFcnFpdlNMTHpLd0JWd2VpU3pTTTJtTC1WNnEzVFFyS0JyMzRZcUJOY0hTcl9YbFZKSlhTMXF6bmt5SDluaEd0bG5nYXFLNUhJZG5ZUUVhRHZ5NFhoVVFGdFpSdXJ3eVB5ZFRyQTF3ZXJaNVdaWmYwRUJkTTBTeUUtVjhmaUR2cDNLU3RWXzB4QUhwN3Y1SFp5YUZxLWF0NlotbzVSQTZOdUs1ODh6TWhyRGZLSlJhdUE?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 20:59:33 GMT",
+      "discoveredAt": "2026-12-02T10:01:16.751Z",
+      "sourceName": "farmers.standardmedia.co.ke",
+      "discoveredVia": {
+        "query": "site:standardmedia.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Standard Digital - Land & Property",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_2133975056",
+      "title": "Rose Mbithe collapses in dock as Sh1.5bn land feud murder case unfolds - The Star, Kenya",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ3hhVDNLZkhnZTlsc3JOMk9vTDlqRFBHMGZXUWtqTEVJczNkdno5Q19vVThBZnM4eXhjbzhUdERPeHo5Y01XX0c2d3ZzMzVuOFlNYndxYVNpQWlRZnA0aTRyQVhxSVh4bjBHdmw4T3JHZ1lKU2NwRTN5c3dTUDc0dEJmQTliNEVnOGlpWEtQOU1HMGNsbzduQzRacWZyVEkxWHBkWmZSNlpNVGVQcVo4R2d3?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 15:23:00 GMT",
+      "discoveredAt": "2026-12-02T10:01:17.598Z",
+      "sourceName": "The Star, Kenya",
+      "discoveredVia": {
+        "query": "site:the-star.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "The Star Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_1185034420",
+      "title": "eviction - the-star.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB0NXl3LW9iekJ2MVZ0cWpGVkE5ODlpd1o3TEpKd0tQUlJJQU94WUZPZk9RSGJ5eWJTYm9jczl1WUhXTGxaWUc0TEtCYWQ4bEc2UmFz?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 15:33:58 GMT",
+      "discoveredAt": "2026-12-02T10:01:17.598Z",
+      "sourceName": "the-star.co.ke",
+      "discoveredVia": {
+        "query": "site:the-star.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "The Star Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_1897274229",
+      "title": "Full List of Petroleum Tankers, Cars, Other Ships Set to Land in Kenya Within 14 Days - Tuko News",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQN2lXb1NZSW4yMlJtX1lZbkdwYlNaZVRlODRhUk9rYlFkZ2FyQXZpdHg3X0ViR1NUS3l6UDlZalp3dGNFbTgzX0hmdlQxNzlrTmpONFNIRWVjSXlONzJCN2xLSUt0QWktWDdJVVRIc1hFb2Y1ZG9FQUFGamNQLUJCN3g3NXd2VHFyZTJzRkdMdVFtSG9QYjJhLXhfNW1uZWMyV1hIbnFMc1ZWZXZRTFF1aGc3dnZ5UQ?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 06:17:31 GMT",
+      "discoveredAt": "2026-12-02T10:01:21.014Z",
+      "sourceName": "Tuko News",
+      "discoveredVia": {
+        "query": "site:tuko.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Tuko Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_836334578",
+      "title": "Only 64 Communities Register Land as Kenya's Community Land Process Drags - YouTube",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UZ2VPbTFMMFJtQ0V4UGZLbmdXaVpQNmF3ZC1GMkx5LVhmMkdZb0FiV0tqOGp1MFJZU0hmQWRQNGpfV1hodUpmSE83cHNPNmlVcHVrZ2tn?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 10:25:51 GMT",
+      "discoveredAt": "2026-12-02T10:01:34.560Z",
+      "sourceName": "YouTube",
+      "discoveredVia": {
+        "query": "Kenya land site:youtube.com",
+        "origin": "YouTube",
+        "originType": "social_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
     {
       "id": "t_1176269055",
       "title": "Land Fraud Investigations Unit - the-star.co.ke",
