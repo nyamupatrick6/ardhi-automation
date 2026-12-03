@@ -1,6 +1,150 @@
 {
-  "generatedAt": "2026-12-02T10:02:27.804Z",
+  "generatedAt": "2026-12-03T12:41:23.057Z",
   "candidates": [
+    {
+      "id": "t_1713127015",
+      "title": "Nairobi land dispute - the-star.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1CQ01VYUZJTlNCZlJsck51dzM3U3pyckVpSElWV01zZ3I4bEgxajBmbnZvRlhqVDhueDYtOFFkVEtldzJwaEpUZXhaTmxkM0Fab3JsSmFIbjZpY1pCdE92Wm5HVUpBWWU1?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 02:00:00 GMT",
+      "discoveredAt": "2026-12-03T12:40:07.190Z",
+      "sourceName": "the-star.co.ke",
+      "discoveredVia": {
+        "query": "site:the-star.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "The Star Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_759683203",
+      "title": "ArcGIS Location Services: Our Year in Releases - Esri",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM3Jqam9PMDlFNGZDMjZYTERwaUZBWFNXNEZ5NTV1VVJXRWwwLXg0RXhpd2t0Z24yVGdkUU5RYUdwazc1QmNQZUJmTGhPR3lQMVJjdU5sOVhGWUFtcXRmdDQ1WlZFcjREd1BVRTJGbTVONlVCWmE3aHJfeElnWkRBTzh4bUZaOGpjZ1BIQjlCeW5OM1BybVhETDZxRUFVeHF0bGs3eEZJUWNDUQ?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 22:21:31 GMT",
+      "discoveredAt": "2026-12-03T12:41:02.164Z",
+      "sourceName": "Esri",
+      "discoveredVia": {
+        "query": "site:esri.com (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "Esri",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_234450948",
+      "title": "C++ Software Developer II - ModelBuilder, ArcGIS Pro - Esri",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GNGNERmVUREdwRU9pQjZBbDlfc1VsS2ZUdlFqYzNtMUxfcnZJREJWRG1MVm5yOU8zZXdQOExCV1h0d3ZmOTJOaFpwVmVhNWhEc2hST1I4dTYwdkU0bkVVWHo5UThjcXdO?oc=5",
+      "pubDate": "Thu, 03 Dec 2026 12:11:49 GMT",
+      "discoveredAt": "2026-12-03T12:41:02.164Z",
+      "sourceName": "Esri",
+      "discoveredVia": {
+        "query": "site:esri.com (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "Esri",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_197143323",
+      "title": "'Mathe wa Ngara' loses cars, several land parcels to State - Daily Nation",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNWVUaUcyY241R0dVb3d1bnE4Z3FKa3EzcTZ0YXEwMUpuY2VPQkRUZElzT2VtY1A0cWpEWlA5OU12SzhkOUlkTzlFLWVMWjZvckxKWk14MVNkdTVxbDlHVHZCSTZVQUpRVjZNQV9rMEgxMnhBWnRDYlJhb21PamY3S09MdFRPaF9tWENSYnZKSnYtSzZIWHUzWVhQYlAtMUk?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 15:46:24 GMT",
+      "discoveredAt": "2026-12-03T12:40:05.261Z",
+      "sourceName": "Daily Nation",
+      "discoveredVia": {
+        "query": "site:nation.africa (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Daily Nation - Land & Property",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_8234979",
+      "title": "Whoever advised Ruto to order eviction of foreigners wronged him - test.standardmedia.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOODhabUxRWE9EUUMzQWo3SXp3TFRoNkhPNnA2a0VpSXgzMElKTG1DTEVUNEtQWnhOMW5uWXVDclNoRVRzY05vdm10a1pwZXd2TGRhTnFCLWhfeFBaM0RXU2RULTVWU1RqRDlCU250VXAzaTlZUXJDNXBKSWFqc2tPeFhTN2p6YlRpQkoyV1ZmZkQ2Rlp0MlJHX1FhQU42bExCT3BuNUpCVGFYak0taGVhQlNzUE5BWXB6YmIyNkM4U1FpbkpaVkpOd2p6RnVfQQ?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 11:17:02 GMT",
+      "discoveredAt": "2026-12-03T12:40:06.278Z",
+      "sourceName": "test.standardmedia.co.ke",
+      "discoveredVia": {
+        "query": "site:standardmedia.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Standard Digital - Land & Property",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_1699777318",
+      "title": "Public spaces are not wastelands: Why Kenya must reform its public land regime - The Star, Kenya",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSHVHRWMzNWFLS1dFZDN3aFM2YmNhM1hFUTB4SWpoRXlCMTdrNGpFcXZWS2N0NEJIRXo5YThnSlRENGZoTTdsQ3UxcHlJN1hRUUtLRGktQnRDNUhQV1FqdFAtNC00bGd5NnpvRFFLMWg3Y2l6VGktZ0RRUk9tQ0hTV09kTkJVUkpsOE55cUlXeTBLZjdDT3ozTFZNYy12NkxrdDlR?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 13:00:00 GMT",
+      "discoveredAt": "2026-12-03T12:40:07.190Z",
+      "sourceName": "The Star, Kenya",
+      "discoveredVia": {
+        "query": "site:the-star.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "The Star Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_1987967539",
+      "title": "Judiciary gives Kenyans until January 15 to claim cash bail, titles and logbooks - The Eastleigh Voice",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQd0xXdHU4alBRMkh4MEFjdl9NcEZ4WU1qcWlWLS1uUENTdHVEUnRsSlZtbW9KM1dNRElmSDE2WkNiY0dVeUdvQ21hdXBfLUFEQlNBM3hieTA1ZVhnaU5RUjlXMlZZcTRGRkNXVE8xN2VZd3VqeEtvR0tWcFFjMkNlWnc2WWpfeENtSmdqY2JVMk90QUZBU0NYNi1EeTk5LVhKUXN3Ty1ya0hLNWlsTHVyWW13bEQ2RlB4VXdQLQ?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 17:30:41 GMT",
+      "discoveredAt": "2026-12-03T12:40:23.612Z",
+      "sourceName": "The Eastleigh Voice",
+      "discoveredVia": {
+        "query": "Kenya Judiciary Kenya",
+        "origin": "Kenya Judiciary",
+        "originType": "facebook_page"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_232352453",
+      "title": "Moti Kaplan: Singapore builds high-rise buildings because land is limited. Kenya, however, has vast land and should explore urban planning solutions that reflect its unique realities. Host: @tharealsolo Producer: Super Producer MH #Spicefm #Spicedrive - X",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9DUUltclR5S2FuUm1TWjE2Q25RWlhwaXJkVmJ2S2ZIcUhjTG1OWDB3aFpIYVQ4dnJtWXFFT2JfcHVsZndwVS1wVnUwLVdlc3M5NDN5NDI5Zk9yZWZqMmwzTkJiRElHemh1ckE?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 13:53:16 GMT",
+      "discoveredAt": "2026-12-03T12:40:24.524Z",
+      "sourceName": "X",
+      "discoveredVia": {
+        "query": "Kenya land (site:twitter.com OR site:x.com)",
+        "origin": "X (Twitter)",
+        "originType": "social_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
     {
       "id": "t_367712893",
       "title": "Court halts Malindi airport compensation process until land tribunal is constituted - The Eastleigh Voice",
