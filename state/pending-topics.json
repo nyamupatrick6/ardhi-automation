@@ -1,6 +1,78 @@
 {
-  "generatedAt": "2026-12-04T17:05:13.207Z",
+  "generatedAt": "2026-12-04T23:58:14.976Z",
   "candidates": [
+    {
+      "id": "t_5935737",
+      "title": "Nithi Bridge: 175 landowners set for compensation as Sh7.5b project advances - Pulse Kenya",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeFlDOHNVbkM1b3hfUVZGM1dJamNXekJ1SkNhVUdYdUZ6LWF5OFhGdEtzbXVVSFhHbXhQbW83cVVoUmVSeTdNcWNwLXpOOC0wQWk5UXR6WUFlWS1oQlRBci1GelhpWlIzc25BaWZxSmw2ZVUyNWZoNEhMVFBuazBxZ0hfQmFxbTFrREswc1J2b09SOS1vLU0zZHVnd0NfcmJETFNocW50OHlYX0JWZllHV0hSSktsWXA0cko5UHJBckdIUQ?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 18:36:30 GMT",
+      "discoveredAt": "2026-12-04T23:56:44.671Z",
+      "sourceName": "Pulse Kenya",
+      "discoveredVia": {
+        "query": "National Land Commission (NLC) Kenya",
+        "origin": "National Land Commission (NLC)",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_841328565",
+      "title": "Indian space geospatial market to grow to Rs 1.06 lakh cr by 2030 Geospatial World - The Week",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdEZoM3NJTzFYMHJQMmVsOG9BWVFNR085NENBeFRnS2JoNjN4LUttZkxTdlpQaTBLSmphaTdpN3JhS3dsNWwwWC1FbVVLQ2JPREEtcFpvaWQwZUR3Ykt1c0RrcC10cFM2Tzl2OFVuSjN4TXc4SHRXSE9kSTR5cjdXejRZLUlBTXRjSS1IWWRRRFBhWUY0OWxYZVhObjluZExxdTdxcV9JTlhORU1IMGloby1aeGpVS0prcDlicU9GcVU0TFg5VHIxeXRYXzhIN2ZIOGd0RXFjN3NJc3fSAeABQVVfeXFMTU1jOG5zQkNSd215c0diT0o0dnZpUy10Q04wTTZCOUZrd2xoVEpjeDZxZ3YwTVdoTHJIdE9JRGpCSkNFZGFEU0g0ekVITGcwV1ptN1NiVVhvcWtnd3R4VWwyR1pQd1pIRlluREZIMkZFZ2pmbktxa01YOTVXWk13NXFMVExMRDJmeWdWVTdBdmkzUlZaU2xFR2hMRzVXMGVDZndaNm5BMmNOTmJZdFBGaDFIVTRhbVZMMlFtNmhxRkxVS0hOaklRaTJrZzVlRUlMZlFTSUlDY1hNcnNfUUJPeTg?oc=5",
+      "pubDate": "Thu, 03 Dec 2026 16:43:00 GMT",
+      "discoveredAt": "2026-12-04T23:57:53.540Z",
+      "sourceName": "The Week",
+      "discoveredVia": {
+        "query": "Geospatial World",
+        "origin": "Geospatial World",
+        "originType": "tech_publication"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_578445509",
+      "title": "UAV LiDAR Market: 12.8% CAGR and Technology Trends - MarketsandMarkets",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS1pvT2lJTHo0cVJ1SjhpUmZyTkRYOHg0ZzBGdFE2em15RGtkdmZuUHhwU2FIOVh3WXU1Sjl3ek42bDRNODJIUFF1OFBWMEtyWTFyTGdieUsyVk5BMWp5V2Ftb0VXeUp1OU5qS0x4VVI0UDNxLW1qeG5hR2pNaGc3ZzBrUUtXbVRDMm9QT0FuUDB1ZUpKc1ZIZXA0dUV1TGZZczBDa0VTQk4?oc=5",
+      "pubDate": "Thu, 03 Dec 2026 18:47:51 GMT",
+      "discoveredAt": "2026-12-04T23:58:05.779Z",
+      "sourceName": "MarketsandMarkets",
+      "discoveredVia": {
+        "query": "laser scanning equipment survey",
+        "origin": "tech_watch_term",
+        "originType": "tech_watch"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_704233396",
+      "title": "Nairobi named among Africa’s most corrupt cities as shocking Kenya survey exposes bribery crisis - People Daily",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSzUxaG5aUmFOdGNxeW1QUUdhb0pKRHBPWFBMdGxvQzhtOHl2MjJqS0pNMGtHd0tLZE81MU5TNDUyVFYyVFlTYTdoZXRDZUYydHB1b1FhOERNV2xRVTJid045UUFIaHZiNDVHb2JvQTFtUXFkaUxlM1hUdUY5eHA0NHVDczdNdWxIRWFVUVBpZHhheUxiaHJhZzB1U1NKdlNrRjlEa1BkYmZla202dXk4dmZGYlNQcDZST2w2VFFuUnBKNDlKWWJ3?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 22:57:54 GMT",
+      "discoveredAt": "2026-12-04T23:57:05.734Z",
+      "sourceName": "People Daily",
+      "discoveredVia": {
+        "query": "Ethics and Anti-Corruption Commission Kenya Kenya",
+        "origin": "Ethics and Anti-Corruption Commission Kenya",
+        "originType": "facebook_page"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
     {
       "id": "t_885587066",
       "title": "Version: [5186] Aerial LiDAR Classifier 1.3.5 - QGIS Plugins",
