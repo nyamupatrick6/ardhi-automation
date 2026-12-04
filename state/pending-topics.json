@@ -1,6 +1,132 @@
 {
-  "generatedAt": "2026-12-04T08:10:29.563Z",
+  "generatedAt": "2026-12-04T17:05:13.207Z",
   "candidates": [
+    {
+      "id": "t_885587066",
+      "title": "Version: [5186] Aerial LiDAR Classifier 1.3.5 - QGIS Plugins",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1mcUdkZzc4QTZDUnk2aWJUUzVvMm1GZHFtTU1OQktRTDBNT2syZS1IOUhKR3h0OUtQVHM1Xy0tUm40R1l5aGQ4VklDV1dPYU5FS2RtZUdEaDVXVFZtRjhwMW92NlVIYlpGR0xVTXhfeWNLQVBnLUs3SzN4aw?oc=5",
+      "pubDate": "Sat, 28 Nov 2026 18:37:00 GMT",
+      "discoveredAt": "2026-12-04T17:04:52.049Z",
+      "sourceName": "QGIS Plugins",
+      "discoveredVia": {
+        "query": "site:qgis.org (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "QGIS",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 2
+    },
+    {
+      "id": "t_1749731431",
+      "title": "Allen & Company Surveying Integrates I.F. Rooks Team to Expand LiDAR and Photogrammetry Services - GPS World",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWnJaR3JzdnNlVUl1azhnSms5Vjg3dzkzSWR5REw3SDRXcHp0Y2M1VjgwenNQM3ZlTUtrVW1xNHpjaG1nYTBlRVpTNEZjZ3RKZENfbXBIMk95bG5QcGJHbkExdnBEOV9GMnk2TXBMbnNPOTBNNFlhWHRETlNNLURwYVdUNEpPNnFiWFNvX1ZpODZMclBzc0pLRWZfLUtTYWJhSmNZMkVkX0ZZYUJleS1rR1BhTDN2ci1TcWFn?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 15:27:33 GMT",
+      "discoveredAt": "2026-12-04T17:04:55.788Z",
+      "sourceName": "GPS World",
+      "discoveredVia": {
+        "query": "GPS World",
+        "origin": "GPS World",
+        "originType": "tech_publication"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 2
+    },
+    {
+      "id": "t_1425242554",
+      "title": "What geospatial content inspired the Living Atlas team in 2026? - Esri",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUlNfTFR5UndVT0ZjU3RvVWVvaXU4ekN3UHhZTXlEZlo2Wjd2eVBxT0RQVDYtNmVOU0l2TnBTNGpFb052M2J6T1l6bDJlZ2FILXlaWDFuT0RKLTF0VjdvVVdUNnFiQWVSYWVxNERGN05hdW9hZHFVci1BWllqQmxpSExKVWQ4VHFnaGQ5YjhHeVV0TWhMM2Vxd2hFYjlyUFdtTG9ldVZXb3ZZX2ptekx0Z1FFYWZhMVdBOHgwWHU1aGxKVmJyQ1FN?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 14:01:14 GMT",
+      "discoveredAt": "2026-12-04T17:04:51.005Z",
+      "sourceName": "Esri",
+      "discoveredVia": {
+        "query": "site:esri.com (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "Esri",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_779243711",
+      "title": "Events - QGIS",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5ZaXlRZDlkZnlWVl9OTE1GWEJjXzNJNFB5OERaOFlvNVhmOFI4WGhXNGRiU2NhdEJ4MGt1Y3NZTU8?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 20:02:58 GMT",
+      "discoveredAt": "2026-12-04T17:04:52.050Z",
+      "sourceName": "QGIS",
+      "discoveredVia": {
+        "query": "site:qgis.org (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "QGIS",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_1415978773",
+      "title": "Govt Begins Compensating Land Owners Affected by the Nithi Bridge Project - Nairobi Leo",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTE1rNzBHbWkwSklxZ2g5NDlOcVdESzNFaWgtazQwSEdJS0RxaGVfVGVYSkNINXZVNWZrNFZCU0twTFZKT3owWHJMWXFMUml2dnVoWW5DVzZhbkR1cXlCUGxtVFFrTllROWlzYXBRMFZ2VTVTaGJQNjRoZ1NrYUNTMTN2ckxhUGREVHYtMllLbWJsNy1oX3BlcUUzWTdQNzJ2ZjJVcENxa3pyNG5ZMGNkQ1gzUmlVQVZp?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 12:59:53 GMT",
+      "discoveredAt": "2026-12-04T17:03:51.199Z",
+      "sourceName": "Nairobi Leo",
+      "discoveredVia": {
+        "query": "National Land Commission (NLC) Kenya",
+        "origin": "National Land Commission (NLC)",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_1308263871",
+      "title": "NLC Begins Compensation Process for Residents Affected by Nithi Bridge Project - Kenyans.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNd0NBTHJObFRvYkVNRjFvRnRlcXpKZy1YLUNmVTFmb0RubURqb3pYT0JYZ3RrLUhyZlRSOVM3MWlRbENHNnlGLWZCSWcxcENkSDNwN0hyV1ZwYmN2WEZQQTNIdlE1WXFjMDBDUUt5MmVweDlxSE9zNDRGSnJON1VGS3JNZEk3eDNpd3BTM1VqWDJRMTNvVUNXWDRXZ0tpNmdTRk52d1IwUDZfXzlpbUE?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 14:02:10 GMT",
+      "discoveredAt": "2026-12-04T17:03:51.199Z",
+      "sourceName": "Kenyans.co.ke",
+      "discoveredVia": {
+        "query": "National Land Commission (NLC) Kenya",
+        "origin": "National Land Commission (NLC)",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_1131491543",
+      "title": "NLC Begins Compensation Payments for New Nithi Bridge Project - Dawan Africa",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObGJKQndCdldsaUxXMGZKWEludm5weUFzN2p3NXRMZjgwLXRSWV9fOVlZQnlIdWh5bFpITG5yNXRmblE5Nm9KRjZpdnlVVWczUEFHemdwaUhKcThKOTRWN3djRHZsOTVLUXZQZ00tY3JCaFNtV0djZHpDLXRmWDBCV0t6eTNpZm9IazNXckUtNVAwR3VxWXc?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 13:09:54 GMT",
+      "discoveredAt": "2026-12-04T17:03:51.199Z",
+      "sourceName": "Dawan Africa",
+      "discoveredVia": {
+        "query": "National Land Commission (NLC) Kenya",
+        "origin": "National Land Commission (NLC)",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
     {
       "id": "t_1239140496",
       "title": "Kenya Homes wins two Top Property Awards 2026, named among Kenya's top land selling companies - Business Daily",
