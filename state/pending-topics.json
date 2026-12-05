@@ -1,6 +1,78 @@
 {
-  "generatedAt": "2026-12-05T06:22:36.132Z",
+  "generatedAt": "2026-12-05T15:55:56.140Z",
   "candidates": [
+    {
+      "id": "t_120477878",
+      "title": "DCI ARRESTS TWO SUSPECTS IN LAND FRAUD CASES INVOLVING KSh 295 MILLION Detectives have arrested two suspects in separate land fraud cases involving prime properties in Eastleigh and Runda, Nairobi, valued at a combined KSh 295 million. I - X",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ZemJDa3BGVzMtY1c3X2IwZVRjZWRfeHZ1NE9HTmx1T1hkdE80OHFrd0N3Ukl3bUhXYWVIUFdTM2ltYWdYRVhUSWh1Y3ZGemFpcEVoMkFkSmpYWGdSYlN3?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 14:01:56 GMT",
+      "discoveredAt": "2026-12-05T15:54:55.832Z",
+      "sourceName": "X",
+      "discoveredVia": {
+        "query": "Kenya land (site:twitter.com OR site:x.com)",
+        "origin": "X (Twitter)",
+        "originType": "social_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_197200793",
+      "title": "ArcGIS Dashboard by Transconomy LLC - Esri",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS2lGT214M1M3eDJCYm5feERoTnhIcUhYWnJGZzgwcERiMWF4X0dWWk5qNEQ2VGc4QllkRjNncTBSd2l3ZENHX3JxcTFWNXFteUpCcGNmZTJfeG5VYlM4QWU3ZW9pWXlaaC1HeE9rTWhoYWw0YVljNW14aklISVVMZEt2UHF1Q1FYaTVnbXZaNnFsR1FLQVNVT0xkX21JbzdiNUE?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 14:41:13 GMT",
+      "discoveredAt": "2026-12-05T15:55:34.350Z",
+      "sourceName": "Esri",
+      "discoveredVia": {
+        "query": "site:esri.com (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "Esri",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_424236829",
+      "title": "Geospatial mapping drive: Extension of Yogi government’s land reforms - The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSV9fMHl4X1phWVNRZzFkYkVPUW9CQUc4Q0NjazFHbWZucU1SQktWb1hqeUNvN0g2ZUZSSE1NYk1YS3lNLTRtLTRZbWUzTmhXSExETU1YSExKMnZGY01uVWRJQm5CcDZnSlpkWGszU3h0VWJTdHY3bW5IZEJiUF92clJUY05JOHBqOE9FRllfU2piTnFoYmU3bThLc2ltbU82QnhSemY2b0dJUkpJTXo2VzY5d1JySjlfa0ZnQ2FBeENCdjlQM1hmSDRSc3dZenN5NUotSGdGSlhGd9IB3wFBVV95cUxQSkw5RXNtdkwtX0tRS1pQUmU0V3pGYjJnNWZlN0NWV2JGWlVpNnB0Q0tCNW1UQVJyM0tURGdpeV9zbXN5OVEzbHlYbVY0NENJbjI4OWZwbHVreHQxY282MTdUT3FkSWNuWFhVQjJQVnBQTGJPT1FPZGFXU1l2bVE4S0RueF96UGloNmk1amNBMk1yNGxoZk9jX2JJUzVNRkxnZFJJNzhuaEhFWUVPNUE4ZzRmRGdwcmtJVkNJQ19aNXZlNWVtOWtFeDBqYnNSMUZLVmNPdVVCNVlKbWk1VnM0?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 08:52:00 GMT",
+      "discoveredAt": "2026-12-05T15:55:51.181Z",
+      "sourceName": "The Times of India",
+      "discoveredVia": {
+        "query": "CORS network expansion",
+        "origin": "tech_watch_term",
+        "originType": "tech_watch"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_995783932",
+      "title": "Ex NTSA Boss, Supreme Court Judge Land New Govt Roles in Latest Changes - Kenyans.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX2VwZzBSY3NyOWR4S2owcjBsTzdseURlclRibzhkUjNBTVpObFFWdWFzTUtBX3BMYzhhLUljcHU0VlNzZlMwUUNSbHVvQnhJYkpwNlF4bUtlczZHcnZ3Y0lkRHpZOU0zOTRkM3FpNmxpWUw5NUlSaGpNbmRIZk1HQWdHd3Q0ZzVjcUFVOFJHR1RZSjM4ZHlpR3ZtMjRORFkyOUNvNnBYcw?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 14:51:26 GMT",
+      "discoveredAt": "2026-12-05T15:54:42.558Z",
+      "sourceName": "Kenyans.co.ke",
+      "discoveredVia": {
+        "query": "site:kenyans.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Kenyans.co.ke",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
     {
       "id": "t_394811394",
       "title": "Nithi Bridge landowners begin receiving compensation awards - People Daily",
