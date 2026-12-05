@@ -1,6 +1,132 @@
 {
-  "generatedAt": "2026-12-04T23:58:14.976Z",
+  "generatedAt": "2026-12-05T06:22:36.132Z",
   "candidates": [
+    {
+      "id": "t_394811394",
+      "title": "Nithi Bridge landowners begin receiving compensation awards - People Daily",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWjhCRThZb3FxWHN6Z2RIVlZCS2h6dFRqRmlkOFRHZUIxbnAwYVRlaGlGSWQ0SnI3UktYMTE0VW1IS24wZXJJdUp2SlhicjVScVByMUd4QXZyTjZyX1JKclhhbHBWaTNfYUx6RnZ2UW0yeXVJQnVBenFLU3ctd0E4ZDcwY3BfX3NPMWdpU2ZjRy00R2plN2dZ?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 13:01:40 GMT",
+      "discoveredAt": "2026-12-05T06:21:14.241Z",
+      "sourceName": "People Daily",
+      "discoveredVia": {
+        "query": "National Land Commission (NLC) Kenya",
+        "origin": "National Land Commission (NLC)",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_182481386",
+      "title": "Edwin Sifuna: Because of corruption in our land registries, it is impossible for an investor to buy land in Kenya knowing that tomorrow somebody else can come and claim that this is their land. No one will put money in a country where you have an all-knowing - X",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XTjlDOXFGQzkwSzVmWUwtZ0tzZDJvX2FIMHlGRGxXalBJTC1ka0ZEeVlDLUNsYm9YSHZaRHhHMUlkaWwwRURnNFNRMXZaeENUT1l2Y3B5SnpSbDdUWWN1bzNsNi1QQQ?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 05:07:21 GMT",
+      "discoveredAt": "2026-12-05T06:21:36.527Z",
+      "sourceName": "X",
+      "discoveredVia": {
+        "query": "Kenya land (site:twitter.com OR site:x.com)",
+        "origin": "X (Twitter)",
+        "originType": "social_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_193021527",
+      "title": "Skadi Series GNSS Now Supports MicroSurvey FieldGenius - GPS World",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdjNQU1BHSG1PTWswUmxqd0MwX2pTbU5ZalJjMTlQSHJyY2F1U3piOUdQSGdsU3RheUZXcU41YUJPZTJkbG5TZmlodjRCQVRaOEd5NWs2UUYyWUhxMHU4Y29OQUFiMFp2S2drNVJmVHFVQldweV9nVVdaVV9LQzlmTkJxQ1VKSk0?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 01:33:05 GMT",
+      "discoveredAt": "2026-12-05T06:22:19.119Z",
+      "sourceName": "GPS World",
+      "discoveredVia": {
+        "query": "GPS World",
+        "origin": "GPS World",
+        "originType": "tech_publication"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_439348387",
+      "title": "GNSS, PNT & Beyond - GPS World",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB5NGQ0SDNkLUJYamQxaXk4Y2dSWXB4WnJ5YU1Xa3MwMkNtN3hPT0s4ZERhUFBpOFpXRU53VHNLbnlOWTNoemNoT2hVWS1HS2hUSGZR?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 17:29:47 GMT",
+      "discoveredAt": "2026-12-05T06:22:19.119Z",
+      "sourceName": "GPS World",
+      "discoveredVia": {
+        "query": "GPS World",
+        "origin": "GPS World",
+        "originType": "tech_publication"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_1712386470",
+      "title": "Land Court Bill - the-star.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE15aXVYb3M2QnlXMUwyV1NGQjlRWFA3MlFDMTBSU0I4LWRQeUhNOXNQUUNaVUhocVdsbGc2ZG5HQjdqaVkwWEIxakdYMENDMXY2OFg2bGUwWU12NFBwSVJYckJ3?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 01:55:00 GMT",
+      "discoveredAt": "2026-12-05T06:21:20.758Z",
+      "sourceName": "the-star.co.ke",
+      "discoveredVia": {
+        "query": "site:the-star.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "The Star Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_1867557167",
+      "title": "MPs seek sweeping powers for Land Court in new Bill - The Star, Kenya",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWGJSRXd6WVVzVkg0QlFlOVFyczJQWTIya1RGajlTRDlKb3NBZnpMOUhtYzNmbUtlUm9IWFpaN2lPN2ZoaXBtSmZOSF9FWXo5a0hlckF2bE9yQ0ZRZlVJOHhObEFjeENwaFEzM0VhcEZjMW1zcDROcEYxRk5HRnNERTBkcllLQ3Z4bnlaTjRZaGpFT19zcUY1OEV3?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 01:55:00 GMT",
+      "discoveredAt": "2026-12-05T06:21:20.758Z",
+      "sourceName": "The Star, Kenya",
+      "discoveredVia": {
+        "query": "site:the-star.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "The Star Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_2133292944",
+      "title": "Panic After Chopper Crash Lands in Lamu - Kenyans.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQX2M0TTRjMV9BZ011UjRrejNEbklud2FxdjFZd0hBY1pqRmZCckJBMTVUSHFOMDFNS2RycEVqWWhxM1pzZjRsRkhIQ0daaEdTNHJCOU9QTzFrWVdaOThmcmNfQndLMHFINWY1ZVNtdHMyLXg0RkJtZzB2T2Jxd2JhTGxIN2FHZU1YZTZaQTB1Y245THFJcXJCVU5qZjdMbFpH?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 04:12:12 GMT",
+      "discoveredAt": "2026-12-05T06:21:23.535Z",
+      "sourceName": "Kenyans.co.ke",
+      "discoveredVia": {
+        "query": "site:kenyans.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Kenyans.co.ke",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
     {
       "id": "t_5935737",
       "title": "Nithi Bridge: 175 landowners set for compensation as Sh7.5b project advances - Pulse Kenya",
