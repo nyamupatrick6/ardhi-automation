@@ -1,6 +1,42 @@
 {
-  "generatedAt": "2026-12-05T22:35:57.728Z",
+  "generatedAt": "2026-12-06T03:29:05.383Z",
   "candidates": [
+    {
+      "id": "t_1647377793",
+      "title": "Nathan Chelogoi Land Dispute - test.standardmedia.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZRjUyY215elYyRUUxb2VYeERqbWQ1aFRvcVdMamNHaE5OTzdzU3FyclljRXlVXy1Na1N2RVJDNFBjTFN3RXNVWmVXMlJiVHlTMndvcUUzZUZJbUZBUVdRQ3drX2w3STY1eGRTaE9zdXhRVTEtNGc?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 06:35:21 GMT",
+      "discoveredAt": "2026-12-06T03:27:47.178Z",
+      "sourceName": "test.standardmedia.co.ke",
+      "discoveredVia": {
+        "query": "site:standardmedia.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Standard Digital - Land & Property",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_668448852",
+      "title": "DCI arrests two suspects in land fraud cases involving Ksh295M - KBC Digital",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSFJzVmNFcHRTclYxbXhZOENiWlBQNXFucEp1bXhjaXk5OTduYWtNdU96dnluM3FVWU85ODFQX0x2ZEdkWmloVXFfV2o0T210bElMMHNTeE9pMWRKdzd6T0VESWtUVFpYeWJMcTBScTlsUk1qTWJfZjMzQlNRMElVS3lmZkZNNDdCNmFOQmpR?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 03:05:03 GMT",
+      "discoveredAt": "2026-12-06T03:27:53.747Z",
+      "sourceName": "KBC Digital",
+      "discoveredVia": {
+        "query": "site:kbc.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "KBC Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
     {
       "id": "t_706831480",
       "title": "Kwale residents reject title deeds, claim they got smaller portions than their ancestral land sizes - airtime.standardmedia.co.ke",
