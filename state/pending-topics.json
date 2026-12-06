@@ -1,6 +1,150 @@
 {
-  "generatedAt": "2026-12-06T03:29:05.383Z",
+  "generatedAt": "2026-12-06T12:35:09.600Z",
   "candidates": [
+    {
+      "id": "t_1124397099",
+      "title": "Two arrested over Sh295 million Eastleigh, Runda land fraud - The Standard",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRjAtLWVaTFhfTFZuN0ZQRzVvc0QxcEQ5M3hEVDdHYmlSdkpEZjE2LWhLTEg0MTVRR1gyd1haU1B5dlg4WVNBZDdvLXJSNll4Y09NSGE2RFF1R0llQ1ZiVDhPT2ZVVGFXQ2tNS2NNVGhVM2ttZDJzaXVHSWlDTlBzZ01idW8yZUktNS03S3hLazU5X3B1NjZhakVOQTNwN19VQ00tSTBDSkthaVdRdWVRTG9ld2hzaExzYnc?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 08:05:30 GMT",
+      "discoveredAt": "2026-12-06T12:33:51.670Z",
+      "sourceName": "The Standard",
+      "discoveredVia": {
+        "query": "site:standardmedia.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Standard Digital - Land & Property",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_1746440496",
+      "title": "DCI Arrests Two Suspects in Ksh295 Million Nairobi Land Fraud Cases - Kenyans.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNWlza1NmQ0xFVE13N2VnbkpIMHVLRV9temsydDB1N2x4SFFreWdHQXRsMF9kckhvTnF5aXV0N1dQc2NxRTNlOGYtZHRWR3RDYkVjcDdxZE9zMU1LRkE0aWRyX1ItUkxteEFzR0lXWHI5SVNiUDhQZ2hScXF5b3A4a19RYlU5bGd3MGVWaVRwd2NRa0FYQXE5VU9hMVROZw?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 06:04:14 GMT",
+      "discoveredAt": "2026-12-06T12:33:55.365Z",
+      "sourceName": "Kenyans.co.ke",
+      "discoveredVia": {
+        "query": "site:kenyans.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Kenyans.co.ke",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_101546320",
+      "title": "Prime targets: DCI arrests 2 suspects in multi-million-shilling land fraud cases - Tuko News",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeXB2RHYzWTVZbmtmdzktU2owOC1EUUxscHdSelNLMzJtVlpma0pZNUJxeWpWWGoxcG5FbUVyVDNQcTYxSS0zSzdQR2tYY3d3eVhMUUFZV3NaLUo1M0FxeHcyRFlrMG00WHYyN3lkazVja0xNcXhsTll5Z1JndUllYkxHaTI3dDVwRWZqWG9ISmFQWEZvR3hVRmhFTkVTckdVY3JVWUhQRC0tUUpET0RaZ01oU1RtZw?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 08:11:31 GMT",
+      "discoveredAt": "2026-12-06T12:33:56.306Z",
+      "sourceName": "Tuko News",
+      "discoveredVia": {
+        "query": "site:tuko.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Tuko Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_546320353",
+      "title": "Two arrested in Nairobi land fraud cases worth Ksh295 million - 5050 Markets",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5LLTlOMUpKckU1bUxHdFlqOGhzdDNOb2JrTS1vZnl2Qk01bG5LZlVXVlJxZ2VVWERjQ0ZobkMtQjZYTkFSVDFGbFB3a2tzbjAxM2ZWZU9PVW0tNmpVYUFKVjBFNTVfcG5wOE1GWVFrRktzRXhCRk1SZXV3UWZFUlU?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 06:32:12 GMT",
+      "discoveredAt": "2026-12-06T12:34:12.711Z",
+      "sourceName": "5050 Markets",
+      "discoveredVia": {
+        "query": "land fraud Kenya",
+        "origin": "evergreen_watch_term",
+        "originType": "evergreen"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_2006615866",
+      "title": "Add Survey123 to the ArcGIS Enterprise Apps Dashboard - Esri",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTGFiXzNlelBDa3pPdG0xRW16SEwtejBUMHFOMHhrSUwtcTVGODdNRUwyczZ2d0x6LWNHMVRHOGN3bHdhbGpKMG1VN3VqdzNQOS1NWFpxb2taM3ZlMS1CSlB3ZXp3YlpRdkpWeERqU3dVQ0RiT1dqUmZscDBEQTFfMHpCVFRBdzU2NnVON3lxM2JaU1lLYmd3el84NUNabzF1Wk14MEdfVWtwWmFUSkd5MQ?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT",
+      "discoveredAt": "2026-12-06T12:34:47.625Z",
+      "sourceName": "Esri",
+      "discoveredVia": {
+        "query": "site:esri.com (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "Esri",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_1938522854",
+      "title": "Populate M-Values of a Point Feature Class from an Existing Column in ArcGIS Pro - Esri",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdzI2SFpsa1FBcWt4UW0zcDNIWElOaUVVcFVPTldwamlpNThvUVdxdFNoUVRXblpqMnVTVDRES0JidXpyMjlVUjhtSHRfVE10cTI3S05kbm1PVGNzOTNJWVRybVdlVG1lMnpEeFVvTjRtczYtejY3Znh2RFFKVEVOMUVaT1hBU3pULUdGellBMnduZ3hJSEFra2hLYlR6M3VmVTF5elFkbmVPREVsb0E5RQ?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 09:33:15 GMT",
+      "discoveredAt": "2026-12-06T12:34:47.625Z",
+      "sourceName": "Esri",
+      "discoveredVia": {
+        "query": "site:esri.com (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "Esri",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_351719271",
+      "title": "Expression Button Disabled When Adding More than Two Fields for Styling in ArcGIS Online - Esri",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdkJtaFcyLXNnU0d5RUw1R3R0c25fSnhFOFNWMUhLakNPUkdUNVBXM1lBUk1RYjJIakpmMFhsRmUtSmxjSThKWUwzaXJUQUd6b3BBVVBhREhILXB4V1RkZXNCYVVfaU84dWhRWG9KWDFEZF9HREYzN05yeUVLOXd3Sk8wTTNVNEptRWtZZm04R24zWDc4S3B6MFJ6d2FxcmR0VXRkMjFXUHBKcWZOMWxLdQ?oc=5",
+      "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
+      "discoveredAt": "2026-12-06T12:34:47.625Z",
+      "sourceName": "Esri",
+      "discoveredVia": {
+        "query": "site:esri.com (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "Esri",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_658081458",
+      "title": "Nairobi Lists Areas to Be Affected by New Westlands Development Plan - Kenyans.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRzBMV1c3SGlTOGZGQ2hRcW4tZTl0U3NsdGVMTXR2eEcwd09mbFZ0Z2xuZlVia2t4M1pzUzhaQ0doT3NhQjhZZWZOWHQ2b3U0cmFPdTNxUUNnSE9RNUIyc19KbU05Nk1EdTFnbVFMRmxyeHJueEw1V3p2a09aUDRYTnVtLVNrdWZLRFJfMVMxZnRSZ3NRQzlCQ3VOZlZmYTFiMWItemI3ZWZaMGxqU2Uw?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 09:52:37 GMT",
+      "discoveredAt": "2026-12-06T12:33:55.365Z",
+      "sourceName": "Kenyans.co.ke",
+      "discoveredVia": {
+        "query": "site:kenyans.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Kenyans.co.ke",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
     {
       "id": "t_1647377793",
       "title": "Nathan Chelogoi Land Dispute - test.standardmedia.co.ke",
