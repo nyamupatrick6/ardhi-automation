@@ -1,6 +1,132 @@
 {
-  "generatedAt": "2026-12-06T12:35:09.600Z",
+  "generatedAt": "2026-12-06T20:55:11.853Z",
   "candidates": [
+    {
+      "id": "t_159174994",
+      "title": "Moi Family Land Row - test.standardmedia.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0b0ExR003RXFwRDJNT0pRcnpwcmNuMm1OeWdOUWJZRHVlM0ppMjdQMG13T1lKTDRGX19CaFdSbXY0a2xWMTFjcFpkWVh3NGU5X2xQUHJBUDNoWkQ0TlhVdFpvd3Z2eXlMZHc?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 08:39:41 GMT",
+      "discoveredAt": "2026-12-06T20:53:52.928Z",
+      "sourceName": "test.standardmedia.co.ke",
+      "discoveredVia": {
+        "query": "site:standardmedia.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Standard Digital - Land & Property",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_2045169692",
+      "title": "Joho pledges to resolve land dispute between sugarcane investor and Chawele residents in Tana River - YouTube",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCdEx5WnM1T1ZGY2hCenp4REpqTF9tRjRSQUZWVkhsd08tQjZiUVBfZktaTTNRcGpTSjV3RHR3YTVMYjh1WDJRNk11c2FOUGdzSEdCQlJn?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 14:46:26 GMT",
+      "discoveredAt": "2026-12-06T20:54:11.941Z",
+      "sourceName": "YouTube",
+      "discoveredVia": {
+        "query": "Kenya land site:youtube.com",
+        "origin": "YouTube",
+        "originType": "social_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_1403085490",
+      "title": "Does the ArcGIS Experience Builder Chart Widget Support Arcade Expression Attributes? - Esri",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMktkVlREd3Y1eEdoOFI3c05zVExRMlBqSjRSVEFHb0hJOTZ2Q0lwQ1B1UEVUbVh3TmxkNHpvdng3eVJkM1NEWEROVXEyTUVvT3AzMmFQUk5Bbi12Sm11eEw1U3ZrVVhrYkVNZ0stS3ZMNXpoN0xnN0RFaVg3NmNEM1lTVlVucjBHZ3Qycl80YU94WVVOLUwwamRvWDdaNzdNem1sWjBhYXdCU3c1Smk2Vw?oc=5",
+      "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
+      "discoveredAt": "2026-12-06T20:54:50.154Z",
+      "sourceName": "Esri",
+      "discoveredVia": {
+        "query": "site:esri.com (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "Esri",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_1035007358",
+      "title": "Unable to Zoom beyond 1:1 in ArcGIS pro When Working with Data in a Geographic Coordinate - Esri",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZWJFVlhZRUhRTkZnVWZYYnI5YXpLaHItRUdIeU1jZ3pHV1JZVEZpRFJRWGFyaGhVQUo5ZVB6YlZNeWxBRW85RlVwYmQwVnlVRTRuWUxtTHBDS3IyQlJZSXJxb1dfMlNOQ3VBaWZqTFZDcEQ4NFdGME1qajRzV3h3WTNfUkduOEZPSTFXSTBsU09iWkZKV3NRS0ZlWm9ZUTFpb0pXNmNoTi1TN3RpV1NKOA?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 09:31:03 GMT",
+      "discoveredAt": "2026-12-06T20:54:50.154Z",
+      "sourceName": "Esri",
+      "discoveredVia": {
+        "query": "site:esri.com (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "Esri",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_1307709297",
+      "title": "Ministry Of Lands - The Standard Sports - test.standardmedia.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5MZmgtcmFJeTFvbDJGM3FBbndzQ1N5dDVVUC1lcnZKNnFYY09QLUNneURqVmNaUXBzTW54MjgwYndOQVZjN0hoRTdwTEJQdjJRZkZIOFU1emRudXk5MG1BN1BiY0U2TkVSN21MeWZhVjg?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 22:06:30 GMT",
+      "discoveredAt": "2026-12-06T20:53:52.929Z",
+      "sourceName": "test.standardmedia.co.ke",
+      "discoveredVia": {
+        "query": "site:standardmedia.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Standard Digital - Land & Property",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_85059222",
+      "title": "Kakamega residents raise concern over individuals conning people to sell their land - YouTube",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wNl9xUGtiTEM4cnRCZE93bkUtNlhfQ0FSS2lqYWE3ckdYSVJYd18yTkp1cGRURjk3RDJUV3pfekh2eUViRG9CcVdoeF9iUFdtU3BwWXR3?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 10:58:36 GMT",
+      "discoveredAt": "2026-12-06T20:54:11.941Z",
+      "sourceName": "YouTube",
+      "discoveredVia": {
+        "query": "Kenya land site:youtube.com",
+        "origin": "YouTube",
+        "originType": "social_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_2057169145",
+      "title": "Dc: Me 😍 #officialtekilar W/@Shiroplotfamily - TikTok",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9KXzJqbjd2SGllS2x4N053MGtUZFNXbkdGdXhmZm0xdTlHTFA1TG12MEtEVlhhZGw5SmJ3b1lzU0UwdjI1Ny0tWGowMFRSY0Nqc2VQSC03MzdpV3pkMTgxZ0E2TXlnaEtGY0tWQUtmY3RFWmZx?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 11:51:37 GMT",
+      "discoveredAt": "2026-12-06T20:54:12.918Z",
+      "sourceName": "TikTok",
+      "discoveredVia": {
+        "query": "Kenya land site:tiktok.com",
+        "origin": "TikTok",
+        "originType": "social_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
     {
       "id": "t_1124397099",
       "title": "Two arrested over Sh295 million Eastleigh, Runda land fraud - The Standard",
