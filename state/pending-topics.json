@@ -1,6 +1,42 @@
 {
-  "generatedAt": "2026-12-06T20:55:11.853Z",
+  "generatedAt": "2026-12-07T02:14:55.971Z",
   "candidates": [
+    {
+      "id": "t_1618846989",
+      "title": "Residents lose bid to stop arrests over disputed Mombasa land - Daily Nation",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUlRpc09qd2ppMUNubGdVTEVNWkdpRGpnQTVxRm5JSy1IV0trMnRFUUdaZmxYdHNDY3N6dkpxcFV1d21uWTZUcDlxczJZaUViVDA3dU8yeGJ4Y3pGbGd4c2dfTFh1eFVsbXN3bU4zdmhwbC10NmVyWk85di1TeW5xMWxBbVR0WVFxTFZiV2ZOZHg3SXllcFViMnhReEhBYUZxWmVTMThB?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 13:20:22 GMT",
+      "discoveredAt": "2026-12-07T02:13:33.233Z",
+      "sourceName": "Daily Nation",
+      "discoveredVia": {
+        "query": "site:nation.africa (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Daily Nation - Land & Property",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_43311428",
+      "title": "ArcGIS Pro 3.7 Patch 4 (3.7.4) Announcement - Esri",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRFlYUlBoY1dIdlpQZGNZbmFNeExLdU5iZm1DWEJMLTM2M01lNVlMZC0zRU84WTR3VWJCQ2NCUXVONENzNk1WZmpvTWJPQUgtM3VjYkowd21lZmpmUnNaemt5ZVFxa3RFb3ZNblo1aGFTb3BlM1djWnRZSFNwcVVVVUxKQ09kZ05oV1pZb0k4ajVmamFJSG9ZWg?oc=5",
+      "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
+      "discoveredAt": "2026-12-07T02:14:33.027Z",
+      "sourceName": "Esri",
+      "discoveredVia": {
+        "query": "site:esri.com (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "Esri",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
     {
       "id": "t_159174994",
       "title": "Moi Family Land Row - test.standardmedia.co.ke",
