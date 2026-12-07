@@ -1,6 +1,204 @@
 {
-  "generatedAt": "2026-12-07T02:14:55.971Z",
+  "generatedAt": "2026-12-07T11:43:06.064Z",
   "candidates": [
+    {
+      "id": "t_1115066100",
+      "title": "There are many illegal land titles out there - www.the-star.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNUlNa2ZROEYyRkxMeF9VZXJWMXdYQUtLTS1NOTdmdFlkdFJ0LVdRcjREcVZIZ0ZPRkNuaVlFVlBUNEw2MEJTU1hCMFNwWVZkS0xLMDgwWDlmandDWjhJbXJwYk1fYURvSkVkbjdNZkZwelAzUndpeUdHdWpuLWliLXZBRUJ1bHVZWk85MUJVYnMzQQ?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 07:28:56 GMT",
+      "discoveredAt": "2026-12-07T11:41:49.134Z",
+      "sourceName": "www.the-star.co.ke",
+      "discoveredVia": {
+        "query": "site:the-star.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "The Star Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_872255051",
+      "title": "Two arrested in Nairobi land fraud cases worth KSh 295 million - 5050 Markets",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA2d2hwQjJ3RUNnZGFuRkNsUDU4RjgxT1RsMlVXQm1feFM4bDNUVk5OWE9BdXUyaWJOQy1pUmcxZExIcDFYNF95Tl95VEVLN2t0amRfZGdXUVFDMXk1ZU5zQmhJc0pfRUZpaWZjRnludmdSVklw?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 08:57:48 GMT",
+      "discoveredAt": "2026-12-07T11:42:09.134Z",
+      "sourceName": "5050 Markets",
+      "discoveredVia": {
+        "query": "land fraud Kenya",
+        "origin": "evergreen_watch_term",
+        "originType": "evergreen"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_1065093036",
+      "title": "Nairobi Landlords Get 16-Day Window to Clear Land Rates Penalties - Dawan Africa",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNclRBOXE5T18wXzNiUElVYllJUEsteVIwX05mOUpqcnJvNkVSVXlKSnRUdHpCbHpaeV8yOEI1a0NtZm9vMzlKUHhxZTNjeDFJMTNaZ0NpZnlVb01abjhNbE83cVlMcU80Z09rYXQ5YlRCRjZCZHJueFhkNC1Tc01GWU12TVVZeF9ZTHhHRHIxUnVQRU9rUmpyREt2dw?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 09:36:20 GMT",
+      "discoveredAt": "2026-12-07T11:42:27.049Z",
+      "sourceName": "Dawan Africa",
+      "discoveredVia": {
+        "query": "land rates Kenya",
+        "origin": "general_land_watch_term",
+        "originType": "general_land"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": true,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_1871790736",
+      "title": "BUG-000189109 for ArcGIS StoryMaps /> - Esri",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZlBObHpDWk52WXBjSDhRd2ZWdkRKdy1aakJIVTM1ZktlRFh0bm5VM1pfbTJUeFZBNUotaDktVUg1NVJOYjA4OFJpQVNFakNNQkpja0E3VHkyNEhuZGRrWmhTWHE1N2xkTEJGaWY1NWJUNS1XUEUtVFFlYTRxNFFYMVIxVlNsZzFnN1Mxa3hjS29abzdNbWxVZmZRUE43RFFyOTRDYmxYZw?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 04:01:38 GMT",
+      "discoveredAt": "2026-12-07T11:42:44.164Z",
+      "sourceName": "Esri",
+      "discoveredVia": {
+        "query": "site:esri.com (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "Esri",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_1710069420",
+      "title": "BUG-000189116 for Portal for ArcGIS /> - Esri",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUTRiUFE2OHdBVUJySUxteFZ1QjZBQ1BrRm9NM19Ib0RYSjFfYVVwZTdGc1E3SEFlempnOUVtYU1OS1oybUV5ZTZjZVBYVER1dDU5R3dlYlBvRGxYX0Y2bGVvMTE5MnBXMUV2aHdQMXp4Wm5pSU9qYjdmVUNGY0xrVnVBRGduR1hEZFI5X3FJNEozRU5HS2oyN1FsMS16M2JwUG5vRjhR?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 03:51:38 GMT",
+      "discoveredAt": "2026-12-07T11:42:44.164Z",
+      "sourceName": "Esri",
+      "discoveredVia": {
+        "query": "site:esri.com (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "Esri",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_124073842",
+      "title": "BUG-000188930 for Portal for ArcGIS /> - Esri",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ0ljbnV6M1NKMERzdDB1dHU4LURra0pHRXlkRjFOTVAyQ3BXc1I5RUZBdkRPQm5BdTdaM2pFaW5BV1FmNkQ1ZTFwX1NqVllTekpuaWFEdjc4R0pQa0QzNHVMMEpqVEZCNW9HakdtRmRtdzdtT2k1c25ESm1kRXo1RDFRUkNrNnJqc0dlTVNUa3A0VHdodTZIWm81YXlvelF4eTBiUnFocw?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 03:53:38 GMT",
+      "discoveredAt": "2026-12-07T11:42:44.164Z",
+      "sourceName": "Esri",
+      "discoveredVia": {
+        "query": "site:esri.com (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "Esri",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_263927899",
+      "title": "BUG-000189030 for Portal for ArcGIS /> - Esri",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOY0M5Um1MbjlJY3hyTW9RdjRUZll2RmhCb1NqenlMNjllNmNIWVpuUzRQNEpaVEczd2xveHRkV2dIMHRpMVI5bHVNTFNmdk04UTd6NnRUSlV0Sl93cXJmem9udFg3YTZNaWRxLTZoaURuMFY4T01mWGo1YnhMNlRVdTNGRnlNYnllb2dYS2U4SWEwU01xckFwTWJjamZaUVp0N2J5NUtEMA?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 03:51:37 GMT",
+      "discoveredAt": "2026-12-07T11:42:44.164Z",
+      "sourceName": "Esri",
+      "discoveredVia": {
+        "query": "site:esri.com (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "Esri",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_1020017899",
+      "title": "BUG-000188891 for ArcGIS Experience Builder /> - Esri",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMmJwZVBCelhVNDdOQjdDRDBRNUtnZ3Vhd0RRbzFYLTl6blN1NXd1bXZzUXBEcFhEN0FXd3IyaTJOSHQ2eXM2MkgyeXBNeTY4QUVxbk5SbTJhVmpjRU5HZjhKaUQ0LWFHbkQ5bG1LMFNzWUxzajBXa0VVTGtlSE9JcHpnMUtPSWttbjlWdFRBS2xCMDYyZzR3ZGVsT2lBcEd4b1hGYlBCbw?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 03:53:38 GMT",
+      "discoveredAt": "2026-12-07T11:42:44.164Z",
+      "sourceName": "Esri",
+      "discoveredVia": {
+        "query": "site:esri.com (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "Esri",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_517237429",
+      "title": "BUG-000189102 for Portal for ArcGIS /> - Esri",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPem5mdlhRLU1SSEEtUlpUMGFQMWQ1Y2N5NlBkcU1UVHZFSzRpcmduOEpUR0pHWnpONzdPU21vRWZ6dlZObC1KOVRUMlM4Z20zR3BJbV9fdVJiTVphY2Q1MmtRbGNicWY0NUhHYlZuY1FEeFFSZHNXWGlpNG43czQ4czZnaHJkV3h4bDZ0N2hBMWF4LUd6a1dqbjlIaVF1UzlfOFFPbFBBMA?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 03:51:38 GMT",
+      "discoveredAt": "2026-12-07T11:42:44.164Z",
+      "sourceName": "Esri",
+      "discoveredVia": {
+        "query": "site:esri.com (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "Esri",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_1874649688",
+      "title": "BUG-000188589 for ArcGIS Online /> - Esri",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNclUxU3p5VUhLWEs5WXhaM296Ui1sTjE0V3hzRmZhb2ZzWkNqLThuNnphUUw2RWNrXzFxV29MSHNhcTFlVjFLRzRXQWZZS2wzYVhENExYb21oTEY3UEwwb3g3bURwYlhRbk9qUjcwUzIybGhiYjlkOUowYU01OEtQZVA0UkRZeXFscWlxaGl0QTc0R1lfbjNBTVhEYjhaN1dvLUNUUURrSQ?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 03:53:39 GMT",
+      "discoveredAt": "2026-12-07T11:42:44.164Z",
+      "sourceName": "Esri",
+      "discoveredVia": {
+        "query": "site:esri.com (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "Esri",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_1281367112",
+      "title": "Relief for Nairobi Landlords as County Announces Fresh Waivers - Kenyans.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcG9JZktwbU9XLVlKVFI3NFlrMXR0N1gxMlVPXzRfTlpHRURQblpQaXV6MUtfc1pqR1QtOTl5VnN3Rmswdzl1Z2xxNkFHUEh6dDh5WHZ1dlJVODU5bGJKX2Jxd0ZWSjctQVFjMDk5WDdKQXk1U1FIRURqUlJvcHZUQXFwX1lNbDd2clA3UWZlZ3p5U3RVdGZUSmZzZGs?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 09:21:46 GMT",
+      "discoveredAt": "2026-12-07T11:41:51.925Z",
+      "sourceName": "Kenyans.co.ke",
+      "discoveredVia": {
+        "query": "site:kenyans.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Kenyans.co.ke",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
     {
       "id": "t_1618846989",
       "title": "Residents lose bid to stop arrests over disputed Mombasa land - Daily Nation",
