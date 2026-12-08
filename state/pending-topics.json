@@ -1,6 +1,168 @@
 {
-  "generatedAt": "2026-12-08T01:11:23.080Z",
+  "generatedAt": "2026-12-08T11:55:19.190Z",
   "candidates": [
+    {
+      "id": "t_99370899",
+      "title": "UDA leaders embroiled in bitter Narok land dispute - The Standard",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZGFkZjBRSUdFNTYzTUFJbTNVTEo3M2RQeUx6Wi1CZm5iT1UxYWd3SnkzY3FmU2d2eUJCdUpoLVNibzZ4dzVucEZUWm44QnlTSnloRkd5RVNIaXdmcFpRczRINW9NZTlTMWJHWWNsZExaZnlFSzIzTGZKbzNHM0RLTFhkbTExd1dsLWI4aDlTQ2VkOUpyYUhQTDBXSFFZVUFiZzZB?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 09:25:00 GMT",
+      "discoveredAt": "2026-12-08T11:54:03.571Z",
+      "sourceName": "The Standard",
+      "discoveredVia": {
+        "query": "site:standardmedia.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Standard Digital - Land & Property",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_1384559704",
+      "title": "Kwale Land Disputes - test.standardmedia.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA1TjhCNkZnMVE4cnMwbk1YaFFWSHpCeGIzTl80T2MwYzY5S2s0SVVrMFl4NzRPTEhPNUFId1hHaUdTWFZVbVhBeUpkUlJ2TUdjUWtsSjNDbEFLeHpfNjVTS3R0NVRyak83eUE?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 03:14:58 GMT",
+      "discoveredAt": "2026-12-08T11:54:03.571Z",
+      "sourceName": "test.standardmedia.co.ke",
+      "discoveredVia": {
+        "query": "site:standardmedia.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Standard Digital - Land & Property",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_1393160004",
+      "title": "Man kills mother, dies after setting house ablaze in suspected land dispute in Machakos - The Star, Kenya",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcnZLZjFBYnZLSkNEZTF4UjhrVDZYNEVNNUxPTWNQWG5iN0JOSi04Y3JIRTYyNjF2MXFrQ0wydU96YlQwUDU1ZjU4azgtN3ZSUzhCd2R3R2dpSjNRZng3c1owRTR2ZFZIaHVnYzMtMWFnZ3N4WHlDaFo1aDNzeDZZRzBBTllyeHJIQWlrcWtIV2p1bGU3dVBjLXNyTVd1aTZybVJfX1lsaE9EYUpfM0hTb0gyX1UwcVZt?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 06:10:00 GMT",
+      "discoveredAt": "2026-12-08T11:54:04.518Z",
+      "sourceName": "The Star, Kenya",
+      "discoveredVia": {
+        "query": "site:the-star.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "The Star Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_1231150775",
+      "title": "Court: Buyers of illegally acquired land not entitled to compensation https://t.co/goRkphle4E - X",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5FMGJubEtfUjd4QkR6bTdIdlVCTzJnWE5PRkV6VVJJR2tMb29oUGpPLV9pWHBFRDRjaFBVdFlSdFVaZlpTVVNaRHFONzhFbU14S3JqWGtGcHo0T2I3Wlg1MUZkMDh0dw?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 09:27:08 GMT",
+      "discoveredAt": "2026-12-08T11:54:20.651Z",
+      "sourceName": "X",
+      "discoveredVia": {
+        "query": "Kenya land (site:twitter.com OR site:x.com)",
+        "origin": "X (Twitter)",
+        "originType": "social_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_939230770",
+      "title": "Bringing AI-Assisted Development to ArcGIS Pro SDK with GitHub Copilot - Esri",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaUw3SHFwSmlCeXlBVmVYYU1QN3J6S05BQjBCMy0ybFB5RThiMThuTWUwRjF1dGp0eUEzRGYzbFY5OUdSWDlhSVJYMGFsaElNLVpndUt6dEZNMkZNNFVkM21xTWpVaXRTVEg1RnZ3T2dIU3JZcmdMOWxVSy1pT3J0LU5uSzhPSnZ1WnowSl9fUTdpQVc3WldiNHR6WXJPOTJBaElxbWhST21ZVzI4ZEFtRUVhT3BDZVlnT0NfcVd3MktEcjJKdFdZTnJEcFl4dw?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 17:57:49 GMT",
+      "discoveredAt": "2026-12-08T11:54:58.108Z",
+      "sourceName": "Esri",
+      "discoveredVia": {
+        "query": "site:esri.com (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "Esri",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_1245757054",
+      "title": "CAD to GIS Layout Maps (CAD 转 GIS 布点图) - QGIS Plugins",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pbHp1NXduWDJTTjFvM0twalBuRXRfTnJOUURTb205SXdOQjJqVDVuUUpJM2pEbUEtckhFMHJmcExCQ0dtVkhCRkRvWkFXWDVyRmo5aTQ5Q3hNTmRWdnBMWTFfdnlCNVE?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 14:14:00 GMT",
+      "discoveredAt": "2026-12-08T11:54:59.045Z",
+      "sourceName": "QGIS Plugins",
+      "discoveredVia": {
+        "query": "site:qgis.org (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "QGIS",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_2071518925",
+      "title": "Mystery of surveyor found dead in wardrobe deepens - Daily Nation",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSmJfS2MwQnZ2azhvenowa3FIYldoWnhkbjJDRHVJMkdaVURBY1hhVkdtaTdKczVxdklEX2tZdjRlUVg0aXQzY1JfSTQtUnFhWENib1l5ZmFZZ2g2SU45Umk4UkhkeXIwcUtLRTllbTlqNTdKNzVRWVhzZ0huNXdvYjRJTzlNN3dyWFlMTGx0ZHlNZ083TnZF?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 03:00:00 GMT",
+      "discoveredAt": "2026-12-08T11:54:02.575Z",
+      "sourceName": "Daily Nation",
+      "discoveredVia": {
+        "query": "site:nation.africa (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Daily Nation - Land & Property",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_345765828",
+      "title": "Gold mining in Siaya faces fresh resistance over land rights, court orders - The Standard",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQY3ZBeHE0NWVCT3JKNF9helI2WXd3VkRkOEVKZVdvVmNlU1dTcUY4d1FvbGkxakFQS1h1Z2h5eWlVRHFyb2pJa2pVNUZjTEZUV2FQOGM4dUs5X0k5TlBFTGdCbGlZdUxoMkJhMTE5TU1MSjlPYjdMcmMydzhQTnNUWkxpdTNGOGwtQnlnV1RGZkFMTXNtcW40MkJiSnBBYTV6QzRzTm1GNm1ONWQzelJtRkNxTTZGV0MzMjZZbnJuUWJtRklmcHhLRWItYzU?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 07:18:00 GMT",
+      "discoveredAt": "2026-12-08T11:54:03.571Z",
+      "sourceName": "The Standard",
+      "discoveredVia": {
+        "query": "site:standardmedia.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Standard Digital - Land & Property",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_1348124694",
+      "title": "Ledama dismisses fears of ODM losing ground in Maasai land - The Star, Kenya",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPemZ3S21WVVVFbUYyMGZMSWw5eTNvU044N1dYOHI5NzRqcmphd2ZkcG43N3pBUFkxcmo5NTd3TlRnM0RUbDZTZGsyRGRGRTFRZzNIRkpuSjVoY0NDT0NrUE02MDhHQ1VZU3pGd1JQb3RFbThiSU02NXpfRlhMZjdobzJQeVh1M19WYVRUclY1T2hWcVZJNTc2WnNmN2xfbnNsUEE?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 10:05:00 GMT",
+      "discoveredAt": "2026-12-08T11:54:04.518Z",
+      "sourceName": "The Star, Kenya",
+      "discoveredVia": {
+        "query": "site:the-star.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "The Star Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
     {
       "id": "t_1581951814",
       "title": "Maa Land Grabbers - test.standardmedia.co.ke",
