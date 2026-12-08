@@ -1,6 +1,114 @@
 {
-  "generatedAt": "2026-12-08T11:55:19.190Z",
+  "generatedAt": "2026-12-08T23:01:42.102Z",
   "candidates": [
+    {
+      "id": "t_595498606",
+      "title": "Elderly woman is killed following land dispute in Naivasha - www.standardmedia.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVDY5WFZBRHFwdEJwc0RkYW9JQ0luT1U2eS1hT2hmU2hMeEdzMmtZLWRzNzBSaERVUG5BVThhTzVqTndsR2MwYnJibTNITFI4Y09fQ2EwUlBrNkdZcE9VRE9CdmdOQkxLcFI3VlJnNTU5VUxZdVpfXzZRcnNLN0JSUUZsNFNoUHJJNVpEenY0Yzl5QnRITV96UjY1dkpDRG9lRHpDejd3YzNfZE5VaFprSkpVMUEzWVdkTFlZU08wQWhPNXRodzRkaEtxclZTcWs3UlE?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 21:16:00 GMT",
+      "discoveredAt": "2026-12-08T23:00:25.116Z",
+      "sourceName": "www.standardmedia.co.ke",
+      "discoveredVia": {
+        "query": "site:standardmedia.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Standard Digital - Land & Property",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_1185499949",
+      "title": "Science Satellite Surveillance: Exposing GPS Jamming in the World’s Hotspots - Inside GNSS",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPb25peXExSTJ6bjlVNkh6SHBlbkhGSDFEa0NPbW5OaGk1U1RlaENjNWpqUmN6b1JRY2RBci0yYldtZDBTN0h5a1FFRDQxYlJBLXZ0WFVpSi1ZQTZuMW1vTHBweHdrMGlNalRlcE80dFM0LWpnOWlwNWRCYXNWc0lSRGc0ZUlidkRzZWZKVzdRcG1jaFpLM2Zya0E4VlB3WjQ?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 16:47:31 GMT",
+      "discoveredAt": "2026-12-08T23:01:25.791Z",
+      "sourceName": "Inside GNSS",
+      "discoveredVia": {
+        "query": "GPS World",
+        "origin": "GPS World",
+        "originType": "tech_publication"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_1259720902",
+      "title": "606-acre Uasin Gishu land battle takes fresh turn - Daily Nation",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb2pTWThzMFM4SHE0R2Nod3Vib2hyMFVpbG9odV80ejJEUWhLWFFNTzBQUUg3cFpEWmNzUExoeElJV3hzekZyOFAxTldrZHB4bldTLUNIZk5BWlNqbDM4YVEwWE92eXJFdDNJZEJBV0toQjNCWl84cGtpcndKSFp6ZmRXUi1UeE9TX2RHZl9Ta2VPTFlOc2x6bV9vcXpySmpaNG1FLUNRZDVybDQ?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 14:00:14 GMT",
+      "discoveredAt": "2026-12-08T23:00:24.037Z",
+      "sourceName": "Daily Nation",
+      "discoveredVia": {
+        "query": "site:nation.africa (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Daily Nation - Land & Property",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_705485828",
+      "title": "Office Christmas parties could land employers in legal trouble over photos, videos - Daily Nation",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZW01QjhFR0VqZUR5NHlEeFg4SUVXUHBJNGs1bnhtWDNmRU0zbFU1M1VXbGk3cFREN3kyQzctcEkyQnNQdkRiUUtzVkd1TUk3cGFlZkpRSzUyU0NXSmpuN3ZrVGlRQ3FJRGltTTIyX2Z5ZjU1Ny1IY0ZDNlU4Rkk1MFRpYnE2X0R5YmEtcDBZTnptLVFiMkNOOXJlUy0ta0VwdjQ0UE5wTmQxa3Mtb0Vtc2czZmhsRGxFRWVHamZBMk1OUVpLcFJfWTZ6eE5Hdw?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "discoveredAt": "2026-12-08T23:00:24.037Z",
+      "sourceName": "Daily Nation",
+      "discoveredVia": {
+        "query": "site:nation.africa (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Daily Nation - Land & Property",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_2087048583",
+      "title": "EACC probes how public land was used to secure Sh40m loan - Business Daily",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaWR4S3BnZGxhb3M0S1Z1d2hqUHJ1R2Zpdi1xYWdhOWlKQjE5MFhSSFFOWUJROF9rQl9kX0VZY2J6b0dYeUN5RVZpRGRjQzhoeFZGbWNGMHJndENWd2Z6aHR0eU1tOU1tdmQwN00zS2xfQms5bmRTVUxKSU54enpHa3R6cjdxSDA2NWZBRHZ4clFBQVlsWE1wRHNnZnVCZ0FsZmg0YjRtNlhZby1nT0pCWDYtTQ?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 14:00:00 GMT",
+      "discoveredAt": "2026-12-08T23:00:28.010Z",
+      "sourceName": "Business Daily",
+      "discoveredVia": {
+        "query": "site:businessdailyafrica.com (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Business Daily Africa",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_889184206",
+      "title": "Kenya Property Developers Association (KPDA) wishes to congratulate Koroga na KPDA cook-off competition teams for their outstanding performance at the just concluded KPDA End-Year Koroga held at Barrels and Stools,Westlands Nairobi. Your culinary sk - LinkedIn",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNc1Vla0FRRmcxU2ZMQllta2VCREhyRnVvb3BKMDVRbkFrTFJyVXVfWVllQXM1TldLNS10TURuM1loNTEzNnpxRG5Mb0pQRXdYTmtXRnBzVmlKQW1ETUo1YUNOU2xmZjlKX3RXUjRrZ1M2NHd6MWhQVWRucVh5cERGSHZOVDBvRXVXUF93U19MQ3VYQlY4U3Y3MUF6UGJfS0w1SWluRjdaYkwybzR4Sm1OT2hNMFBVSm1fYkRZT0ZMV2ZsZ1FFUGlHQXJjMS16cUVkR0J1OEtyTGxSLTg2N2l5UVR3OHVVT3k4MEE?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 12:43:17 GMT",
+      "discoveredAt": "2026-12-08T23:00:45.430Z",
+      "sourceName": "LinkedIn",
+      "discoveredVia": {
+        "query": "Kenya land site:linkedin.com",
+        "origin": "LinkedIn",
+        "originType": "social_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
     {
       "id": "t_99370899",
       "title": "UDA leaders embroiled in bitter Narok land dispute - The Standard",
