@@ -1,6 +1,195 @@
 {
-  "generatedAt": "2026-12-07T11:43:06.064Z",
+  "generatedAt": "2026-12-08T01:11:23.080Z",
   "candidates": [
+    {
+      "id": "t_1581951814",
+      "title": "Maa Land Grabbers - test.standardmedia.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85WUttbF9neTMwbVhmRUVFS2hZdzdvZjJxeGJPT1JLZ3J1bk5qcm1EbmJlTVZEZUZJNUY1WV9lSC1ZTWdobTJEZ0ZncGRPX0lsbHcyaXhhbHA1bHUweE5zRDJLV05vU2M?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 21:14:58 GMT",
+      "discoveredAt": "2026-12-08T01:10:03.912Z",
+      "sourceName": "test.standardmedia.co.ke",
+      "discoveredVia": {
+        "query": "site:standardmedia.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Standard Digital - Land & Property",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [
+        {
+          "seriesPartId": 7,
+          "seriesPartTitle": "Public land grabs (riparian/road reserves)",
+          "matchedKeywords": [
+            "land grab"
+          ],
+          "weight": 1
+        }
+      ],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 2
+    },
+    {
+      "id": "t_747984840",
+      "title": "Land Fraud Cases - test.standardmedia.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8wbzBub3VoczM3YlQxU1EzMDJVSzJ5Uy0zVTJMM0s1RVVEdTJ1bnFENS1wS2IwZzdCT0VKZmUtU19fdEFRaHp0MEpMcDdHMG9oMElSNGJjSHh4bzJOMExPOHdBa2xQdw?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 08:38:34 GMT",
+      "discoveredAt": "2026-12-08T01:10:03.912Z",
+      "sourceName": "test.standardmedia.co.ke",
+      "discoveredVia": {
+        "query": "site:standardmedia.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Standard Digital - Land & Property",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_534243482",
+      "title": "𝗔𝗥𝗥𝗘𝗦𝗧 𝗢𝗙 𝗔 𝗟𝗔𝗡𝗗 𝗙𝗥𝗔𝗨𝗗 𝗦𝗨𝗦𝗣𝗘𝗖𝗧 A 70-year-old man has been arrested by detectives from the DCI Headquarters Land Fraud Investigations Unit (LFIU) over a land fraud scheme involving a four-acre parcel of land in Kamulu, Nairobi County. The su - X",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1pZHZhWnJnRnZSWWNOYjN3NkNzS2VIcXNjUVFUMEVZM0lobXozVzJmbWFqOEpTamlsY2VhamgtZXFVNWppMXJzVDFJUkhqWUVXTjhDX1dsOEZSbWs3NTJV?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 17:30:14 GMT",
+      "discoveredAt": "2026-12-08T01:10:22.393Z",
+      "sourceName": "X",
+      "discoveredVia": {
+        "query": "Kenya land (site:twitter.com OR site:x.com)",
+        "origin": "X (Twitter)",
+        "originType": "social_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_1902093138",
+      "title": "Nairobi landowners get 16 days to clear principal arrears under 100% penalty waiver - Pulse Kenya",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTnB0Q0tmZHU4RS1RRlVDSi1ITkFTV0RveUhVQjgxSWFZRmZNM0VsRWY4bXd4X2JwZVN2UUFpS0EyNkJHTGF3UEQ1SEgxYVU3N3Z2UG1ycGd1ZURnRmtjR1BpSU8tcy1FREVONXFBcnlVa2pvTDlzR3NsZlY4WlJqR0V0N1EyNWFrNlpjWWtoeThEVlRTczhhWW5GNXVXZTJ3NW9HY0R0UkNMWVljNF9lVjNHYVBYaUVKY01oMUN0ODh2OXYwYTdYQw?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 10:17:28 GMT",
+      "discoveredAt": "2026-12-08T01:10:44.678Z",
+      "sourceName": "Pulse Kenya",
+      "discoveredVia": {
+        "query": "land rates Kenya",
+        "origin": "general_land_watch_term",
+        "originType": "general_land"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": true,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_1145559255",
+      "title": "Sakaja gives Nairobi landowners until December 22 to clear arrears - 5050 Markets",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9qeGFRY0tPRlc4Qzk2d2VuWGNfOWxBbHlQVVJELThkd3FSMmZPYjZSVjIyVFJyRUZkWng2OHdnRnI1cmZDeF9SSHpveGFta1B6OUxNcFItaWF1VF9iakgxME1GN3VjYnozZmJLZzd5MVFMQ0NF?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 11:49:36 GMT",
+      "discoveredAt": "2026-12-08T01:10:44.678Z",
+      "sourceName": "5050 Markets",
+      "discoveredVia": {
+        "query": "land rates Kenya",
+        "origin": "general_land_watch_term",
+        "originType": "general_land"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": true,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_1838824561",
+      "title": "Mapping and reality capture software - Hexagon AB",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1wYU9sNU9nMGRMWlIzY1huVGxpXzJzVDFVMWw0aU1ZOFc5X2hIWTdrYUFjSE85R1k2OFJNR296UnRBOVY4RWFmaGZndTF2UzF4T2Rid3d4OUhMYlJ1cFFEeUhyZ2Y3MVgtYXY0WF9UZUdNbnM?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 17:28:37 GMT",
+      "discoveredAt": "2026-12-08T01:10:54.758Z",
+      "sourceName": "Hexagon AB",
+      "discoveredVia": {
+        "query": "site:hexagon.com (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "Hexagon AB",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_641695238",
+      "title": "Crypto, cars and Ruiru land: Where Sh54.8m US student aid cash allegedly ended up - Daily Nation",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOd0ZxZkF6S0xUdHZLMkUyMER6MEo1QVl2YmFDNFhFM1RYZ2Jaa1VwQ3dNZnhzWlVBYnNsejdOUzQyZlNEbXMwdWxiVnJzNEszZ1FtQTJKejRaOHBYTDE2cFZXbnlBaTUtS2VCd0tLaVgzOVUxa1lEdHo3RXgwaElSQ3NLU2hhSjBkc3lnYVNuMlIybWd6V3JSc3BZcXJsajVXLXdfaXVWRDVOUHJGRzFyNFM4NkdFMl9sb1FZMHJR?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 17:15:55 GMT",
+      "discoveredAt": "2026-12-08T01:10:02.811Z",
+      "sourceName": "Daily Nation",
+      "discoveredVia": {
+        "query": "site:nation.africa (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Daily Nation - Land & Property",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_1038502073",
+      "title": "Chelogoi Lower Kabete Land - test.standardmedia.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE41NWJ2VHdVVU1reU5KeTIxSlFkQzdySkU0VHNYMXB0RW9WZTc1VnhVMHNJV0hpLUVJTjM5UnREbUI2Q09qR3M4TVdCS09mc2x2WWdRNThMU2JDQmYtQVlxYVNYY25EY2R3dF96Rk12MFJXVFU?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 21:47:27 GMT",
+      "discoveredAt": "2026-12-08T01:10:03.912Z",
+      "sourceName": "test.standardmedia.co.ke",
+      "discoveredVia": {
+        "query": "site:standardmedia.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Standard Digital - Land & Property",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_824529796",
+      "title": "Appeal court backs DCI inquiry in Koinange land fight - Business Daily",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdFpPcEl1bUk5N1JKN2xpUkg4Y2pTUGZUOE05aEplSkFtQTNKZDVLNVVBUlIzblAxTkRSOGxkakhlQlBVa082amhOSFQyZThlNXNVREVrWEpqeTFES2hxc3VQN1hDLWRDRHp3UTdHRTA4bDNKeGVWYnZuTnJEYkUzU0RpckZGOEhkNmF3QUZfYzk1azhaT29RcU9LcXlLaWtIQ3ZQaHhmc0NQcHpPNVlOdTk5bE5ScnEwa0NFM1Rn?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 14:10:00 GMT",
+      "discoveredAt": "2026-12-08T01:10:06.796Z",
+      "sourceName": "Business Daily",
+      "discoveredVia": {
+        "query": "site:businessdailyafrica.com (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Business Daily Africa",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_1931906773",
+      "title": "\"I'm starving\": Kisii man who sold ancestral land to move to Qatar now stranded - Tuko News",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOczdoN2dyRkRIbVRianNkMkxQMGNHU2U2T2E4cjd3RXJNUVNuak9rRGFENmtpeWtiSVFXcko3QVVoZlNKb1BCS0g5UzBMUU1GUjJJWEJzMUJHd1VsejFGaGg4Q0xEdHVyZjF5c3VIUjdfTFVpb2VVRk5MQVhLVGk5NERUUVZJR0N6QjFzeldwemJWY2YzcVc5Z042dTlfZTBZV2ctSC1B?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 14:37:37 GMT",
+      "discoveredAt": "2026-12-08T01:10:08.769Z",
+      "sourceName": "Tuko News",
+      "discoveredVia": {
+        "query": "site:tuko.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Tuko Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
     {
       "id": "t_1115066100",
       "title": "There are many illegal land titles out there - www.the-star.co.ke",
