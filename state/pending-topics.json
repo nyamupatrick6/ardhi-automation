@@ -1,6 +1,114 @@
 {
-  "generatedAt": "2026-12-09T07:44:18.237Z",
+  "generatedAt": "2026-12-09T23:03:24.905Z",
   "candidates": [
+    {
+      "id": "t_1851617111",
+      "title": "Caves, wild fruit and charcoal: How Tigray’s landscapes became a lifeline during war - Daily Nation",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYmlGa29QU2VCbUNTQjNSTlVHd2tiTEZjVzdRVkJLangzWDNid1Y4LVJGakpQczZ3MXltRURTclkxc2hjMVlUNktMS3AzWnlQWDVXdF84SU9VdTNDUGYyR0didDdWcFJNWDA1M1pYeDdheWRWM1NJS2thcjU1VFBKVGN1eFFUTzcyZEN6cUtoa05UcmtRRDFQTkJDeVY0TjdQaFZiY251RnFhR0U2S0pSdXBEM3QtcVRLNVRIU3VqdXI1VkdOeV94akNRYw?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 08:00:00 GMT",
+      "discoveredAt": "2026-12-09T23:01:58.725Z",
+      "sourceName": "Daily Nation",
+      "discoveredVia": {
+        "query": "site:nation.africa (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Daily Nation - Land & Property",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_1694137381",
+      "title": "UDA leaders embroiled in bitter Narok land dispute - The Standard",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVXoxekpad3FnZ0g1X2cxUzkzaHBRWjBRSFBaWFNIWHdRdVpfekpzMTdrcXJabWlBOUFGcmZMcWJQcjJvRFZuVnBHUEdkNV93YS1vZzF0LVNyLVAzbm9WejRIVFgwOHlZenFvS3c3S2RyYlF3b21yVXVCRnJkNE5ueTFtOGJUbnA3RHA5S1lyUnZUZVp3dkVpUkdCZ3gzamtzNHB1eWpaT0FWMkZKUnpV?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 09:25:00 GMT",
+      "discoveredAt": "2026-12-09T23:02:00.042Z",
+      "sourceName": "The Standard",
+      "discoveredVia": {
+        "query": "site:standardmedia.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Standard Digital - Land & Property",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_321264290",
+      "title": "The Hidden System Behind Kenya's Land Fraud - LinkedIn",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNzdrZ2RzZWN6ZDJ6b2VYaklkMXl1Q3RRV0lWVXU5dTYwTUNYbFVFY0xKb0RNYW1kX19paDJKaldvd29MMGxocy11SjJkSVE4VFNZWkJ1TDhVb3FDY0RnSGhTb0F1ZWNpTC1wTFp4Rmw5OGNLYUFKdHhaRkdYaFZYMzhja0ljT3dEcGh6QjI5SW5vaFlGVThrQzNNS0FQNW41X2dxaks1X0ZLYm9tYnc5SWdhandZN2x3bTB6MC0zNA?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 08:09:13 GMT",
+      "discoveredAt": "2026-12-09T23:02:21.575Z",
+      "sourceName": "LinkedIn",
+      "discoveredVia": {
+        "query": "Kenya land site:linkedin.com",
+        "origin": "LinkedIn",
+        "originType": "social_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_905995608",
+      "title": "Narok landowners urged to file compensation claims for SGR extension - The Star, Kenya",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTFZtTmtzZlV5MG9DZ2ZGdG5peXlaZkR6U1NEbi1NbWVLM0FodkdmYmtZbUsyUkNOREpCcW81V0M5c1FfV29yN3ZjWnNhZllHMkh5SVYwZEIyRmtZWnJfcEREYkFiTGlzSmpEeGZsNTUzRGlRN3JJa1ByX1JXUVNERzZFQWZhcXkyYTVYM0tIeTZHX2ZTV2wtdXJjdXBLOTg?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 09:45:00 GMT",
+      "discoveredAt": "2026-12-09T23:02:25.169Z",
+      "sourceName": "The Star, Kenya",
+      "discoveredVia": {
+        "query": "National Land Commission investigation Kenya",
+        "origin": "evergreen_watch_term",
+        "originType": "evergreen"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_1677765626",
+      "title": "Geospatial Technology and Sustainability: Building Smarter, Safer, and More Efficient Operations - Chcnav",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZXJNRHlNZjd5S1dQZmlHaVcwT2N4b1VZeGhBcVZ3TS00Z0J4WjgyWTBnOHVNSTM0VzNIbzNUR0dXdFJ6alZQM19qaElFV05xY3A2QVRMYi00RFJPSW1pZ1g0eHZBMHR2MVZsY2dTdDRtWXRiOXFNSnlGWG5Nd2FtaWkxbHpoZUVRdEQzYkhub0hnWkt0YlZtWTZVblQ2bHA0c0xERTc0eWp2M3EzMENjWlVSRTNiejl1NVV0VnpQUFZTcXVGR0lDZEtLUUI?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 12:03:56 GMT",
+      "discoveredAt": "2026-12-09T23:02:58.031Z",
+      "sourceName": "Chcnav",
+      "discoveredVia": {
+        "query": "site:chcnav.com (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "CHCNav",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_1118957425",
+      "title": "Software Development Engineer I – AI Assistant, ArcGIS Enterprise - Esri",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wcHJ2NmNwSnVfMS1HQmdYdmNmemZ2WDZES3l4VG1ZaU5FM0xKTnRPbUJWZEwyQ193M0F3YWZQY1c0ZnIzT1RtZUYyZW9wOWJRVC1FR3BXRmQxWEpUMkk5UzVmTTJXX3hE?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 18:03:28 GMT",
+      "discoveredAt": "2026-12-09T23:03:00.162Z",
+      "sourceName": "Esri",
+      "discoveredVia": {
+        "query": "site:esri.com (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "Esri",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
     {
       "id": "t_936401806",
       "title": "ALARMING: Kenya has officially started commercial oil production, but the government is now seeking an additional KSh5.2 BILLION for land acquisition and resettlement in Etom, Agete and Ekales oilfields. But here is a HUGE concern: approximately 3,600 p - X",
