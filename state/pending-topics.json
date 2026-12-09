@@ -1,6 +1,186 @@
 {
-  "generatedAt": "2026-12-08T23:01:42.102Z",
+  "generatedAt": "2026-12-09T07:44:18.237Z",
   "candidates": [
+    {
+      "id": "t_936401806",
+      "title": "ALARMING: Kenya has officially started commercial oil production, but the government is now seeking an additional KSh5.2 BILLION for land acquisition and resettlement in Etom, Agete and Ekales oilfields. But here is a HUGE concern: approximately 3,600 p - X",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XZWgtOUFPREZLbzhVc2xDZWNBUVd6MGxhY0M3c1BCdzVFeG1XaFloeEh5OVd6MnN0ZFMzZTNWNDdfRFQzcmt4emVIMTQtWkd3SzV2YWFGZ0VWdEZ6S2gyczhnRXFXcDQ?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 02:35:00 GMT",
+      "discoveredAt": "2026-12-09T07:43:14.841Z",
+      "sourceName": "X",
+      "discoveredVia": {
+        "query": "Kenya land (site:twitter.com OR site:x.com)",
+        "origin": "X (Twitter)",
+        "originType": "social_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_1822023520",
+      "title": "Sakaja gives Nairobi landowners until December 22 to clear arrears - 5050 Markets",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxMlhCTExRZGliMFg5cFJMZDRtWEJ5cTJpd3BhSlBHZ3ZJN3BQYW5adkUtV2ZxUE5mSVJld2x0UUFINnRUYnJtQmh0Y3FhM1Y4a1RrM2E0U1FIX3FCd3lreFNFZlB5bEwzQkpMcTZlOUkwTnA3?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 11:49:36 GMT",
+      "discoveredAt": "2026-12-09T07:43:36.142Z",
+      "sourceName": "5050 Markets",
+      "discoveredVia": {
+        "query": "land rates Kenya",
+        "origin": "general_land_watch_term",
+        "originType": "general_land"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": true,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_405022945",
+      "title": "Plugins from gis-akademie-alex - QGIS Plugins",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5RaUV0RDF3TmxfOUp4UndLT0JrVkphNlFESHhXN1FlV3JnaXFCcTBhc0t5Z1dMbzVmTjExcFJjaVh6QmJQU1J3TVZaYjNLYkpwblRHUXpwbGh5STlORVBSdV9KZFRYd21wQmx3RjJR?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 14:16:46 GMT",
+      "discoveredAt": "2026-12-09T07:43:54.136Z",
+      "sourceName": "QGIS Plugins",
+      "discoveredVia": {
+        "query": "site:qgis.org (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "QGIS",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_988581183",
+      "title": "Geospatial Agentic AI Can Help Govts Improve Public Services - SME & Entrepreneurship Magazine",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObkw1ZENNREl0SkVwX3ROVnQ5SmV0Y1dJcm9DRzNveVJteVBLRTVFTDVrY0gyd1dzeFBXM1VudHktQ1hmbURsVjRGdHJEQ01VcUlaRl93dHBDdmdZcUNyMlpVUjYwNVdVb3MwSzZuMGh0RmtHSmN4Z2VidWpiSlNQeEVYRE8?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 04:00:25 GMT",
+      "discoveredAt": "2026-12-09T07:44:00.565Z",
+      "sourceName": "SME & Entrepreneurship Magazine",
+      "discoveredVia": {
+        "query": "Geospatial World",
+        "origin": "Geospatial World",
+        "originType": "tech_publication"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_1670117325",
+      "title": "EnSilica to Develop Resilient GNSS ASIC for Anti-Jamming and Anti-Spoofing Applications - GPS World",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTXVBbHNzaHlWdlpmaFZOQTV3RFRXZExCbHRBZk5EWjhxQUpMQnVNUmo4YU8yVDN2R0loWnYxQ2tzTVdjZWR0bEpzU1owcGZsQVJvd3ZUOHZydk4xdjhuZHVmN0VTLXVRcXMwTklpb0VJanhvdnhGdUxoSG9xRmU0b2RiaVpUTjhCQjhZc1hLYU9lRHo2YVlWTWNvOVBpX2gzend4NWpkRGF2cFJUR1JWbjREYw?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 04:25:24 GMT",
+      "discoveredAt": "2026-12-09T07:44:01.488Z",
+      "sourceName": "GPS World",
+      "discoveredVia": {
+        "query": "GPS World",
+        "origin": "GPS World",
+        "originType": "tech_publication"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_494717838",
+      "title": "SpacePNT to Supply Advanced GNSS Receiver Technology for SWISSto12’s HummingSat GEO Platform - GPS World",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOHFCX1hwdGdjbjlCeHNVUDlLZ1pCT1A1djI4WDZaeVVqN3NJeGxlUk5xSTdQRHNqWkJienFZWS1vbDRrQU9VT0JDY0Npdk5xTy1RUl9VODloczJZd1lscldpeUt6cHk4OHRQcWVqNXNOZGlPWFJmRE9OaC1WZ1U0ZkM4RWNzbndXXzFJMGhFY0JySmtBdjRFWDctbEJ3NURzMmJnRFRGQU9RMGZDUXJBclFUOFZlOFl0?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 04:01:42 GMT",
+      "discoveredAt": "2026-12-09T07:44:01.488Z",
+      "sourceName": "GPS World",
+      "discoveredVia": {
+        "query": "GPS World",
+        "origin": "GPS World",
+        "originType": "tech_publication"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_1805369703",
+      "title": "Quantum Systems and LightWare LiDAR: autonomous flight, anywhere - sUAS News",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeG5ZQWsyYzZabDJUQ2d5VXl6c3dMUjRlS0lncEp4WnZ4Tkp4cUhFc2VQQ1VXdjVhZkZVRnFTWnh0YXpCekF3V1p6c0dwcjFra3o1V3BDdXB4RnJ0SzNUMUZpbm02bHo3enJNY1RISUR3T2l0Y2VMYUJjelZ1UUJFdGdxeEF1MmNUY3lZT0VxRlVCbTZ6RmxKbTNzYTc?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 13:00:19 GMT",
+      "discoveredAt": "2026-12-09T07:44:02.437Z",
+      "sourceName": "sUAS News",
+      "discoveredVia": {
+        "query": "sUAS News",
+        "origin": "sUAS News",
+        "originType": "tech_publication"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_629996191",
+      "title": "Mapping Beneath Saraburi’s Forest Canopy with UAV LiDAR - Unmanned Systems Technology",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdmtVeHBTRzVYQnZkTi04dU1VZ0JGdkFTaF9IeS1iQjhOUU1BNFJTYmJOTkx1Q01VWVRIbDk5V0ZIUG1lOXI5YVVQV0xyLXl5ZVV6QkNfaEc4T3VORnpfdVpIMkV3NURjRDFMNmhmaF9zUzVGdDhsNF9IR0NwY1lmVEItdDBDVngycFNuNmlleWQyT2JlZl9mVzlqZHVjOGJONF9xUUk4ajQ?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 05:53:09 GMT",
+      "discoveredAt": "2026-12-09T07:44:11.592Z",
+      "sourceName": "Unmanned Systems Technology",
+      "discoveredVia": {
+        "query": "UAV mapping technology",
+        "origin": "tech_watch_term",
+        "originType": "tech_watch"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_1094508303",
+      "title": "Migori miners challenged to plant trees to help restore degraded land - standardmedia.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdjI4S0Zxbmg2X3hxR01OWXZlRlBZaTVCZ3BHOHlSWUdDaTRNR3dRSFAwVjR3emhlNk55amhLVERJRVl5dTNodUNpUHlndkkzZkJXWlNsendnNTFvR2x3c19TdjhKZmFQNkZ4T2E1RmpEdUNlbzVhSHZkejM2LWhyYkh1LUM5SGtTbEV3NGN3ZGJfWVBxQXJWMjBaRlpoZ3gwUFZyV0kwVUN1Rk9wQmZLaFEtakw2ZTYyYnMyckRDS3NVdGtfQlI3Z3UxZHg?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 13:43:41 GMT",
+      "discoveredAt": "2026-12-09T07:42:54.119Z",
+      "sourceName": "standardmedia.co.ke",
+      "discoveredVia": {
+        "query": "site:standardmedia.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Standard Digital - Land & Property",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_1828604767",
+      "title": "Land Governance Programme Manager - airtime.standardmedia.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbGRpUDc4LUJSaFZlVEhHZnFocFZiQ0hHUEJsRHVUeHcxUHkyUUNIWUUxSnVrMGs5MWhWZm5uUzUtQXFRZ3NoeUJ5SkZJYkI3N21kdGNma2F2Mmljcm15dDhTZms3RFdteDQwUXlnSkNjdlZzZHpHZFpzeWUwQjNadQ?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 19:27:56 GMT",
+      "discoveredAt": "2026-12-09T07:42:54.119Z",
+      "sourceName": "airtime.standardmedia.co.ke",
+      "discoveredVia": {
+        "query": "site:standardmedia.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Standard Digital - Land & Property",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
     {
       "id": "t_595498606",
       "title": "Elderly woman is killed following land dispute in Naivasha - www.standardmedia.co.ke",
