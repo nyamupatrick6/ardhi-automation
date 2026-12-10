@@ -1,6 +1,203 @@
 {
-  "generatedAt": "2026-12-09T23:03:24.905Z",
+  "generatedAt": "2026-12-10T11:20:43.358Z",
   "candidates": [
+    {
+      "id": "t_1325973784",
+      "title": "Don't fall for scams: How to verify title deed, transfer property on Ardhisasa - Tuko News",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRFF5LVJ6NDJic3VkOE1WdUZlN0ZRVHBoQ1E0VGFrak9TR1I2WkRMeUpleF9PTWJhX1JMTGszeVI3aHVoeXhoR2FsVUVaMDdrTklWRWR0QTVDTGRhaEJFQkpjTzAzbmJJZ2xSTm5iSU9ub1gybjVwWTVxZXdyd3BOVXM5d3ZHNkxCZGJYRHlmLU41d01zNEY1NUI3TWlGQnpKUjFrQjIyVlp3ZUkxSDdreEZqckZJZw?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 16:58:46 GMT",
+      "discoveredAt": "2026-12-10T11:19:27.319Z",
+      "sourceName": "Tuko News",
+      "discoveredVia": {
+        "query": "site:tuko.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Tuko Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [
+        {
+          "seriesPartId": 2,
+          "seriesPartTitle": "Ardhisasa digital records",
+          "matchedKeywords": [
+            "ardhisasa"
+          ],
+          "weight": 1
+        },
+        {
+          "seriesPartId": 8,
+          "seriesPartTitle": "Pre-purchase verification checklist",
+          "matchedKeywords": [
+            "verify title deed"
+          ],
+          "weight": 1
+        }
+      ],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 2
+    },
+    {
+      "id": "t_1579431643",
+      "title": "B_kal + S_kal GNSS LogWin Filter - QGIS Plugins",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5PQ2lDODdLTGtZOWJOdnJSbDJLZ3d2OUpOb2ZCVkd5MGJGRy1TcDk1RmJyVVd0YkZCNFFPOEV2SWRoSEpBXzBmZ05nYU9teWRkRU9mSER1aDVTd1Y2?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 22:34:00 GMT",
+      "discoveredAt": "2026-12-10T11:20:20.238Z",
+      "sourceName": "QGIS Plugins",
+      "discoveredVia": {
+        "query": "site:qgis.org (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "QGIS",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 2
+    },
+    {
+      "id": "t_1675796845",
+      "title": "Court cancels Mama Ngina University title over primary school land dispute - Daily Nation",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObTJIRGE3NGd0cVBOel9ucGkwOF94Tk9CeFJVcmFTd2h1YzlZVzNKSHR1Ukxjai1nVTJ5aU1NZWRmQkVfak9aNnVoeVpJRWJaa3g4dkhVYTh4YmFvWnZXUVhtYUUzVW9RelF1SXVTdTZnOVVJV2VsUEQ4eDN2UUZIdTRQZk55OXYtQmhpT0NmekdPVThwd1J4WGpnQng3MEotWjloOGZwUlNaTkh3S05sb2JYRHpIR1hmdi1hamZ6VDVYSVhR?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 08:08:48 GMT",
+      "discoveredAt": "2026-12-10T11:19:21.367Z",
+      "sourceName": "Daily Nation",
+      "discoveredVia": {
+        "query": "site:nation.africa (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Daily Nation - Land & Property",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_270413090",
+      "title": "Mapit GIS - QGIS Plugins",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GY3lKcDNTM3VMeUcyREgzOFZ4VXc1anI5OEVLSm9oa3gxRmNuQnlkZ3ZqNzdzQU02RkQ0NmVIV2hfbzMwVW9oX0gxU3A1c0IydmgxLU5R?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 22:13:00 GMT",
+      "discoveredAt": "2026-12-10T11:20:20.238Z",
+      "sourceName": "QGIS Plugins",
+      "discoveredVia": {
+        "query": "site:qgis.org (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "QGIS",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_1219068183",
+      "title": "Aerial Survey Flight Planner - QGIS Plugins",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1vbW1lakZudmRuNnltbmZUcHV2Sl9jQjlISl9UTkRRYVB4UTBidEJyMEtRUEFWWXFwZU0wY3dwTjNFdUQxcFJ1em5QdkRfR3AyTVc1UC1icDA4aEwwYXJtQjVwcE5mTHNhUXFyUnJTVQ?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 07:22:00 GMT",
+      "discoveredAt": "2026-12-10T11:20:20.238Z",
+      "sourceName": "QGIS Plugins",
+      "discoveredVia": {
+        "query": "site:qgis.org (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "QGIS",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_1957917864",
+      "title": "Plugins by 点点 GIS - QGIS Plugins",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1CeDJ2RmJOUWIxQzN5a3VhSDF0UTBfUUxGMzZLVk1zeXI1Y1ZFY1poV05McHAzQklpU1pIaXo0Wm0wR0xrazlCTm9GdXdiSmRsZUZzRDRDVGlEeDNOSEdiZ3dOZlhlWlVKLW42UTR6RmkwVE0?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "discoveredAt": "2026-12-10T11:20:20.238Z",
+      "sourceName": "QGIS Plugins",
+      "discoveredVia": {
+        "query": "site:qgis.org (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "QGIS",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_1983757059",
+      "title": "Cintoo connects AI assistants to reality capture data - GIM International",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMlZOVGZWc0dLbThkY1NSaVZrZTVzMHNiakN5QWdudEtRbnh1S3dTTER2Zkl0WkJrLWI5NzRWVWo4UVBSQlB4eV9nbWJMeVFnTG10ZVQyNUV2Vm9scG5SdjhOVkNGUl93R29wN0d1WHFkWjFxVEdjMUYzaF9oaHRHQjdMMmdvejNOUldxQWpjRUt2TUVTZ1Fz?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 07:52:28 GMT",
+      "discoveredAt": "2026-12-10T11:20:21.251Z",
+      "sourceName": "GIM International",
+      "discoveredVia": {
+        "query": "GIM International",
+        "origin": "GIM International",
+        "originType": "tech_publication"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_1965090925",
+      "title": "The Most Observed Planet is our Earth from Space - Geospatial World",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTGQ3QnhtS0g0Ul8zR1VFdHZtYzdtVU5ld0JDZ1A5TWhESDRWZGVIREFRV2FrT3pzaGlXVmdRS1pmRGpzdlBYbzVlWWZLb1hPR3RXWXJBMkNjYk9ZMHRhQU5sdFd1UjJTN3NYV0hQTlV3Q01aSkVXa05xdGlXTk14ZTkyTHI4XzlINTdWZw?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 10:22:09 GMT",
+      "discoveredAt": "2026-12-10T11:20:23.207Z",
+      "sourceName": "Geospatial World",
+      "discoveredVia": {
+        "query": "Geospatial World",
+        "origin": "Geospatial World",
+        "originType": "tech_publication"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_236323447",
+      "title": "Where will artificial intelligence take geospatial in 2027? - Spatial Source",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaDBzdGFmZk5qeEpSMDItcmNPTTJMa3daRXVxZVF0WHktc05TRElOS2Raa0YxV1RkM3pBUmlRVnZFRkFNQi1VbThnWmc4T2ZYcXRRV3ZjTzNZMllTbVdObWwtbVM5UmRnalFxTXVJcWJvRlc1eWVnRHRPcXFXVlg2Qkx5ZVUzOWtrc0ZqQ0hQanJEVHR4VG4w?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 05:59:08 GMT",
+      "discoveredAt": "2026-12-10T11:20:27.298Z",
+      "sourceName": "Spatial Source",
+      "discoveredVia": {
+        "query": "Spatial Source",
+        "origin": "Spatial Source",
+        "originType": "tech_publication"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_359401003",
+      "title": "Sifuna lands in JKIA from the United States | TV47Prime #TV47Digital #TV47Prime - TikTok",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GZF9PY1FxVGJFR1JmRFpHTVVINUFuamw1UkhsS0VHaFpIVVFfWVBMLTNETGo1NWlkLU1YT3Y3TVBDX1paQ1R0Yll6a0piSjVzV3R3bDVaU3Q3eUp3V3JCMTRnVnFBd3ZJ?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 19:59:59 GMT",
+      "discoveredAt": "2026-12-10T11:19:41.414Z",
+      "sourceName": "TikTok",
+      "discoveredVia": {
+        "query": "Kenya land site:tiktok.com",
+        "origin": "TikTok",
+        "originType": "social_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
     {
       "id": "t_1851617111",
       "title": "Caves, wild fruit and charcoal: How Tigray’s landscapes became a lifeline during war - Daily Nation",
