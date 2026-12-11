@@ -1,6 +1,195 @@
 {
-  "generatedAt": "2026-12-11T04:31:44.263Z",
+  "generatedAt": "2026-12-11T21:22:47.650Z",
   "candidates": [
+    {
+      "id": "t_1123527297",
+      "title": "Court allows EACC to recover Sh34m public land grabbed in Limuru - The Standard",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOXFra3lSUk9fWnFMQVZFN3A1UVRiNEJVTmY2ZExrME5lTkZyODZlcGYxeDlTV0IwTUZNNGw4MERZZmxjQWFrZ05ib2ZnMkhocWdRSnQ5b0JWQVlOTFRXa3AyYUVyTXBFZ2FGMFY2SXlZNFNVa0ZhWERXa29jTXBzcFdaNDBuNnpZUW9Rcmg0RVNfVkl2VGlmMGlSZm15Mk5PcE5zNEpseWlHUy1nLXJtLUdHRDlwNzV5ZGdUN3UxU0dYell2UGZyTVV1TVl4UQ?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 06:30:00 GMT",
+      "discoveredAt": "2026-12-11T21:21:29.971Z",
+      "sourceName": "The Standard",
+      "discoveredVia": {
+        "query": "site:standardmedia.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Standard Digital - Land & Property",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [
+        {
+          "seriesPartId": 7,
+          "seriesPartTitle": "Public land grabs (riparian/road reserves)",
+          "matchedKeywords": [
+            "land grab"
+          ],
+          "weight": 1
+        }
+      ],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 2
+    },
+    {
+      "id": "t_1789260254",
+      "title": "Hospital Land Dispute - standardmedia.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53TUJZNFJzc1hQaXE2VTJmeTZLY3R2bWtBTnBfeDdDa2FVWHlSQ2RCS0xOTnp2cDl2TlhPVW1pdHY3SWZuM29DeFBOYXlnM090SFJKakw3aFl4MWloczc3TDJZX3YyeXp4aGJn?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 05:46:02 GMT",
+      "discoveredAt": "2026-12-11T21:21:29.971Z",
+      "sourceName": "standardmedia.co.ke",
+      "discoveredVia": {
+        "query": "site:standardmedia.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Standard Digital - Land & Property",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_613527029",
+      "title": "Two months after groundbreaking, 2,000 Kenyan farmers remain locked in land dispute over Dangote’s 700,000-bpd refinery - Business Insider Africa",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWXNicXNxZ2NXcmF5d1l0YzJuTS1mUEkzSlBWZFRGWVhVTlRWY0RyRnJ1MElQT182V0NETkNHYTUteEZ2RGNRU1l4R3puQ2FCUnFUcG1JQVVmdHVHVVhLZ2M2RE5XbzJVNE5EM3JwS1RxbnlJZ0gzZTJ3c01lNEFkNVhfbUxjcHFGVWpLc3daOHY3eHgxYlpKUjIzb1RvdVVEblBXVjdzYzBMTjltcERDeDBVV1VYcURNNUN5SXVRTWptcUgwcHRqdklUeDRRMC1tU0xFTg?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 11:57:36 GMT",
+      "discoveredAt": "2026-12-11T21:21:58.465Z",
+      "sourceName": "Business Insider Africa",
+      "discoveredVia": {
+        "query": "land dispute Kenya",
+        "origin": "general_land_watch_term",
+        "originType": "general_land"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": true,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_373338759",
+      "title": "Dangote’s $17 billion Kenya refinery faces delays as land dispute leaves machinery idle - Businessfront",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQ2tXelVtVHR4OXprMjVpUXgyS3VwNG5hLWsxNXJCclkwTkoyTUtGVVBlbV90dDBTUW5iMGNZME9fU0ZDZjVTR3dqVXhDamp6dUliT0V0WWlrOEhyTHk1M3R0UkcwM2xlZ0l4S0hqSi04WTRDSGxSdDhudS1NSDgtd3UyQTh5ZHp1NTNCYjJOYw?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 09:34:15 GMT",
+      "discoveredAt": "2026-12-11T21:21:58.465Z",
+      "sourceName": "Businessfront",
+      "discoveredVia": {
+        "query": "land dispute Kenya",
+        "origin": "general_land_watch_term",
+        "originType": "general_land"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": true,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_794143233",
+      "title": "Taylor Geospatial releases updated Fields of The World - Spatial Source",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPREdFRFhMMFhEZzV1VTJrYThDZGdKaXUzV19MRVhJamY4Nm42NHQ4S3RicW5raHJnV3MtS2l6aV96ZTU0ZnBaSXd5S1J2YWFYQ1l2dlg5WHo4RzBWalVrLTUxTkpDUk5kVWQxMDNjVjVNRjV6TFktMHpFRWhIR1BiQXdsZU5UWHVLcXV6SlFGYktCdw?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 22:47:33 GMT",
+      "discoveredAt": "2026-12-11T21:22:33.490Z",
+      "sourceName": "Spatial Source",
+      "discoveredVia": {
+        "query": "Spatial Source",
+        "origin": "Spatial Source",
+        "originType": "tech_publication"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_1663444580",
+      "title": "Lands ministry gets reprieve in Sh200m Gulf African Bank forgery case - Daily Nation",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQM1JxS3VQV1dEbVVTTlA5WnpPNVh1OXVHWE8tRllzYzNGQ0wwWDhMdDNxT2w2QmUwZlFjUzR5M05qRmpXR053VU02ZC1QZmQxVXBwenZNNVZ0bVlUbUFPb3BEX09xNDVHS01GbVdaR1lfaTN2TjNtempjV25wT2dJaGtNTXhtSm9RXzNmQnJROU14UFBqOXhYZWtUQzNkX3FFdElPd1kxYmdpaWpxdUFyc2VrNjc0Zw?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 12:39:31 GMT",
+      "discoveredAt": "2026-12-11T21:21:28.975Z",
+      "sourceName": "Daily Nation",
+      "discoveredVia": {
+        "query": "site:nation.africa (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Daily Nation - Land & Property",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_1692599649",
+      "title": "EACC Wins Court Battle to Recover Ksh34 Million Govt Land - Kenyans.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZzhCRzJTblA0d3pOSXNUTmpHV3dyY3liMllyazZKcjYzc2liQV9mTmFHTDF0TzJmSGNvMDdsTlRWazlaQ25STl9lU1RUZFpvQVNqblFqTU1Jd1kyX0VzQmZQdzMzYlpSZ3kzMGhyZXFSUkI3YVlha21nZU1sVVUyaGl6cjVvQnhnR3dkZUlJbDdYbm5hZ3pVYkNrU3hHa1RXeUpRTDhGdHU?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 14:56:29 GMT",
+      "discoveredAt": "2026-12-11T21:21:33.738Z",
+      "sourceName": "Kenyans.co.ke",
+      "discoveredVia": {
+        "query": "site:kenyans.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Kenyans.co.ke",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_2087267056",
+      "title": "Laikipia Conservancies Association: Land conservation, biodiversity and climate change - YouTube",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kMzMwOUo1VnlPaTJsbDc4b1hhM21zdGtYdkpmVHlwQkhrRlNueWYyTVJwc0pJc001U1lRZkxKbFZaSk1tVlVhTVJjaW9xeUllM3lUR3Z3?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 09:30:39 GMT",
+      "discoveredAt": "2026-12-11T21:21:47.965Z",
+      "sourceName": "YouTube",
+      "discoveredVia": {
+        "query": "Kenya land site:youtube.com",
+        "origin": "YouTube",
+        "originType": "social_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_1688080854",
+      "title": "Court Ruling Changes Rent Hike Rules in Kenya: What Every Landlord and Tenant Needs to Know - Pulse Kenya",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSzNndkJ1cGpvclNuS0JGVl9LZDV1MU02b04waTd4VldEOVFrT3JiR3dPSjVnbGItQ1pBMDNUei0xSjB3S0oybGw1MXN6Unp1YmhDaGtkQ1dNVEJtVDZ4aUh3di1WZ3AtTEE4eEI4TlFmNXpHa0paTUI3ZzBoV0JMWFFPazhIZmVubl82RzBYUy1LdVhULVVFOEpUTzhlcHVPTkQ2S0JNZ3FpM3NCc0x5RUxIa2V5QkZaeW4tOU1VUXNxQVdldGJCTXlzbE1uUjlOWUFrNDZSRQ?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 05:37:53 GMT",
+      "discoveredAt": "2026-12-11T21:21:55.336Z",
+      "sourceName": "Pulse Kenya",
+      "discoveredVia": {
+        "query": "Environment and Land Court ruling Kenya",
+        "origin": "evergreen_watch_term",
+        "originType": "evergreen"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_2082268782",
+      "title": "Dangote’s Diggers Idle With Land Claims Ensnaring Kenya Refinery - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTmRrakp2ZHBjN0c4d3hubl82UjVEdlR2MVN4dHBUTVJZUE5SLXNpYjFfU0oyXy0yOGdULXVBdUgyRmRXQTFhX3VvajdsSjBWQkNRZWtPQzJrTEJ6ZEtONFNzel9uU1d1WUt1eWRDbjZoQ0ZaUHJZSmJsdjAwa1ZxYkN5ckY2ZFZQTk51Qmp0UlFLRjV0VVZpaTNlbzBYWWM5Tm9WUkNraTl5a1F4MS1qWHhucHBtOTk3eEhkV294enB4a3pT?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 10:26:56 GMT",
+      "discoveredAt": "2026-12-11T21:21:55.337Z",
+      "sourceName": "Bloomberg.com",
+      "discoveredVia": {
+        "query": "Environment and Land Court ruling Kenya",
+        "origin": "evergreen_watch_term",
+        "originType": "evergreen"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
     {
       "id": "t_416252977",
       "title": "US-Made M.2 GNSS Card with Septentrio mosaic-G5 Bringing Centimeter-Level RTK Positioning - GPS World",
