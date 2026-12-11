@@ -1,6 +1,222 @@
 {
-  "generatedAt": "2026-12-10T11:20:43.358Z",
+  "generatedAt": "2026-12-11T04:31:44.263Z",
   "candidates": [
+    {
+      "id": "t_416252977",
+      "title": "US-Made M.2 GNSS Card with Septentrio mosaic-G5 Bringing Centimeter-Level RTK Positioning - GPS World",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNmxYaDlHSmk2S1BCZG0wWUdUdDh1OVZQY3V2akZtS1dBVGR3YzRpU0psNU5VWVVNNGVteFBBTlFaQi1acldLbFNKMnltYWYwNmR4SWtBZ0JCWTdQSHQ2aU5fSFNxN0VfNFdvSDNyWTBFNlgzY0hOTlhrZzJZREdsencxaXBFdGlkUDlDMGIwbV8yblpVdk1LSnowcUcwLXVTOTVXWFRvU1pwWHhJS0hwd1UyNWFEQQ?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 01:31:33 GMT",
+      "discoveredAt": "2026-12-11T04:31:27.293Z",
+      "sourceName": "GPS World",
+      "discoveredVia": {
+        "query": "GPS World",
+        "origin": "GPS World",
+        "originType": "tech_publication"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 2
+    },
+    {
+      "id": "t_1650368174",
+      "title": "NLC now reopens Sh2.84bn KPA land compensation battle - Business Daily",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOb2xWMFVFVDcyQnJkTm0ydUdFWFlIdklLUUR0WUpUeG5iWFdwWV96ZHdZYVdWanc4a2N5Mk5fYVdlSEhzemhUc3E0dXRFUFEwZ2g0Wks4UjladDBsQjlORlN6dWNJN1JHcHVqNkV1OTRacTZjLS03RGRuMURzNTM3bWhqQksyU0NkLV9yems2V2RJU0E3dEhZcm9iOGxjU0FKV2hsSHZ0XzhydVlGb0E?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 14:45:00 GMT",
+      "discoveredAt": "2026-12-11T04:30:19.158Z",
+      "sourceName": "Business Daily",
+      "discoveredVia": {
+        "query": "National Land Commission (NLC) Kenya",
+        "origin": "National Land Commission (NLC)",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_22100182",
+      "title": "EACC recovers Sh34m public land, blocks potential Sh6.7bn compensation claim - chagua.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWFRkQXE1em5zS0pCUGphUm15WGxBMkxsWWJpSk1KTlc2UzFuOW0xVFJ4VkhMLXAwYm5hcU01ZUNISUNQVTFPenVjdFVPOHBfVGRlcFVMVlI5bllkVzkxR0NLYkNkLVF2U3dWYV9ucnF0WjRCNks2eVJHUUhsS0lVU1c5S3psZExGUnVmaDlWVGhFUVNxbXl5SXFVUzhabWVHRnJ2ZQ?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 09:13:57 GMT",
+      "discoveredAt": "2026-12-11T04:30:19.158Z",
+      "sourceName": "chagua.co.ke",
+      "discoveredVia": {
+        "query": "National Land Commission (NLC) Kenya",
+        "origin": "National Land Commission (NLC)",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_760725780",
+      "title": "Court nullifies private titles to three Limuru public land parcels - The Star, Kenya",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZHFwS1Zud2hfWHV1Sy1iOVV4UjBBdDgyWG1ndTJJeFlaU2s3am9lU3c3SGdLdkRDQVROcTBIY3JKMXpaQUtNWklEVmhrYk84WE1aeHE4OXZPLS13YVlhR2ZUMEpKa3NQa0x2UWNNUGN6NEE4bXhhM1FBVGtaSmt0bUZZUXRxMkl2dHNCUkw0U3lTd0FjdGhnZlBfTDNnaktXSHQwdTR4ODNCRlhPaHc?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 12:05:00 GMT",
+      "discoveredAt": "2026-12-11T04:30:26.101Z",
+      "sourceName": "The Star, Kenya",
+      "discoveredVia": {
+        "query": "site:the-star.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "The Star Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_1105570014",
+      "title": "Kenya Railways officials set for sentencing in Wamatangi land row - The Star, Kenya",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPenM2QWdnd21QTnJCc25FeVFpUC1rcXRTR3QtVmRCRHdSSmZBVE0yZWR3T3dPSlVIcEhNTWxmVW5pRTdlWDNBWFdwdy12ZGtJUTYtM0FscmlqWjYwZmkySU9sYXlQc2RadHBXbmZ6SGJQYnh6Ymppdnl4bkhlOHBQeUdnZnZSU3RqeklkOW0xcUdkNXpQbXFwUjFBQkNFMDVjQTJ3OFRqTjZHMVpi?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 08:20:00 GMT",
+      "discoveredAt": "2026-12-11T04:30:26.101Z",
+      "sourceName": "The Star, Kenya",
+      "discoveredVia": {
+        "query": "site:the-star.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "The Star Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_378152014",
+      "title": "EACC recovers Sh34m public land, blocks potential Sh6.7bn compensation claim - Capital FM Africa",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMFpKd0RfWHRPNUJXQ2xkRXliaHdCcmw5Zy0taXUxZVJKeG1ldHZaNlRJd0IzdjdpOGtCVDBhNVZNNlNROE8yVy12Y1U1N0loQWVrWHRqaGwwR09nbWZlbkY3emtWeEhkc3l6cnVEWjdKT3dla3dhaXI3RUpleDRva1N3VXRuN2hRU2RjcDUzUkl4d2lTMFotUXppSXdWWUtJVjFB?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 12:13:57 GMT",
+      "discoveredAt": "2026-12-11T04:30:40.547Z",
+      "sourceName": "Capital FM Africa",
+      "discoveredVia": {
+        "query": "Ethics and Anti-Corruption Commission Kenya Kenya",
+        "origin": "Ethics and Anti-Corruption Commission Kenya",
+        "originType": "facebook_page"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_429010784",
+      "title": "Software Development Engineer I – AI Assistant, ArcGIS Enterprise - Esri",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSkd3TEpZQmJVS05kRG0wVWJjN0U0X0xLNHRIRC1sSENYTTBrdE0zeW04dkVpWF9ib0ZwWUlkVWtiSHpzSFU4N3lxS2VzT3o3ei1HTmpxSldVVnJidFB1N1FzVnlGMTdrdDZJZzBySXJMeklmSEl1bnp4X2lvelZ3bnRuMkV4eWwwNWoyb3k4azV4d3ZGaTFXZmRXMUk4S09HbHNZZEFJWV8xMXJuVU5nMGdETUJHblltQ0dNaGgxOHR3ME9s?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 00:55:22 GMT",
+      "discoveredAt": "2026-12-11T04:31:22.509Z",
+      "sourceName": "Esri",
+      "discoveredVia": {
+        "query": "site:esri.com (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "Esri",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_723962652",
+      "title": "FocalPoint Launches S-GNSS Auto Gen 2 on STMicroelectronics' TeseoVI GNSS ICs and Modules - GPS World",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSWIzVk5hWVk2WWRlOFdFNHQwcHl4QzNwNlI4V1UxZTJVYmNRSjV2UFZmd0xsc2ZNcl85VERaeFdGN3VNblJ0bjZkeE1sdzVTMWI3aXhQemw0VnQzbFloU2xaWGxuY2tUbUtZNVVEVDNPY284M3EwRHlrT1gwaFRWRnRqZDhWMTIyamwtV1VJREN6UktndVdxdzRaVVB6WFNlOGJIclJTeFo0a29oVDNJdk16WDI?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 02:13:27 GMT",
+      "discoveredAt": "2026-12-11T04:31:27.293Z",
+      "sourceName": "GPS World",
+      "discoveredVia": {
+        "query": "GPS World",
+        "origin": "GPS World",
+        "originType": "tech_publication"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_139078407",
+      "title": "Artec 3D Unveils Artec Studio 27 Software For 3D Scanning - GPS World",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcFYzWUZlNU1fbHA0anNtaDkwelo2N3FycUZ2RmZoRDBTeTlzaU1GZFpVTi04X2JfWWpLRFpCWm5Hb290ZF9GUDYxMVdVa2RHLWJIb25zU0QxbDBRNVZWN0xTekt5UlZXcGJnMWVKOXNGMlc5RVhoTng3eXhERXVyQ3R4YnFnT3hac2Vv?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 00:53:08 GMT",
+      "discoveredAt": "2026-12-11T04:31:27.293Z",
+      "sourceName": "GPS World",
+      "discoveredVia": {
+        "query": "GPS World",
+        "origin": "GPS World",
+        "originType": "tech_publication"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_685196956",
+      "title": "Germany’s digital twin to get GeoAI research boost - Spatial Source",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTHhiUUNSODlnc0lYa05HSnBQQVJvTTZhWG5hMzFLYXF2b1pNTHRGQXBzTDMwYi1qMDVXdVk4Rk1NQlA4cVEyVkZPRGFBTGpEMW9NOG5samVBMjRDRy1VcDNwVWpVZ290ZmxUbXhJX2lxTFlJaGVxeFhoOGttM2hfczc5dUJBdFZkTEww?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 22:27:22 GMT",
+      "discoveredAt": "2026-12-11T04:31:30.204Z",
+      "sourceName": "Spatial Source",
+      "discoveredVia": {
+        "query": "Spatial Source",
+        "origin": "Spatial Source",
+        "originType": "tech_publication"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_1600392723",
+      "title": "Kenya to benefit from Sh780m fund for protecting grazing lands - The Star, Kenya",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR0J1YUpPbmV0cGJrSEJZa0VRSUdEZGVwczhjU1VNWUNEUXkxT01IWkZfTFRxNVdKZEkzRTlacnk5eWxfdEpxeTZNSE1oaEI3XzQtdGFVTnoxX2gzNnhMZW14VDNGNlFpZVdhUnFfb1NNRnZaLTBqOU9PZHBicFBZb09FNEpRVmpuZGZvQnVBeXk0dGVucXEzYzV4cnpaMkdSYnR3VmFsVmwxekJQd2xDNGN5WmVWclpG?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 02:45:00 GMT",
+      "discoveredAt": "2026-12-11T04:30:26.101Z",
+      "sourceName": "The Star, Kenya",
+      "discoveredVia": {
+        "query": "site:the-star.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "The Star Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_778724070",
+      "title": "Mt. Elgon farmers seek speedy allocation of degraded forest land - Kenya News Agency",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWXBfTTNmLVZJNEJRTW5qdmFqMUo5TWRhLTdqRFJTUmFZUUlSYjVaY1JUR1VCclAwNUU3TG5fakIwY0pvdTBHeWE2MzZfYmNXX0o5WlByYmpWTzRVMm1fMWZveU9GTkZySkVBWDV3TXB2dWRkdkstcWNKc0JGV3FlMkdrcWV4cHlQR213UTdZRTZvbUNkQUF3?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 18:42:10 GMT",
+      "discoveredAt": "2026-12-11T04:30:33.057Z",
+      "sourceName": "Kenya News Agency",
+      "discoveredVia": {
+        "query": "site:kenyanews.go.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Kenya News Agency",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
     {
       "id": "t_1325973784",
       "title": "Don't fall for scams: How to verify title deed, transfer property on Ardhisasa - Tuko News",
