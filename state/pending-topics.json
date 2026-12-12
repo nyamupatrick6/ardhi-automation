@@ -1,6 +1,60 @@
 {
-  "generatedAt": "2026-12-11T21:22:47.650Z",
+  "generatedAt": "2026-12-12T11:29:40.089Z",
   "candidates": [
+    {
+      "id": "t_75406219",
+      "title": "Ruiru land dispute - the-star.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tYUc2cjUxZkhzNkZvNVFjNmhkZVB5ekYxS250MGkxZkd6WnJDbG13MW1jV0xWNWtfRnFQTjM3T21iOW5oSGpsTm8xbUpSY2g0eWZVMTlvWnAydGt5cFc0VTdnRmJNUQ?oc=5",
+      "pubDate": "Sat, 12 Dec 2026 04:20:00 GMT",
+      "discoveredAt": "2026-12-12T11:28:25.417Z",
+      "sourceName": "the-star.co.ke",
+      "discoveredVia": {
+        "query": "site:the-star.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "The Star Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_1009552461",
+      "title": "Longhorn eyes land sale, Sh1.12bn debt restructure in survival bid - Business Daily",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaE5PbjJLaGxwNmJEejhZV1c0ZlRxOVU1WWlSRGVXYTF1VGNwaWJUWTJacjVfTXBlek91VWNRdmNrZGZzRmFibTczcXJiM1hkTTBpMU5Cdjc5aWJ5dnRwSVhtQnpUSEt2ckNQRGZob2paQlk5YXAwU2NXSDhEZWVQZmJaTld5Nkl6ZWNPaWtpeVdURE5jcHlEVzJ1ZDdpR0ZTMmI2Vms5b05na3hPWktwbklZMFFYMUp4?oc=5",
+      "pubDate": "Sat, 12 Dec 2026 10:00:00 GMT",
+      "discoveredAt": "2026-12-12T11:28:27.243Z",
+      "sourceName": "Business Daily",
+      "discoveredVia": {
+        "query": "site:businessdailyafrica.com (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Business Daily Africa",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_954981804",
+      "title": "Tax lazima: KRA to track 1.6 million landlords in KSh 70 billion tax crackdown - Tuko News",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVE9aZVMyS1ZKQUl0b19Ld2VxTUVwS3NQamR0T2JiQTdKSmJkLUpES01oMTFUdk43VDA0c1hMbHc4TTFfelczMmVzQ2RZRUVQb3YwNmVWLXo1RzlBbVdYOWdFZjZTTmVhZWRsVU1YM3FrWXFDX2xQYVgtV005dG1MV3QtZ1lpNlNRTEFoNjR5bjJ3SDRTU1dpQUVWcWFuNjVjZk40Y251T2YwUG5lRk5J?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 08:32:41 GMT",
+      "discoveredAt": "2026-12-12T11:28:29.195Z",
+      "sourceName": "Tuko News",
+      "discoveredVia": {
+        "query": "site:tuko.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Tuko Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
     {
       "id": "t_1123527297",
       "title": "Court allows EACC to recover Sh34m public land grabbed in Limuru - The Standard",
