@@ -1,6 +1,123 @@
 {
-  "generatedAt": "2026-12-13T03:16:57.365Z",
+  "generatedAt": "2026-12-13T17:57:28.507Z",
   "candidates": [
+    {
+      "id": "t_1895920554",
+      "title": "Kenya News Agency - KNA. . 𝐊𝐢𝐥𝐢𝐟𝐢 𝐒𝐨𝐮𝐭𝐡 𝐃𝐞𝐩𝐮𝐭𝐲 𝐂𝐨𝐮𝐧𝐭𝐲 𝐂𝐨𝐦𝐦𝐢𝐬𝐬𝐢𝐨𝐧𝐞𝐫 (𝐃𝐂𝐂) 𝐌𝐨𝐡𝐚𝐦𝐞𝐝 𝐘𝐮𝐬𝐮𝐟 has vowed to dismantle land-grabbing cartels operating in the sub-county and intensify security operations to restore order, warning individuals involved in illegal land acquisitions that they will face the full force of the law.\n\nDCC Yusuf said the sub-county was grappling with a growing land dispute crisis involving organised groups of professional land grabbers who invade privately owned property and attempt to take possession of it unlawfully. - Facebook",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTnNRTHlUQlVoSTZDYWpnbzhMd1VXaVVNTzd4bHlUVTF3MnJWZHZHcTNMRW5MVlJodGZFc3d3WF9OSUFiU2dBaTBJWEY5VEdKLW5UV1c2T3ZYV0xHYWY5LXdsanEzX2tUTzAyRXV1cGdBMDV5N0ljT3hSYXZfWU5zR2o5ZFRUUWJqOWowbjlXOTRuSm9FNGMyS19ad3o0dHB6R2R3dUp5dTNqVUR1aWJScEVqX1JjUzNiY2o1LVB6NjNETUxoRnRJWWVMZEZKU0hUQ21UZVVydmRBejJMb0w4?oc=5",
+      "pubDate": "Sun, 13 Dec 2026 11:32:13 GMT",
+      "discoveredAt": "2026-12-13T17:56:34.340Z",
+      "sourceName": "Facebook",
+      "discoveredVia": {
+        "query": "land grabbing Kenya",
+        "origin": "evergreen_watch_term",
+        "originType": "evergreen"
+      },
+      "category": "land_news",
+      "backlogMatches": [
+        {
+          "seriesPartId": 7,
+          "seriesPartTitle": "Public land grabs (riparian/road reserves)",
+          "matchedKeywords": [
+            "land grab"
+          ],
+          "weight": 1
+        }
+      ],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 2
+    },
+    {
+      "id": "t_1167170438",
+      "title": "FAQ How to do frequency matching between 433 module and Lidar controller ? - Chcnav",
+      "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNN0gwVmNiUWN2R0o1MU9IeHdvQUc5UDVKb0VUSHlGR0xoMjNPM2JKaXpDUzc3d3c0SDRRRWFqSUkxMjRCWURqbmlkSFk2elMwUVZHZ1A5dE14aE5hTmRrSGRuRUFmSVdERjFpOVZxMWpuVW1VWHdCQXdKdzZSaU9SckN5T3NxemE5eEdPR1NlUF93UzhXYmFrRnRRWFFUektBU18xSXdNZzExbVI1RWpobEhpNHBwX1N6NEpkSjhUOU03Xzh0eVNHVURSbVNNU0YzYkhLN0NJM2g0MTV2YnYtVENFRExKX3VnRjlFMVVhRVIxQXc0bnJfaGk5NXJtcXhzY25IQURJcmZ2c01BY1lucUdpTUNEeU10cFFwTi1Bb1lkaUtCbERqSmh6RGo5WnR4cXNCbGFsb2tocC1RS3AwTTEtUVhCcVliTUtV?oc=5",
+      "pubDate": "Sat, 12 Dec 2026 09:16:28 GMT",
+      "discoveredAt": "2026-12-13T17:57:03.440Z",
+      "sourceName": "Chcnav",
+      "discoveredVia": {
+        "query": "site:chcnav.com (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "CHCNav",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_1582636889",
+      "title": "Indoor Positioning System Webinars | ArcGIS IPS - Esri",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA3RjRlSDFVbzI0UmpzOXQwNVVQUHZ4b3V3Q3FKRDk2ckE4Z3N4TzlQZzNhRkY5RlQ1YVpYQXJIenlHOWtuczFFMGdjTDlnOEdBeEJseDdtSEhhOVo4RUphVEQtcVM0WmZ5bXN2eE82djhMZlVvNFZpb21n?oc=5",
+      "pubDate": "Sat, 12 Dec 2026 15:06:19 GMT",
+      "discoveredAt": "2026-12-13T17:57:05.289Z",
+      "sourceName": "Esri",
+      "discoveredVia": {
+        "query": "site:esri.com (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "Esri",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_13638574",
+      "title": "ArcGIS IPS Documentation for Developers | Build an Indoor Positioning App - Esri",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQelJCLUJYVWlQRzQtdnVIYm5kN09TQUVQZW8ybEhuVEN5TkhqZWFaODk2OTMtRU5wSUFwSkw0cWdubGdZdTExWGdkZV96amVrZEE5Q20td05GbWxJeFJjU255bkVQbW5sbk5scGRpdFZaQ3Eya1RaekFvRnpHT2QyaXhDdFBMNEJW?oc=5",
+      "pubDate": "Sat, 12 Dec 2026 13:52:42 GMT",
+      "discoveredAt": "2026-12-13T17:57:05.289Z",
+      "sourceName": "Esri",
+      "discoveredVia": {
+        "query": "site:esri.com (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "Esri",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_397765501",
+      "title": "How Denver Improved Address Accuracy with ArcGIS | Case Study - Esri",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcjQwaldGbG1IVS1yTU1kbXZxdk5QdFc3LVhlUXJxS29Ma1hYX3NSaXR3YkJMSWY1V2dXMXdvTjRxcHd4aWtWMzRDS1ZSTUpodDA0S1pxLTZTN2JZMHlPdlN5ajlmLU5Td0FTT3MtVTlzLTJibm9sTk8wM2EzNXFpdy05U0RkSE1WWU01Y2duOGp6TVNQd0lFQllNSzc?oc=5",
+      "pubDate": "Sat, 12 Dec 2026 23:17:02 GMT",
+      "discoveredAt": "2026-12-13T17:57:05.289Z",
+      "sourceName": "Esri",
+      "discoveredVia": {
+        "query": "site:esri.com (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "Esri",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_409866333",
+      "title": "Why Africa should look beyond land-based carbon offsetting - The Standard",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTUY4UzVhX0pZUC1tR2RKVXBMdUdaX2RDeTZjcl9Sd1c0QVJ0T0V1MVU1RFVyek5UeUV1MjNCX2o0THVDUlZrSU0xbVpHQXlHbUFVMjRJd0VSckJ2S09oRnM4N1RNQTd1WXdhYUdaQTlCckNPcEkxOVNRM2hvMDNsWWdCNE5RTUpzSjU2MnctWU0wWlRmU2YydGJsN0h1aWs5cHlkclFfRWtYb1VVcUhPeE1GMldMQmV5?oc=5",
+      "pubDate": "Sun, 13 Dec 2026 15:01:58 GMT",
+      "discoveredAt": "2026-12-13T17:56:10.248Z",
+      "sourceName": "The Standard",
+      "discoveredVia": {
+        "query": "site:standardmedia.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Standard Digital - Land & Property",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
     {
       "id": "t_334108917",
       "title": "Govt reveals compensation timeline for landowners along Naivasha-Kisumu SGR route - People Daily",
