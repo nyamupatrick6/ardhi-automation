@@ -1,6 +1,168 @@
 {
-  "generatedAt": "2026-12-12T11:29:40.089Z",
+  "generatedAt": "2026-12-13T03:16:57.365Z",
   "candidates": [
+    {
+      "id": "t_334108917",
+      "title": "Govt reveals compensation timeline for landowners along Naivasha-Kisumu SGR route - People Daily",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOEdvZWxwd0pLdTdkTHVpcEEwYzNSN1kwNUVCcy0taGtaaDAyeFM2bUJ3SGJpYUc5WUw2enFESzVxamhITHRJUzF5VVFXZnh6RWxmY1BNdmpTQmJrU0RwYkxhZ3k4RHRYelZBVWdleE8wRDhmdF8xM0JFai1CTUpOMFQ3TmlpMURrQWJsMFVZcUJpYWFKVmRLY2dlMFVtNnNkVG50MUxyb1haZXkzbGEta0FZYklVUzQ?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 04:45:27 GMT",
+      "discoveredAt": "2026-12-13T03:15:31.963Z",
+      "sourceName": "People Daily",
+      "discoveredVia": {
+        "query": "National Land Commission (NLC) Kenya",
+        "origin": "National Land Commission (NLC)",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_1785129585",
+      "title": "Mombasa squatters shock after NLC chair reveals Utange land owner - www.standardmedia.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWmRER1ZHa2ZvWUdmdHRrYXR0VnBvd2QyV0xXTGF0Q2Q1SHo0UGdyLUp6SEZ2SnpsVDIyS3BkSFhXME52SnVqaUYzSkZDX0xWVE12OTNwMmxERDdaN29SaFNjdDVuMENsN3pXOG5hU3JsdzVZV2Y0NE5uTXR3YTEzU3JYb3lsTmpjOFFIcTZGY0Y2TEwwZHk3TUM3N1lTSkctalZSRTYxTHJJckFtc0w2WmdwNEM4YkZhUzYwSVp6LWJkOXVjVGFLRlM4TDJQREU?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 14:11:27 GMT",
+      "discoveredAt": "2026-12-13T03:15:37.628Z",
+      "sourceName": "www.standardmedia.co.ke",
+      "discoveredVia": {
+        "query": "site:standardmedia.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Standard Digital - Land & Property",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_1258627361",
+      "title": "What's new in ArcGIS Reality Studio 2026.2 - Esri",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNb01kb05mZTN6Qk5qNEdXQjl6OXNOR2p0OXFCc1BmN3V0S3RFMmVNRHdBUWVJU2hQQnV4STZLRHdRVmNVeUpGNWpUOGtEVnoyX29lQnQxUFl2R1pZZENScE1hckpZUnZSVjU5aEtxY0RjSGh3dzBmRWs3MGlFclFiOFRra1NfMVprNEhQdmZSbjdZVkoxMFRuNy1mTGNSQQ?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 15:26:18 GMT",
+      "discoveredAt": "2026-12-13T03:16:34.602Z",
+      "sourceName": "Esri",
+      "discoveredVia": {
+        "query": "site:esri.com (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "Esri",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_1572268864",
+      "title": "Symetri ArcGIS/Autodesk/IBM Maximo Services for Facility Owners and Operations - Esri",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONmJhNlBadXk0eWNOU1hwQkEwNVRPdFhKR0N0VGdTZTJyTWlEamdhNmRsd2VfdGlJNDJLZ09EX1JVVTJHdXZxZ2s4WW5DWUp2bkx4VHJKSXNFd1l5UXdmaTI2WlJoSkJpaTZLbm1pZUhQMDg1Nm50Y0MxZ3hJb19ldUoyWjRqUzE5NWtQdlhyeHJneld5MUFNLWhtRzQ?oc=5",
+      "pubDate": "Sat, 12 Dec 2026 14:33:13 GMT",
+      "discoveredAt": "2026-12-13T03:16:34.602Z",
+      "sourceName": "Esri",
+      "discoveredVia": {
+        "query": "site:esri.com (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "Esri",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_1935275626",
+      "title": "Symetri ArcGIS/IBM Maximo/CMMS Upgrade and Deployment Services - Esri",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVWY4c3pUVDM1WTFXaUJrSkx5eGJCOUtXbmpRNmxUWlJoUVM1ZUYyRFl0a2M3VmpweFRLSVh3NThaSmhEOUZtLW91UWNKM1dRQmpfSjR1UmJrN3pwUU1DcHdhanVxdmlwb3VzdEF4SVhFMEtOV2puYVVjME5pWnhSNEdaNVRxdU5IVmJXM1FWbThKTEQxc3djOFhDSzk?oc=5",
+      "pubDate": "Sat, 12 Dec 2026 14:33:13 GMT",
+      "discoveredAt": "2026-12-13T03:16:34.602Z",
+      "sourceName": "Esri",
+      "discoveredVia": {
+        "query": "site:esri.com (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "Esri",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_28558334",
+      "title": "ArcGIS IPS Resources | Tutorials, Documentation, Videos & More - Esri",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5qUkkyeWs1dlJpUTNvZGVZeDVoeXItajhrRjFxZlZ2R1hOVEJNRE8zWU9UYjdOc3YzVFpnN0dTVXpxN3Z6SzBpc3hqNlE1RFZYVktCLThueWZ3aEtxUThvWmJOV0ZiRzRJeWlURVViVmpIdkxMMXlERHBrYw?oc=5",
+      "pubDate": "Sat, 12 Dec 2026 13:44:34 GMT",
+      "discoveredAt": "2026-12-13T03:16:34.602Z",
+      "sourceName": "Esri",
+      "discoveredVia": {
+        "query": "site:esri.com (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "Esri",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_177763824",
+      "title": "Supreme Court Delivers Major Blow To Kenya's Salt Industry In Landmark Ruling - The Kenya Times",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPanRQa3pFbTM2TGN3dG50bng0YTlNNDFHOThocE1yUkVKX1dqcE5jUGhGWE9MSnRzcjBGUEl4QmdtOUJDSmhETTJsMDh0a2ZhSjJYZm1DVDFyVk10aUxZUDZYOHh3YW5DRXZDQ3NsdFViYTh5bUowS1ZsTVpaZm1HR0d1YkM5Q192Y0JySkVQWUltQmgxelFHc0tSVXEzZFBJMml5YTBZYTg5OExod1BGSzBqTUd6V2pfRG95bVVrSDJYWWMzRUE?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 13:19:42 GMT",
+      "discoveredAt": "2026-12-13T03:15:35.674Z",
+      "sourceName": "The Kenya Times",
+      "discoveredVia": {
+        "query": "site:thekenyatimes.com (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "The Kenya Times",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_61763157",
+      "title": "Maasai land lease conservancy - the-star.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8xYllfNFlOOE45RlBaOEVMVnNTYmV1cDJIU3pIZGs0bVBobkQwRVNlNkd2YWZxb2NDSXZDYjRIMkhfUnhWcmU5M2tOcEhaNThqNldQcXd6V0ktRjRLSDZ0QzBhSXFsWUt4Sl9kVjQ1R19XbWZsbHFz?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 07:00:00 GMT",
+      "discoveredAt": "2026-12-13T03:15:38.579Z",
+      "sourceName": "the-star.co.ke",
+      "discoveredVia": {
+        "query": "site:the-star.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "The Star Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_1203486405",
+      "title": "Preparations in kisumundogo are ongoing to welcome my constituents at this home on 23rd December for our annual meeting and thanksgiving. This far we thank God for everything. - X",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8tRXV6QmtHbkRNWkdoZjZ6cWE4LTc5TmJDRGw1TXFzMkQ3Z1JpS3JpTzdFdTF4d1JLU0N6TXh6dWFvWjBWMi1wXzRIVW5VQ0FlVWdxVTA4M2JicnUydm1fbTg0SFNMYlB6Ymc?oc=5",
+      "pubDate": "Sat, 12 Dec 2026 16:45:43 GMT",
+      "discoveredAt": "2026-12-13T03:15:54.816Z",
+      "sourceName": "X",
+      "discoveredVia": {
+        "query": "Kenya land (site:twitter.com OR site:x.com)",
+        "origin": "X (Twitter)",
+        "originType": "social_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
     {
       "id": "t_75406219",
       "title": "Ruiru land dispute - the-star.co.ke",
