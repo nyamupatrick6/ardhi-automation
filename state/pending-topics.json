@@ -1,6 +1,204 @@
 {
-  "generatedAt": "2026-12-13T17:57:28.507Z",
+  "generatedAt": "2026-12-14T07:24:21.472Z",
   "candidates": [
+    {
+      "id": "t_653426943",
+      "title": "BUG-000166491 for ArcGIS Online /> - Esri",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeGs2YW1ucHJvT0EwSk9UUzJzRWNiQmREM0VFcmp4ZzhEM3F1R0M1cHlXNF9NVEd1Nm5KM3l2N2lNVkVYRjZqMkJzUG45UlI3X2FyZWdQN2JqdHJ6aWxsQ0c4VHNOMXFVUTNVSUdDWFhqNVVnaFhvanlsTFR2bTJ0V0RzLVZna3BHcHBaTVhfcjJsUE9QV0VaUXFLb1l2VU96cWJzZzRFaw?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 03:32:32 GMT",
+      "discoveredAt": "2026-12-14T07:24:00.730Z",
+      "sourceName": "Esri",
+      "discoveredVia": {
+        "query": "site:esri.com (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "Esri",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_793105178",
+      "title": "BUG-000189300 for ArcGIS Experience Builder developer edition /> - Esri",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVElQcTQwZGE2anNBUjVwNHFKLUVYdGRjSXFBOWI0VElpcXVtVG9yd0ZQUGoyRFRpQVRrTVNhNVRZQVF3NGtxck9BLW1DeW9GcFo2QWE4TURlMm1KWDZfc1VKU1paR3lWbTNNd0hJN01MeDd2RDlfRkR3YUxzbE52X1NSS2prT18wMXIycUluVUpzVWlLQ0hQRnFaS3g3dUVVTWhZNTVNVQ?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 03:32:32 GMT",
+      "discoveredAt": "2026-12-14T07:24:00.730Z",
+      "sourceName": "Esri",
+      "discoveredVia": {
+        "query": "site:esri.com (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "Esri",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_2019101680",
+      "title": "BUG-000167673 for ArcGIS Pro SDK for .NET /> - Esri",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORjJrTS1NV3hPejBGNE1EODdmd0lvdURaNEQyV2R0aFZlU2RaUHBCV181aV9hb1RWYW5LN1RhdnpWV21yWmZSX0lHUDVKTUxhb3c5eWlUclludmRoaXM0UWU3Z1RURHNzaXBCdDFwejJuRUg5OGRRUUxoRHQxVTJNZFRHcU1oSE4tbGNEeWtiaWZtbFYtMjdzY3Vrb2EwOHpHYlN3Sm1R?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 03:32:33 GMT",
+      "discoveredAt": "2026-12-14T07:24:00.730Z",
+      "sourceName": "Esri",
+      "discoveredVia": {
+        "query": "site:esri.com (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "Esri",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_213828016",
+      "title": "BUG-000178445 for ArcGIS Web Adaptor /> - Esri",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeTZiX2hvR1ltc2NoTDBVa0dqMXNfaHM2X3Yyd245UVdxSUo4T3ozRjFXWnptTWZHbEVELXZFUGdwdzJZT2Q4T211TUY2c3IyanlZd3hOVzYxMm1Sc1d6bUJ4akVKNTI1S1JPM0tlZTZHT1h2RHM0TXBrc0hIX2gyQzBBR1ljYXloU204NlFwRmwxRWtoT3dsSXNNVVJZV2VzT1FEOV9QMA?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 03:32:32 GMT",
+      "discoveredAt": "2026-12-14T07:24:00.730Z",
+      "sourceName": "Esri",
+      "discoveredVia": {
+        "query": "site:esri.com (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "Esri",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_426082953",
+      "title": "BUG-000189282 for ArcGIS QuickCapture /> - Esri",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTWJPMmJCZndWZ3hIYnVuZGZxVUhZWXJmaDZNaGVCMkhPamJ2eGxRSF9PVHdhMDVST2pCQXdKeENTX0VaaF84QURNRjFlZElEbzhVVlE4ZE1RMVJOR0ZOWDJiT2txcTZPV3hWaFY5akRuUms4MGwwc05YT2lzeGNXdmtLMHVZa3FKZnpRaE5RUUttamtndEVHYTJmR1hSSnNjYW10RkI2cw?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 03:32:31 GMT",
+      "discoveredAt": "2026-12-14T07:24:00.730Z",
+      "sourceName": "Esri",
+      "discoveredVia": {
+        "query": "site:esri.com (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "Esri",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_270064696",
+      "title": "England-Thims & Miller, Inc. | Geospatial Technologies | OpenGov Enterprise Asset Management - Esri",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQX25FUG5oZVgyQlVvNlVzQThMcXdwRnZMTlgzWndkQ09iaHVuaXlMam51cFRmeEVJcTJVYUxEMm9NR3c2dW1RYkk1ZVY4S0p1VkFLeDRMLXdzOW1pOWdUeUpkd2JYUWw0NTZscm00WXNUVDQ4a2hRdm1WVEg1N0E2TWxKaWc4T18zZXVMRmVOcHBhOHRmY2FISlIxb3VMU084cHVXWGFkdHBPRXVtLWc?oc=5",
+      "pubDate": "Sun, 13 Dec 2026 04:07:30 GMT",
+      "discoveredAt": "2026-12-14T07:24:00.730Z",
+      "sourceName": "Esri",
+      "discoveredVia": {
+        "query": "site:esri.com (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "Esri",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_800099605",
+      "title": "UNSW provides QGIS training for Walgett water protectors - Spatial Source",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNVZsb21MLXZXT1BHckFiWFU5Mm1oSlBiSm9Pa24yMXNucVJMdnBmemVhVkZnZ0VQT0lQZTBUZWxPU0VyRG5yM05TbGI3MnNHbHNreVlKRVdWT0pRbU9HckZKS196eUpRQmRlN3F6ZWFXc0MtX2ZVNVQzcVdEeTY5UDlRb1I0MExVNUZINUg2cXcxMzE2?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 04:45:46 GMT",
+      "discoveredAt": "2026-12-14T07:24:07.793Z",
+      "sourceName": "Spatial Source",
+      "discoveredVia": {
+        "query": "Spatial Source",
+        "origin": "Spatial Source",
+        "originType": "tech_publication"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_1993873481",
+      "title": "Artec 3D launches Artec Studio 27 3D scanning software - Today's Medical Developments",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeUtHTXB6d2xXWFZ1RHRRUjZKRWJ5dUxhMUVPQ04tRDhNTWtVQkpkSHlibnpXbHVZSGtJRXRzclJqSHU4UXVpbElEQ05KX3lJWGhfN3Rnb1p6cDRWN1RSa29QdUpVRl9Wc3N2SnB0T3NITVBHMjJUdjdLc1FEb2pLQTFpLU1WakoxaVZQSGlCcUZCajU3VHBTZFZxYThrSTBxY1Rub1ZXUzU?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 06:03:56 GMT",
+      "discoveredAt": "2026-12-14T07:24:18.443Z",
+      "sourceName": "Today's Medical Developments",
+      "discoveredVia": {
+        "query": "point cloud processing software",
+        "origin": "tech_watch_term",
+        "originType": "tech_watch"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_1409053413",
+      "title": "Is Sabaot land defence force militia regrouping in Mt Elgon? - www.standardmedia.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaUNUNXFDQVctX0g1X1g3R0ZhWl9tWjNRd1FkeE1JYV94UURLUWN0aUIxdTlfbTJtamxUYmg1MWlJb0RKODdobXBKUmtHdU9lRUs4MjlGcnhTU0NMSDZVeDF0Y1VzMVNYUHZQZWFnSWhEaURkZHlvb0F2SW5mWHRUaFpFTVhwR0VsbzBqSjNBVEtlT2RzQWVsM21DU0I5Tlh0aFlfMV8xWC1oVHUwcmtLbHg1SHB2V0QtbzlmZG5GYlVBNkw0aUE?oc=5",
+      "pubDate": "Sun, 13 Dec 2026 11:05:06 GMT",
+      "discoveredAt": "2026-12-14T07:23:07.841Z",
+      "sourceName": "www.standardmedia.co.ke",
+      "discoveredVia": {
+        "query": "site:standardmedia.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Standard Digital - Land & Property",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_1235819389",
+      "title": "How flour tycoon’s firm lost prime land over Sh5.6bn debt - Business Daily",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU1FGM3pfTnpHOWlvX1l3QVUtWmtObTlNTlZNeVRmOW5hOE8yUUpWdU1TTDJwbWtIZ2RiNjRVN0dGT0ZuQjdSaHRnRGRJclY4UlRJZ243UGFWOTBUb2k4NWw2cEdBS2lJaU9ZY1VrQkluVGFOOG1nWEViMGpzZ0ZYMDYxRDVNQ2MwWjJHT0VUVVJucy13LW1ucGlFd2dpOWJZTURxMDQ3a3o5Z0pCSlVHWTd4alZ6R1BVb3h2aDZ2UzlOeG8?oc=5",
+      "pubDate": "Sun, 13 Dec 2026 18:15:00 GMT",
+      "discoveredAt": "2026-12-14T07:23:10.425Z",
+      "sourceName": "Business Daily",
+      "discoveredVia": {
+        "query": "site:businessdailyafrica.com (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Business Daily Africa",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_752595463",
+      "title": "Kenyan flour tycoon Diamond Lalji's firm loses prime land over $43 million debt - Billionaires.Africa",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMXJiV011WU9pYThVUUxMRE93NHVldHdjakN3Mm5YQjJnalRWZDcwMVB6S19KUU1mTFJUaWUwb2lKLXJsN1NRM29DM0w4MWEyN2xsc1R3bzlTYXNrRkY2NU1RZVlkMlpxeWNlX3RKcnVoNGR3bjlmM09IaXAtTlAxS0VJQkFvblgxOVlqT0Z1QkFqZXRDbXdfT210QmZ1MF9ycUZIeVJTemVVM1ZwOG9xbTNFTERGTTlQcE5IUUdB?oc=5",
+      "pubDate": "Sun, 13 Dec 2026 23:41:49 GMT",
+      "discoveredAt": "2026-12-14T07:23:19.604Z",
+      "sourceName": "Billionaires.Africa",
+      "discoveredVia": {
+        "query": "National Land Commission Kenya",
+        "origin": "National Land Commission",
+        "originType": "facebook_page"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
     {
       "id": "t_1895920554",
       "title": "Kenya News Agency - KNA. . 𝐊𝐢𝐥𝐢𝐟𝐢 𝐒𝐨𝐮𝐭𝐡 𝐃𝐞𝐩𝐮𝐭𝐲 𝐂𝐨𝐮𝐧𝐭𝐲 𝐂𝐨𝐦𝐦𝐢𝐬𝐬𝐢𝐨𝐧𝐞𝐫 (𝐃𝐂𝐂) 𝐌𝐨𝐡𝐚𝐦𝐞𝐝 𝐘𝐮𝐬𝐮𝐟 has vowed to dismantle land-grabbing cartels operating in the sub-county and intensify security operations to restore order, warning individuals involved in illegal land acquisitions that they will face the full force of the law.\n\nDCC Yusuf said the sub-county was grappling with a growing land dispute crisis involving organised groups of professional land grabbers who invade privately owned property and attempt to take possession of it unlawfully. - Facebook",
