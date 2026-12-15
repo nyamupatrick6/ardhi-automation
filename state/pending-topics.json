@@ -1,6 +1,321 @@
 {
-  "generatedAt": "2026-12-14T07:24:21.472Z",
+  "generatedAt": "2026-12-15T04:01:36.843Z",
   "candidates": [
+    {
+      "id": "t_1980179498",
+      "title": "EACC wins Sh45m land recovery battle near Kisii State Lodge - The Standard",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNDFyak1xYUhfc3ZqRkFiRTVwb0trVzM3MlFmX1ZlU3FqR3VlV0ktMWNFVnVFRERFNl9ZLWJZQ2xpWE1YM1pvR004dzRURWYxaUJpM3E2WG1mVUtoczJsdFZtTDIyTnlrSUxaU1pfRjdqOHVDU25Lcjdya3pHT2ZsN25WZFNhdnB3cmhTazQ1ckk5Z0VxUGxYN29wVXBsdUV0RG1LYWlaX2JmSWNxS1AwdG9YR3RkVTVmZWxwbHp3VldmR09Fc2Fn?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 14:05:00 GMT",
+      "discoveredAt": "2026-12-15T04:00:18.290Z",
+      "sourceName": "The Standard",
+      "discoveredVia": {
+        "query": "site:standardmedia.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Standard Digital - Land & Property",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_296542827",
+      "title": "Ex-lands boss in fresh row over Sh600m Kilimani property - Business Daily",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaDhsVDZiS1l5djNVRExFWTBUcmw0bV8xdWZxVzdzQjlnNWtaUDBkNFZEa0FoZ1ZPRFB3d0kxRWhWc0EwWFp0T25XZ0tnZW9SZ1BIb3ZBWmNwQUFNbEh2cDQ3WDk1cVlwNVNYVFNDZWZuMU5FSklFa3VqMURYX3pzQ0hYdVZZai1BMFJSVk4wOWFmUUU3aC1nMF9hWTJfSk5yd1VGRGZ6Y2ZyOTVRY1J2TUlTczl6SzJfVTktM1BTU1RrUQ?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 16:45:00 GMT",
+      "discoveredAt": "2026-12-15T04:00:21.133Z",
+      "sourceName": "Business Daily",
+      "discoveredVia": {
+        "query": "site:businessdailyafrica.com (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Business Daily Africa",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_1081640857",
+      "title": "𝗔𝗥𝗥𝗘𝗦𝗧 𝗢𝗙 𝗔 𝗟𝗔𝗡𝗗 𝗙𝗥𝗔𝗨𝗗 𝗦𝗨𝗦𝗣𝗘𝗖𝗧 Detectives from the DCI Headquarters Land Fraud Investigations Unit (LFIU) have arrested a suspect over the fraudulent transfer and subsequent sale of a parcel of land in Kisumu County, to 81 unsuspecting buyer - X",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5aHlyUGhlTWlwSUo3WVp1NHlKZTRmNWtQWDROSjRDMWpkVThybEtNZkZsclJzaGRnRG5pOURjU3BRZWktYi1odmF3czBPY2l2T0dwVnZ1TWJ6d3M4UzdN?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 11:25:12 GMT",
+      "discoveredAt": "2026-12-15T04:00:35.724Z",
+      "sourceName": "X",
+      "discoveredVia": {
+        "query": "Kenya land (site:twitter.com OR site:x.com)",
+        "origin": "X (Twitter)",
+        "originType": "social_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_1590572840",
+      "title": "Eastleigh Businessman MOHAMED DAHIR MAALIM Charged In Sh250 Million Land Scam - Kenya Insights",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNblJ1bGJ2b05WMGFkVDdwajg0LXB4MFdxSWpqNTI3NVJGS1lYTVZ2eUhLdmhmZ2hMcGdqeFliQlZFMzBSdDZEWjNPVzJ6VUljbVZEWmY3ZmhDMlVBVjRCa203RUp6UDY1dUZzZ1gwaWdYcnkySXFuQWdvWnFTSEVzOEkyVGJ5dzNCMXRBUHAzOHJEdEpueEZoSEZyUlNJVVVoSDZnUHdB?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 13:08:04 GMT",
+      "discoveredAt": "2026-12-15T04:00:40.444Z",
+      "sourceName": "Kenya Insights",
+      "discoveredVia": {
+        "query": "land fraud Kenya",
+        "origin": "evergreen_watch_term",
+        "originType": "evergreen"
+      },
+      "category": "land_news",
+      "backlogMatches": [
+        {
+          "seriesPartId": 8,
+          "seriesPartTitle": "Pre-purchase verification checklist",
+          "matchedKeywords": [
+            "land scam"
+          ],
+          "weight": 1
+        }
+      ],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_1652232087",
+      "title": "Avilus 9Z Bussard: 14-hour fixed-wing reconnaissance without reliance on GNSS - sUAS News",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQR1RvenRRRFRIb0huOU5Bc0hiRDBhbENBcHQ2T29EX1Z5TWRFemtjaVRrbXNjbERDcnc4WlNmOEcxMVg0U0lXbTBYSmc2eVRCOVk2cEQ0UTNBcXNYZGtyYm95eC1xenB2RXNvS0RwZlNoa2dJcVVxOG52QW9aTlNlbGMyeFk5SklQS3lzTVh3QXJjd1Q3VVNwOXFTN0ozaW5IYjVSMnBhb240bGlaZ1Y0?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 15:12:43 GMT",
+      "discoveredAt": "2026-12-15T04:01:20.451Z",
+      "sourceName": "sUAS News",
+      "discoveredVia": {
+        "query": "sUAS News",
+        "origin": "sUAS News",
+        "originType": "tech_publication"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_133587904",
+      "title": "KRC to pay Sh25bn to SGR landowners from January - Daily Nation",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUmJvNmpjdjA5OEZ0bUhpa1NlMXdHQ0pkR1NDQzBFX1ZvekpMRU9TZGhuUUY4c0tqSkwzN2RnS0VIUEJkNkxwblQ4LXNubXczcnlNbDlzOXpWSUNCQlRnUHkzenhkdWY3dlJWLWIxRXhtdE0yaWFPRll3R1FTWHJpQlNHRmRLNjVCQVJBekxXa3hkR0Jf?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 10:22:48 GMT",
+      "discoveredAt": "2026-12-15T04:00:17.332Z",
+      "sourceName": "Daily Nation",
+      "discoveredVia": {
+        "query": "site:nation.africa (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Daily Nation - Land & Property",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_149681893",
+      "title": "grazing land conflict - the-star.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA5V0wtMTRYcUZFV0lHdHcyRlZZOEpKSWUwaDRXSkYwUEJabDBhc1VMOHUzdnZOMXhEOU9RR3UyZGhjUU9zSGJjYXRzZ09NWFpncVVMX2h0R2tLZkZIOE52bzM2cXBwVGZTbUE?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 04:00:00 GMT",
+      "discoveredAt": "2026-12-15T04:00:19.190Z",
+      "sourceName": "the-star.co.ke",
+      "discoveredVia": {
+        "query": "site:the-star.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "The Star Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_546335387",
+      "title": "BETWEEN THE COVERS: When the land itself starts to burn - www.the-star.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9RcEJVZmVHdS1TMTBPcE14ZTBWOEhodVlXYTJUY04tR3A1cTc1SU9vMU9PZDM0UlRPT1g5QkpzTFRra21EZXVKdkVaRzIzTThxYjFqYXkxVFZsYlNXUS01ZTc2Wmp6YmFaQ0R1UUYzSQ?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 21:25:00 GMT",
+      "discoveredAt": "2026-12-15T04:00:19.190Z",
+      "sourceName": "www.the-star.co.ke",
+      "discoveredVia": {
+        "query": "site:the-star.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "The Star Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_780348880",
+      "title": "EACC recovers Sh45 million public land in Kisii - The Star, Kenya",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdUFpZV9pTFRnUjNjTV8wZ252eWhnVjJmVTR6Q3l4cEowaWpIY1BMSUFnRjRSbFF5NWdHcTN3UXFIMFEzeDJYWGtRdDZVcEZ5aldWcVp5ckltVVNrcTJSLXdNNXhuc2lEbzNycWZzVlJfODZPMjl4OU9jT21oNUtfRU1YSFBRUmJQV2hqbzB2bWxtbC15?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 13:00:00 GMT",
+      "discoveredAt": "2026-12-15T04:00:19.190Z",
+      "sourceName": "The Star, Kenya",
+      "discoveredVia": {
+        "query": "site:the-star.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "The Star Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_1038327597",
+      "title": "Proposal to cap hearing of land cases to two years good for business - Business Daily",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdDFWZ1JyMlF0QlJMaDNjNE9Cc0xua3lfLU9peC1vdElDVTBsekhXX05LVHh5S3BaeTlEeThIOFhrUngtS2djd05mbUdDdWliX3dUNmZWcGpxX1JnZW5oSHBxS0NQNk83QmxvOFFZdHhwamd4MU9CYVB5dGRUY2xSU2FIVVUzV091Sm1BOXVNR3RzLVdBRUhxckVoVm8xWW1iMmRBNjRvWE56emY4UWJ2dnBDYnM3OEd1cXlFXzU2QkFaLVdoSWxHdkJfUQ?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 14:15:00 GMT",
+      "discoveredAt": "2026-12-15T04:00:21.133Z",
+      "sourceName": "Business Daily",
+      "discoveredVia": {
+        "query": "site:businessdailyafrica.com (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Business Daily Africa",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_1259643956",
+      "title": "EACC Secures Court Orders to Recover Ksh45 Million Public Land Hived Off State Lodge - Kenyans.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdUtLZzhHcERORS1vYW5IWkR2VVFzeU4zX0N1aHkzTm9yNDR6U0xiYnlkTWRzOE5zZ1ZJUDhkcmZVdGZWY19BbDFQNDdnUG1tZE91Z2xfY0wxR2RITS1fU0xiWTJ4Vjl4UG1uakdOVEhlQkhjNWhpZ29wRUZoR1BYS2IxLWdaUnJOS2VXdDNvTmhtc2lUSF9hei0ybVcwRWR4?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 13:39:24 GMT",
+      "discoveredAt": "2026-12-15T04:00:22.038Z",
+      "sourceName": "Kenyans.co.ke",
+      "discoveredVia": {
+        "query": "site:kenyans.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Kenyans.co.ke",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_1458745958",
+      "title": "\"Nakunywa maji moto\": Kenyan man stranded in Qatar after who sold ancestral land - Tuko News",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNXzZyYnZkMFBmNEVDT3VNWU9YSEFyVXQ5bzBxSDN0Rm9UTUtOWmdxaFRjWmxNNFl6cTY3OHRHYVRtdjQ3a3NybW1ncC1WeHFobExYMm1ySGk3X2owdUYzR0N1NjVITzJhT25nOGM5WkZRNXdXWmFmNmRoXzM1Q0NRUG9XMWFKeVB1NGtjSFRUdE5VOWVIeDFHcEFBXzFjeHRPRFlmYlZfNUExeTExNXc?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 08:42:13 GMT",
+      "discoveredAt": "2026-12-15T04:00:22.997Z",
+      "sourceName": "Tuko News",
+      "discoveredVia": {
+        "query": "site:tuko.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Tuko Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_1123484125",
+      "title": "EACC recovers Ksh45M public land in Milimani, Kisii County - KBC Digital",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTlJWc0Z0S0VzLXlzR1A5Y3NSa1dLbzh1UWw4amRtdHFUaGZNV0pYR1NTSHI0LXhhVHlvUHItb21BdXkxVkFQTnlHc0JqY0pOS0FMMlZhNVRZc1NMR0dJejRVWkI1NFlaQkJHNFdISGZOODdfaFhGcHhzMnRKZ3JiY1ZpcEhoeWs?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 12:08:03 GMT",
+      "discoveredAt": "2026-12-15T04:00:24.605Z",
+      "sourceName": "KBC Digital",
+      "discoveredVia": {
+        "query": "site:kbc.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "KBC Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_1713327390",
+      "title": "Inside MPs' plot to amend Conflict of Interest law - Daily Nation",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNUhQem9WSFpWUjVrcHpRWTM3YWlDd0hSZEtsRWI1TjhvcnRsRW9HSllnSGlXZHJKOERHTjFDUjlnQWN0STFGQ2NqUW5LOXZuZVRFcVozV0xnNjZEQXVDWW1BM0x5NTN6YWxLN21OU1VvYml2TktTUVhsLUVScTJvNFVjVjB0VkdTVHhvYjk2azJwa25yQmNLRE1nQUtTUUotdHc?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 03:00:00 GMT",
+      "discoveredAt": "2026-12-15T04:00:33.717Z",
+      "sourceName": "Daily Nation",
+      "discoveredVia": {
+        "query": "Ethics and Anti-Corruption Commission Kenya Kenya",
+        "origin": "Ethics and Anti-Corruption Commission Kenya",
+        "originType": "facebook_page"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_44556449",
+      "title": "How flour tycoon’s firm lost prime land over Sh5.6bn debt https://t.co/otwOAYlVBL - X",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBHWUhZRWhudlVHd2NpY001N0ZXTmh5Y05BeFZVaERkSlVEcmFJaWlZZkthZk9Xd1RPVXdRekJtQ2trcS1nRERLNVA0alZkWm9ZVGIzcjNMS010Q0t5UlE?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 04:15:01 GMT",
+      "discoveredAt": "2026-12-15T04:00:35.724Z",
+      "sourceName": "X",
+      "discoveredVia": {
+        "query": "Kenya land (site:twitter.com OR site:x.com)",
+        "origin": "X (Twitter)",
+        "originType": "social_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_1219869738",
+      "title": "Longhorn eyes land sale, Sh1.12bn debt restructure in survival bid https://t.co/HJH1ib6rKA - X",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVX0RuZThab2dMWjVSNHNNcUR2cTB4S3doYWM5dG9PY0lIOE1qSDdyckQzV2NWRkgxMENnVmVmR1VEZkluM3JqeHlUeFVJUmtfQzhjZy1PYTZob09rZXc?oc=5",
+      "pubDate": "Sun, 13 Dec 2026 08:00:01 GMT",
+      "discoveredAt": "2026-12-15T04:00:35.724Z",
+      "sourceName": "X",
+      "discoveredVia": {
+        "query": "Kenya land (site:twitter.com OR site:x.com)",
+        "origin": "X (Twitter)",
+        "originType": "social_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_1470876996",
+      "title": "| Land & Property Diary | 13TH DEC 2026 | - YouTube",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhd1htVVdTcVRNR3RGbklkSUpMZ1NjbWFEcUUxOVMtTV81Y3lxUzlLYklOdGpET2NLVG80NTVUc1hLZ0VUTkpTOU1TMVlzYjNyakJqaFpR?oc=5",
+      "pubDate": "Sun, 13 Dec 2026 16:11:53 GMT",
+      "discoveredAt": "2026-12-15T04:00:37.418Z",
+      "sourceName": "YouTube",
+      "discoveredVia": {
+        "query": "Kenya land site:youtube.com",
+        "origin": "YouTube",
+        "originType": "social_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
     {
       "id": "t_653426943",
       "title": "BUG-000166491 for ArcGIS Online /> - Esri",
