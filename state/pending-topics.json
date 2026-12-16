@@ -1,6 +1,186 @@
 {
-  "generatedAt": "2026-12-15T04:01:36.843Z",
+  "generatedAt": "2026-12-16T00:12:51.010Z",
   "candidates": [
+    {
+      "id": "t_2119771873",
+      "title": "Court Revives Sh600 Million Kilimani Land Dispute Tied to Former Lands Commissioner - Pulse Kenya",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTVoyTlFzZEJqNXVGWHB1TkVhVHV4QzQxamhqekx0YUpWSE03ckF1RWJDUVVFYVVwRnY5a29FOEFVckFBSVBndXVEenZ5X1o3M0ZmcmJXWlp0UXl4TkZvLWJobWlTNHNpNkEtcDFVZzU1Yzk5U1ppN3R2YnN4MWZ4OTM0cDlISU0tSTlZZ1QyTTk0U2FxOEdpa3IwWW50a0pWalFnbjdjUEhLTDRqbFQ1R1NoVjNaeU8xWWhWOXhvSm9QQXhvUmlNTHoyazRjdw?oc=5",
+      "pubDate": "Tue, 15 Dec 2026 04:22:49 GMT",
+      "discoveredAt": "2026-12-16T00:12:17.582Z",
+      "sourceName": "Pulse Kenya",
+      "discoveredVia": {
+        "query": "land survey dispute Kenya",
+        "origin": "general_land_watch_term",
+        "originType": "general_land"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": true,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_500066853",
+      "title": "RS7 + Insta360 X6 Tutorial Video_ LiDAR Scanning & CoPre Processing - Chcnav",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQWEta3dYZnpHWGFRV1NSMXJGQ1pFNV9YQ1NGR1o4WFpxZ1VSWjFiR3BZaW9HS1hQTENYWndxdWJwNnQ3ekdjNGMxVDF1ZFl0SWxuZU5WMHVqWlJOUmNsUUxVb2F1VnFsLW9jWXg1YndybzRnS0RxS2F1MEkwN3ByYnVqZV9WRDd0cDlZM042dDVaUGJqUE9RdC1CRE1XSmo1ejliNnFMRXpkT3lqOXJfQg?oc=5",
+      "pubDate": "Sun, 13 Dec 2026 11:37:32 GMT",
+      "discoveredAt": "2026-12-16T00:12:25.898Z",
+      "sourceName": "Chcnav",
+      "discoveredVia": {
+        "query": "site:chcnav.com (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "CHCNav",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_434708810",
+      "title": "Around the Geospatial, 3D, and AEC Industries: Geodesy, and Hidden Mines - Geo Week News",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNN1lzcmVETURZckN2YUwyeGI5YUpTXzgzTnl6dDU1cndQMngwMlNEcml4UXRQcGo0bUZZaFBMQWVITzljTjNlblNGN1RFVE55Wk44V3JZLWE0T0x5RXhPQXhNRHFxX0hKODcxb2pxUmh4SVRDSjMyYTFVQVpvdFVQakc3bWxLVWJTS2l3ZUFpeldmVl9LYVFWYjNoTTQ4cmxpY3ZoS0V3UVRoQQ?oc=5",
+      "pubDate": "Tue, 15 Dec 2026 20:51:06 GMT",
+      "discoveredAt": "2026-12-16T00:12:29.781Z",
+      "sourceName": "Geo Week News",
+      "discoveredVia": {
+        "query": "GIM International",
+        "origin": "GIM International",
+        "originType": "tech_publication"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_554215772",
+      "title": "NVIDIA announces geospatial agent toolkit for GEOINT - Spatial Source",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQckdoTEZNaGFZTEVnVUxWN21GVkgya3VqLXFUcnpyWENPcHJRZ3czdVVYS3o0M0RzUS1sZmpKZUtjdWdMN1c1U2lxQnhpMm9CazM3eE1HUTBzSF9tUXFBWTRPUExBRjBNU0s4dkxUMmRHbjk0aXpyS1pQMVVKLWVtQ3BURmxWNmJNcUxlWlZscw?oc=5",
+      "pubDate": "Tue, 15 Dec 2026 21:59:52 GMT",
+      "discoveredAt": "2026-12-16T00:12:35.703Z",
+      "sourceName": "Spatial Source",
+      "discoveredVia": {
+        "query": "Spatial Source",
+        "origin": "Spatial Source",
+        "originType": "tech_publication"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_458383453",
+      "title": "DCS Spatial Services announces new LiDAR data, topo maps - Spatial Source",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVWtKZ3pld25fQmF4WUJXV3RhS1NvVXExdHo5WlIyQnU3RHBSMndjU01qa2JsQ3FiLXR2M2JoNnBUSzZuemRqd2k4aWVnR200c05CMDNwdV93bEtiVkhENmxEZXVxUjNEWFgwdHp2aEk0MkVpTURUMjF6SGFvbTB3MUlqa1dvUUZZeG10UDE1d0JJNlk?oc=5",
+      "pubDate": "Tue, 15 Dec 2026 06:33:12 GMT",
+      "discoveredAt": "2026-12-16T00:12:35.703Z",
+      "sourceName": "Spatial Source",
+      "discoveredVia": {
+        "query": "Spatial Source",
+        "origin": "Spatial Source",
+        "originType": "tech_publication"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_385181919",
+      "title": "How Shylock debt landed Prof Kamar in nine-year Sh20m land battle - Daily Nation",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRUFueTctaTRNRkI0S0d0NlNMVUl5TzlVcFBDSHl0aFQ1WGo5eVBaM2tWNHVuaTNGcmN0M2plZHRSMkFBZVo1dFBXT2ZRdnVya0hEOWRMb2xvRzJMeXFKM1RpYXJiNXF2bnVTR1djWVp5SFJzbkhrX0k3Nkc2cFdSYzFERFJIWlhJNzlibHlQS3plREthSVVRTUZRLS0zVHlwdnE4QVVHemFIM3BIeUFvb0pHTGpJNk94c0EtcnpkSjE?oc=5",
+      "pubDate": "Tue, 15 Dec 2026 03:00:00 GMT",
+      "discoveredAt": "2026-12-16T00:11:29.089Z",
+      "sourceName": "Daily Nation",
+      "discoveredVia": {
+        "query": "site:nation.africa (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Daily Nation - Land & Property",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_1141689981",
+      "title": "EACC recovers Kisii land reserved for State Lodge guest accommodation - Daily Nation",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbExKT0ZMWmZCc1FqUlZvS1ZWLVhrR1VKUW5GYlU3cHZfZWdqOVpTcElBN09NZXhJLXlLeTl1d2hySjV4SVlqX2s5eHlvdC1heXZQOUhONnRQZEtRaDZJenh5MFNERUtaMWI1VWJ6UHlYRVN0YXRBYmtodW85YnB5LVNuc3ZaUjEtYzU2eDFvcW1tMGlsZG1FQTZ4cEFjLWJHTE1haHZLRElEb3o5TlBKVWxfdktlRzVsQ2gtQ21B?oc=5",
+      "pubDate": "Tue, 15 Dec 2026 08:00:00 GMT",
+      "discoveredAt": "2026-12-16T00:11:29.090Z",
+      "sourceName": "Daily Nation",
+      "discoveredVia": {
+        "query": "site:nation.africa (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Daily Nation - Land & Property",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_1580067274",
+      "title": "Inside a six-year fight over the estate of the former lands commissioner - The Standard",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPXzBaZm1waWw3NHRMalZBMjEtQmpZVl9TZ3VBbWlpYWl4bG9ZZmdnR0dLRDFaM3F0eElVVGJDbWVsOHZJQnZtci1FdkdyS1JpUXl3UXNndGMzTUJwVWdBazZ5clhac2lMOUZwX1kyczhLZXVWNGEwUkRncUVTb0NsVl9tOG5HZDJHc2x3SFdtTzAxbzZtdjhUZHI4c2g2UXNBb3dQenpPeXBPYUpXV2UwODRubVZ6Q1VwQVBKanhUT203Y043R2FZeFgxbTVnUzFtaFVxeW5kNDM?oc=5",
+      "pubDate": "Tue, 15 Dec 2026 09:13:00 GMT",
+      "discoveredAt": "2026-12-16T00:11:30.085Z",
+      "sourceName": "The Standard",
+      "discoveredVia": {
+        "query": "site:standardmedia.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Standard Digital - Land & Property",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_576236997",
+      "title": "State Eyes 24 Hectares of Forest Land for New Airstrips - Kenyans.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMms1cnB0bFhaUHBsWDQ5ZnBJbzlZc1VZdnFNY2pDRnp0VlhENlJwa1FNRXVOTHdwV2gyaC0wb3FlYk95Q0RMMWNmYXFpYlRxQnhuU1RoVVpfY0NGZWY3ODNRUENoTF96ZGdobXdLVkFUYTByUWJMaUl2QWMyQTRwbU5HTEFGenVfRVlDaU9RS2VPWkRWTWhZcmJ0WUhmZURCcEhjdmdXZDdvR1JIRWhZ?oc=5",
+      "pubDate": "Tue, 15 Dec 2026 07:23:15 GMT",
+      "discoveredAt": "2026-12-16T00:11:33.894Z",
+      "sourceName": "Kenyans.co.ke",
+      "discoveredVia": {
+        "query": "site:kenyans.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Kenyans.co.ke",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_1694317165",
+      "title": "EACC recovers Ksh.45M public land near Kisii State Lodge https://t.co/MgIhJsAhzD - X",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6ZjVhMWNBajhJbkxpaE1Cc0hETE8zNVl2NE5PY3doSzNRNm1hdTE3czBuUzJZbFhncUpEMWhRU05oOXNINjMxVDkxZVJuRTRFd2V2Q0YySjRTNWJYaHA5QVlrVVRqdw?oc=5",
+      "pubDate": "Tue, 15 Dec 2026 21:15:00 GMT",
+      "discoveredAt": "2026-12-16T00:11:47.736Z",
+      "sourceName": "X",
+      "discoveredVia": {
+        "query": "Kenya land (site:twitter.com OR site:x.com)",
+        "origin": "X (Twitter)",
+        "originType": "social_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
     {
       "id": "t_1980179498",
       "title": "EACC wins Sh45m land recovery battle near Kisii State Lodge - The Standard",
