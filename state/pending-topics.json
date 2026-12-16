@@ -1,6 +1,105 @@
 {
-  "generatedAt": "2026-12-16T11:48:31.069Z",
+  "generatedAt": "2026-12-16T20:45:20.879Z",
   "candidates": [
+    {
+      "id": "t_680424223",
+      "title": "Dandora Landfill, Grabbed Land & Suing The Government - Akshay Vishwanath | Coffee Pump (E149) - YouTube",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE01MGphQnBUcmF0M2F4WEtnMzZnRUZyeURLMTBWMVYxNlZXcHd1Z3RYV1lPbEZ6TlljZmVQeER5bjQ0MGF5anp4bDZHbnVzem44blp6LTV3?oc=5",
+      "pubDate": "Tue, 15 Dec 2026 16:30:08 GMT",
+      "discoveredAt": "2026-12-16T20:44:17.717Z",
+      "sourceName": "YouTube",
+      "discoveredVia": {
+        "query": "Kenya land site:youtube.com",
+        "origin": "YouTube",
+        "originType": "social_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [
+        {
+          "seriesPartId": 7,
+          "seriesPartTitle": "Public land grabs (riparian/road reserves)",
+          "matchedKeywords": [
+            "grabbed land"
+          ],
+          "weight": 1
+        }
+      ],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 2
+    },
+    {
+      "id": "t_292938427",
+      "title": "Ex-Kisumu councillor freed on Ksh.200K cash bail in Ksh.50M land fraud case - Citizen Digital",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMUo1a3p6cl9rSlBZUFA5ZGpGN0ZKNmNyODZEamVjRDYzTklndzRQT0N4Q0x5SjRhWlVISHlkVVdWdV9HUG1hRExZck43cmtBdXlfRl9XNTR2VDBCTzExTEFqU1RWTkJqNUtoRGVRTmtjRGhxampPNnRSUTIybUdwNjMyeGJHREJtdTlxcVVNS1dfc2JLUXhfalhPUWgxOHhuZXpZVW83ZVBqZUo2OTdHb0d0RQ?oc=5",
+      "pubDate": "Tue, 15 Dec 2026 12:53:20 GMT",
+      "discoveredAt": "2026-12-16T20:44:00.750Z",
+      "sourceName": "Citizen Digital",
+      "discoveredVia": {
+        "query": "site:citizen.digital (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Citizen Digital Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_1167455673",
+      "title": "CHC Navigation Introduces ES8 GNSS Auto-Steering System with Integrated Display - Chcnav",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPU1dXdlNBZ2djSUZlaDZWQm1ZWkFfT3RMUUxOcmtwZENUOTk0VGc5OTJtR3VBVnFZVE1oTTNPSjBJU2pjeXdzTVlhTksySm5fVks0RXJWUGR4N2RrRm9yX0VBSlZBR1VhVU9hUXFMQ3pCVkI0Vm5PVFh3WE9MLXRKSDhLc080dkg3V2ROSGpfYkNRTGxUdlEyLVJRZy1zZTNnbzB6VGlwVmdiUnRwdEczZlhPdGhzQ2VEWmJEMHRKMEJaNjAw?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 03:36:45 GMT",
+      "discoveredAt": "2026-12-16T20:44:56.285Z",
+      "sourceName": "Chcnav",
+      "discoveredVia": {
+        "query": "site:chcnav.com (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "CHCNav",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_631889336",
+      "title": "Space and geospatial convergence critical to building India’s intelligent infrastructure - ET Government",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQck1UX0c2bTFaX1p5STluaVluWFUwX21ibV9VOHdpMkVYUXRIN0Q1UnZBbi1QMzdxeGRBZDUwc0V1ZmRPSmctc1JVNmdqc3BIMGlzVTM5Y195d1NQaXNvelpkWFFZUGNFMGNkZEJvcXpVZ3BMRVpuTjM3ZTYwdW9qMl9idUp4RmdubXdlanpzd1IwdTdWbm1nWHFFSVJmWndvTUtNNHBQMnl2UGFFQUxYTUlYNFJld0VMSE1QX2NCdDVGUi1ZUEY0R0tmUjhIMGtQc0lKYWwyUUhmMjV2dW1oS2VEUnNLTHZBZ2N5RnM3RWVzejNWX250RNIB-AFBVV95cUxQck1UX0c2bTFaX1p5STluaVluWFUwX21ibV9VOHdpMkVYUXRIN0Q1UnZBbi1QMzdxeGRBZDUwc0V1ZmRPSmctc1JVNmdqc3BIMGlzVTM5Y195d1NQaXNvelpkWFFZUGNFMGNkZEJvcXpVZ3BMRVpuTjM3ZTYwdW9qMl9idUp4RmdubXdlanpzd1IwdTdWbm1nWHFFSVJmWndvTUtNNHBQMnl2UGFFQUxYTUlYNFJld0VMSE1QX2NCdDVGUi1ZUEY0R0tmUjhIMGtQc0lKYWwyUUhmMjV2dW1oS2VEUnNLTHZBZ2N5RnM3RWVzejNWX250RA?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 08:14:49 GMT",
+      "discoveredAt": "2026-12-16T20:45:01.797Z",
+      "sourceName": "ET Government",
+      "discoveredVia": {
+        "query": "Geospatial World",
+        "origin": "Geospatial World",
+        "originType": "tech_publication"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_1426514139",
+      "title": "India's Space and Geospatial Landscape Witnessed 360° Transformation over the Past Decade: Dr. Jitendra Singh - The Financial World",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUVMyNWNZaFdVNTRKRjQ2VmNtWmM5MkhqdFM2TnplcFpvVmNMSDdyZ0hWWVZYb3ZSd3p2RTlJaURrRWVHeFhidXVfMk8yMjhBRHFTWkVHbHRiengxaURjOVVocjllZzhua01Tak1GR3Nnd1d1dnBVazJqRjAtTzFHQWVEQTUzbndfUlRXRFVQS2pSTFFjYlJnRHdRMlhIbW5fdzNLZUd3OVI0eDFwakdqUUc2ZUNVLXpiN2xxekdacERleFoySWREV0JNSnpQcDNjZkhTQmtvUQ?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 15:15:18 GMT",
+      "discoveredAt": "2026-12-16T20:45:01.797Z",
+      "sourceName": "The Financial World",
+      "discoveredVia": {
+        "query": "Geospatial World",
+        "origin": "Geospatial World",
+        "originType": "tech_publication"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
     {
       "id": "t_1830150030",
       "title": "BAE Systems M-Code GNSS module achieves security certification - GPS World",
