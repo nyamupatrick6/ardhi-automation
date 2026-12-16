@@ -1,6 +1,60 @@
 {
-  "generatedAt": "2026-12-16T00:12:51.010Z",
+  "generatedAt": "2026-12-16T11:48:31.069Z",
   "candidates": [
+    {
+      "id": "t_1830150030",
+      "title": "BAE Systems M-Code GNSS module achieves security certification - GPS World",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNjBTVW41X2JiMHJHblZZeFdGM01INHd4OW5DSnhFX0pLQWdTaWtFbHQwcnZHN2l3TlZ6N01XanhEdXlSQUgwWnJCaXdwRkx0YUJJd2g2UlFQVklPR1ZIX3ZJcXdjUHAwenJ5ZVpWWXJLbGV0VVRKYkh6LThNUVVXOWw0NTdtUi1uQ20zR1liVFdrUQ?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 06:08:20 GMT",
+      "discoveredAt": "2026-12-16T11:48:13.945Z",
+      "sourceName": "GPS World",
+      "discoveredVia": {
+        "query": "GPS World",
+        "origin": "GPS World",
+        "originType": "tech_publication"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_43367318",
+      "title": "\"We want to get you jobs in 2027\": Guardian Angel flaunts 2-acre land he bought - Tuko News",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTmVNcDRRMVF6MFVfR3RhclBpVHVlTGp5dVYyb3lZMDNVSHMwZkdjTTM2T0pSSFhPaTA5NmxSbHpzcVNCbDJpNjgySmx4VnJxVFpsc2phZ0RDdUFqclZ3RDBlZ1ptcG9mWWhKTFRUSnFXX2tITHNCUE13OVk2eTFKWTFLSXZVUm5IR0lqSVZxa2JoV1lQSW5CeUhtdFZNQmNQTG1mNXlsb1FjdFpmSjBxbHdtaVZVdnZIYmJ2bG14MVZFQUNLdkF3RDhyY1g2Tm8?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 06:45:59 GMT",
+      "discoveredAt": "2026-12-16T11:47:17.704Z",
+      "sourceName": "Tuko News",
+      "discoveredVia": {
+        "query": "site:tuko.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Tuko Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_927618243",
+      "title": "Kenya's government plans to set aside 59 acres of forest land in Kericho and Baringo counties for two airstrips. The proposed sites are Mount Blackett Forest in Londiani and Mukutani Forest, with each airstrip covering 12 hectares. - X",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUanVIVXE5aHhMSVRMTTFFMjJiTGNxTGFqRkp4eFdUR3R2OTNVelpuS1dUbG4xYnc2bGh3R3E4cGRuXy14QkFLYlJSUzRUSUZrcmFzNGlVTWVPMURndFQyRlNjbGlydw?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 06:54:08 GMT",
+      "discoveredAt": "2026-12-16T11:47:30.275Z",
+      "sourceName": "X",
+      "discoveredVia": {
+        "query": "Kenya land (site:twitter.com OR site:x.com)",
+        "origin": "X (Twitter)",
+        "originType": "social_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
     {
       "id": "t_2119771873",
       "title": "Court Revives Sh600 Million Kilimani Land Dispute Tied to Former Lands Commissioner - Pulse Kenya",
