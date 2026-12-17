@@ -1,6 +1,105 @@
 {
-  "generatedAt": "2026-12-17T08:01:08.771Z",
+  "generatedAt": "2026-12-17T15:01:13.500Z",
   "candidates": [
+    {
+      "id": "t_891742178",
+      "title": "The Environment and Land Court has allowed tree harvesting to resume in the Aberdare Forest, restricting the activity to licensed operators harvesting mature and overgrown trees. The court has maintained the ban on harvesting trees in indigenous plantation - X",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9SNlRsUHhHaW1ZM0JPVmJjZUNGYmdqZE0yM3ZEcjc2NFlwMGZKSjVJQmJPT29PNnBHTVI0VlZMVk1mNURzZFctQ3ZMYWFiNVBMUGZsel8zMllKaGtLZGsxbw?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 08:40:18 GMT",
+      "discoveredAt": "2026-12-17T15:00:13.742Z",
+      "sourceName": "X",
+      "discoveredVia": {
+        "query": "Kenya land (site:twitter.com OR site:x.com)",
+        "origin": "X (Twitter)",
+        "originType": "social_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [
+        {
+          "seriesPartId": 5,
+          "seriesPartTitle": "Forged titles and court outcomes",
+          "matchedKeywords": [
+            "Environment and Land Court"
+          ],
+          "weight": 1
+        }
+      ],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 2
+    },
+    {
+      "id": "t_1239507525",
+      "title": "From the Arno to the digital twin - GIM International",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSVh5ejJiUEg0eEVZTUsyZ2FJTWxYcTA5a3dFMmNadDFRWEFEaFBlVldxSHVIdDBSVm1Ka19sVFByM3gwS29xTTctQVR5aTF2MlVyeDJJSEpBV3hmcTlDa1p1Z0p5REVQVm9yenRlTENXSDZybjB5ZXZpQ25mRnZmZQ?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 09:46:56 GMT",
+      "discoveredAt": "2026-12-17T15:00:54.310Z",
+      "sourceName": "GIM International",
+      "discoveredVia": {
+        "query": "GIM International",
+        "origin": "GIM International",
+        "originType": "tech_publication"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_620345003",
+      "title": "Octave to develop AI tools for Digital Twin of Germany - GIM International",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWEFiMTV2Tjhyd3FyN3hxWXJZUGgxSzlkSUp4ZFJXWmZZOHlMRmxMdFc3UzYza1FBd2Rad09NY2tXaU5jRXN0RGZvNkhWWmhSTTBFYWQ1ejdmc3BVTzQwMTJZSENZS1BRU05uY3VOeHN2TXRIMlN3b1ZoTnZnOF9UTWRZbjNETkNhRy1fbk9rRm82VEtfTlFWVQ?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 11:22:57 GMT",
+      "discoveredAt": "2026-12-17T15:00:54.310Z",
+      "sourceName": "GIM International",
+      "discoveredVia": {
+        "query": "GIM International",
+        "origin": "GIM International",
+        "originType": "tech_publication"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_901732743",
+      "title": "Former Kebs boss Mangeli loses 12-hectare land battle - Daily Nation",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOFdjYUZKb3hGR0lHY0t5T3pvZXdfQ040NTFwXzUzaE5xOXQ5aEtsQldzbmRHREpkSVVCTGc0alJUcWxsM3VmaXFBOEhKY3RXRFprVHpOcnlKYkV0SE1hWVcycjJwazhkT2R4dnI4dWVTWjZKcG54eHRZWDdSYWZiV2ZqbVU4MGRkQ0oweUpta2V4aTdGc0UxNlh0VEdxT1VU?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 10:30:43 GMT",
+      "discoveredAt": "2026-12-17T14:59:55.325Z",
+      "sourceName": "Daily Nation",
+      "discoveredVia": {
+        "query": "site:nation.africa (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Daily Nation - Land & Property",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_2021323702",
+      "title": "Report Reveals Only 4 of 55 Land Registries Are Digitised - Kenyans.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaUxrbDU4Ny1acG5VcUNMd1lmVUhoT1kxOVNZWFktUnVYajJzNkFRVW80NjJ2TnJHbzRpc1Rjd3lkQjlaQ0Q1OFhGSDBCSVo0bkMtN2djbWdjQThvYUVOMWlGaW1Qd1pXamFtY2J4OEtTc29WVnAtX01ieV9ad3h3bjRkS0lXMFh5MTBMSzV5LThrRWkxczVMV0xUeFQzMjRaNTlqSllfdlB2Wkk?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 09:58:42 GMT",
+      "discoveredAt": "2026-12-17T15:00:00.060Z",
+      "sourceName": "Kenyans.co.ke",
+      "discoveredVia": {
+        "query": "site:kenyans.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Kenyans.co.ke",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
     {
       "id": "t_2108283306",
       "title": "Victorian geospatial professionals invited to GSV event - Spatial Source",
