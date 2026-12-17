@@ -1,6 +1,24 @@
 {
-  "generatedAt": "2026-12-17T01:42:20.930Z",
+  "generatedAt": "2026-12-17T08:01:08.771Z",
   "candidates": [
+    {
+      "id": "t_2108283306",
+      "title": "Victorian geospatial professionals invited to GSV event - Spatial Source",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQb1hsZTJRbTNQN184aUJTMkpTNXN6NXB1bDA1eTZfZDR5TjZiVDk5TWhmYU1iT2VVZ3BuNkt6Ql9MaG90REVVcWVvU3RCblBwbm9XQld5d2t3WUtBem5kT3BDZnNhZ1VOSnNSaTRZdW45ZFdZallSdkFpREZWUENtZVRMZklERF9Vb1pKb2ZNSDhWQmc?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 06:07:46 GMT",
+      "discoveredAt": "2026-12-17T08:00:53.991Z",
+      "sourceName": "Spatial Source",
+      "discoveredVia": {
+        "query": "Spatial Source",
+        "origin": "Spatial Source",
+        "originType": "tech_publication"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
     {
       "id": "t_78118867",
       "title": "Goons raid Kibra homes on disputed three-acre land - The Standard",
