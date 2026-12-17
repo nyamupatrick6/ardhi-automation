@@ -1,6 +1,69 @@
 {
-  "generatedAt": "2026-12-17T15:01:13.500Z",
+  "generatedAt": "2026-12-17T19:39:59.834Z",
   "candidates": [
+    {
+      "id": "t_1698130577",
+      "title": "PS Korir Lauds Staff as Lands Department Wins Multiple Awards for Exemplary Service - Tuko News",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcFFobmtIQW1BM09qSTNKZVRSM3JnbXVrRUs3YmhueUpURU9jYk4yQWpQYmx1UG9mdFF5eVlIc3BtaGsyWEVQclo3cUs4ZXVJLUgwcGJ3akN3b3lLeDh2b3lpU2Z6UDdVMDAzN0V3NHBIclFTd1Vpc2ZTWEV2SlhPVFBwd2p5TGpwNEg4ejR0Mmg2cHdrazdkVk9JeE4wa1NxcVJ5Y1VNX0dVMW93b2l2cnQ5UDZGVWM?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 19:22:16 GMT",
+      "discoveredAt": "2026-12-17T19:38:48.520Z",
+      "sourceName": "Tuko News",
+      "discoveredVia": {
+        "query": "site:tuko.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Tuko Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_385144842",
+      "title": "A Vision 2030 progress report has revealed that only four of Kenya’s 55 land registries have been digitised, representing 7.3 per cent of the targeted facilities, five years after the launch of the National Land Management Information System, Ardhisasa. The ass - X",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA3N2hUU2FVQVNWeHBjZUg4UFlNRDBNemhBcXpTcDZJbFRGdTI4R1V6WTFmU2NtVWhIWmo0OVhrbFBjQzFPeHNMT0JpRzUwV0ZReDFMVnlRZTBQdmNKTVBmUw?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 17:08:58 GMT",
+      "discoveredAt": "2026-12-17T19:39:00.714Z",
+      "sourceName": "X",
+      "discoveredVia": {
+        "query": "Kenya land (site:twitter.com OR site:x.com)",
+        "origin": "X (Twitter)",
+        "originType": "social_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [
+        {
+          "seriesPartId": 2,
+          "seriesPartTitle": "Ardhisasa digital records",
+          "matchedKeywords": [
+            "ardhisasa"
+          ],
+          "weight": 1
+        }
+      ],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_1007157625",
+      "title": "The Faces Behind Kenya’s Legal and Regulatory Landscape in 2026 - Vellum Kenya",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNM1Z3MHNyZlZzS0VfeUliTnYyUUFtN2NuWEVBV3RmNUp5X2gwVTRUUWNMMXRJOHpkdk9MUElvVG9MUXFGTG1idDZNelJNNG5HVWFqQjFxLWtiN2RURFZualczMTh5TXF4eE1WWkFrcUhzdjVpbHBsTUlUTHFsSUo0ZnFuSV9WZWRtSHZFbw?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 15:15:07 GMT",
+      "discoveredAt": "2026-12-17T19:38:59.777Z",
+      "sourceName": "Vellum Kenya",
+      "discoveredVia": {
+        "query": "Kenya Judiciary Kenya",
+        "origin": "Kenya Judiciary",
+        "originType": "facebook_page"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
     {
       "id": "t_891742178",
       "title": "The Environment and Land Court has allowed tree harvesting to resume in the Aberdare Forest, restricting the activity to licensed operators harvesting mature and overgrown trees. The court has maintained the ban on harvesting trees in indigenous plantation - X",
