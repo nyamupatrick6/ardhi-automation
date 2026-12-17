@@ -1,6 +1,24 @@
 {
-  "generatedAt": "2026-12-16T20:45:20.879Z",
+  "generatedAt": "2026-12-17T01:42:20.930Z",
   "candidates": [
+    {
+      "id": "t_78118867",
+      "title": "Goons raid Kibra homes on disputed three-acre land - The Standard",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSEt4akZXYUlTT2hlWmpLM2tMSEY1NDE3TG9aeFYwM1MxQ08zWUlfWTJ2Q2NkZ0RFVDMtUXYzQUlrUHByZE9uUm93TnZEUC1jTDNhOVBuR196eFJhZ3VtV3l4dGxtMzNOS3Fsb1ZNeHFaZXpXS2RWd0FwaTQ0T0ozdVlCVXRYOHhWbnlFNngzWU1aQjI2VkFhb2paS1VfX2JtQkNsWUR0N04xS3hzaHc?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 21:00:00 GMT",
+      "discoveredAt": "2026-12-17T01:41:00.996Z",
+      "sourceName": "The Standard",
+      "discoveredVia": {
+        "query": "site:standardmedia.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Standard Digital - Land & Property",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
     {
       "id": "t_680424223",
       "title": "Dandora Landfill, Grabbed Land & Suing The Government - Akshay Vishwanath | Coffee Pump (E149) - YouTube",
