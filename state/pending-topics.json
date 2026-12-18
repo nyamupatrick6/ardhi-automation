@@ -1,6 +1,96 @@
 {
-  "generatedAt": "2026-12-18T08:44:43.827Z",
+  "generatedAt": "2026-12-18T15:35:36.039Z",
   "candidates": [
+    {
+      "id": "t_115223641",
+      "title": "Lands PS Korir lauds staff as department wins multiple public service awards - Citizen Digital",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQN0V1cHF0QnBoMU50QTg1TTZxMWMzZVoycTJXSWRnbWFaQU9oTUlPNVVkSHp4TGRzLXE2OHNOc3c2VDhZUHNqd0haemVnVGVoM1dCcTdoVUZ4elFRbUgxR0pKWmx4YW1nRG02YzhjcmRjcG5SOWVBZm51dFlQQWZYV1Fablk2RkpQOHBTNDN5Q19zenZEVGJ6MTRsVWE0RUFxbjhJVXgxWWtjd2hMQnRUMzRrbU1xQWs?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 02:58:00 GMT",
+      "discoveredAt": "2026-12-18T15:34:20.892Z",
+      "sourceName": "Citizen Digital",
+      "discoveredVia": {
+        "query": "site:citizen.digital (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Citizen Digital Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_1785353549",
+      "title": "Multi-source geospatial data and XGBoost–SHAP reveal spatial patterns and nonlinear associations of nighttime cultural tourism vitality in Chinese provincial capitals - Nature",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5EcjhacXNGakYzVHg0TDBXSXNRdndFUzhaUXZVTjloTFB5dXNrY25WSkFYOHlhd2RXazc5UXBvaFBPSWFEQVRabk5MQmh4eGYtUkQtVmMtZUZGdDNXMW9r?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 09:41:55 GMT",
+      "discoveredAt": "2026-12-18T15:35:22.231Z",
+      "sourceName": "Nature",
+      "discoveredVia": {
+        "query": "Spatial Source",
+        "origin": "Spatial Source",
+        "originType": "tech_publication"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_681160668",
+      "title": "Lands Department Emerges Top Public Service Performer as Korir Applauds Staff - Capital FM Africa",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNN1RNZ0k0TFlHR3g2WTRpbkU5ZEswOXdmSFAyeFRVTHBDTjRIYnUtY0pkY1p0Z1M2V0xPeUNYWFFJclpaT21jVE80bzVIby1CNHd3OXdaTmRhN05HX1JFMmpqTzN3SXR4YlluTVFWdEl3VUtQUW1MdzIxMVgwbC1FOVZwcGo0eE5pOThOSzBTcE1ubjNOOHc1T1Y0QUkzVWlNdzdxdVBB?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 12:45:44 GMT",
+      "discoveredAt": "2026-12-18T15:34:30.403Z",
+      "sourceName": "Capital FM Africa",
+      "discoveredVia": {
+        "query": "State Department for Lands and Physical Planning Kenya",
+        "origin": "State Department for Lands and Physical Planning",
+        "originType": "facebook_page"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_1046350962",
+      "title": "Former Kebs boss Mangeli loses 12-hectare land battle https://t.co/0VWoOwsUx8 - X",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mdURJZVdTMmszT1dEV3hwd1dZWTVuOXV1UFFiVE9PODFwbFdoeXo2RDNPQmVYaWQzOVdvek5mc3lHenpxUUxHWnRTM1M3NWh2Uy1EVXZ3M2tNTFI1ZlE?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 12:06:44 GMT",
+      "discoveredAt": "2026-12-18T15:34:35.890Z",
+      "sourceName": "X",
+      "discoveredVia": {
+        "query": "Kenya land (site:twitter.com OR site:x.com)",
+        "origin": "X (Twitter)",
+        "originType": "social_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_947220854",
+      "title": "People are selling land to pay hospital bills: Maraga tears into Ruto govt - YouTube",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBOYk9qMHBYQlJQeUR4MnNBVDNnZ0NyWkxWdzVVN1Zwbm01OWltYUZLT0pPQlh1SHlOaTNtd3BreFFCajhhdUppZkVxR0d4V0FjT3JZYmNn?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 10:30:29 GMT",
+      "discoveredAt": "2026-12-18T15:34:37.621Z",
+      "sourceName": "YouTube",
+      "discoveredVia": {
+        "query": "Kenya land site:youtube.com",
+        "origin": "YouTube",
+        "originType": "social_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
     {
       "id": "t_1938462547",
       "title": "Epson IMUs for Accurate UAV Mapping & Direct Georeferencing - Unmanned Systems Technology",
