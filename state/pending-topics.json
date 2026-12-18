@@ -1,6 +1,24 @@
 {
-  "generatedAt": "2026-12-18T02:27:52.259Z",
+  "generatedAt": "2026-12-18T08:44:43.827Z",
   "candidates": [
+    {
+      "id": "t_1938462547",
+      "title": "Epson IMUs for Accurate UAV Mapping & Direct Georeferencing - Unmanned Systems Technology",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZXZ1a3lJUGx3YTR6MnZfLS1iNDE4N0NJWmVDQnJaa19wUkd6a0FBV1pNRDk2NFlqLXhLWF9jdmdzdlgyUkl2bFJYdVJpNXllM3hoMHowRV9xVFFpMDBlTVMzeWFBODR1emNXNXNhTmZOSEpNZHRmX2daSVdCYS13dDZtS0IwaFpGQks4eElaa2RLWmxoMGpWS004Mmh4VEcxbWhsUV9KWlFIcld1?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 05:07:29 GMT",
+      "discoveredAt": "2026-12-18T08:44:37.038Z",
+      "sourceName": "Unmanned Systems Technology",
+      "discoveredVia": {
+        "query": "UAV mapping technology",
+        "origin": "tech_watch_term",
+        "originType": "tech_watch"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
     {
       "id": "t_1425644278",
       "title": "Sr. C++ Software Developer – ArcGIS AllSource - Esri",
