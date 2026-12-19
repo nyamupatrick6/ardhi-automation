@@ -1,6 +1,24 @@
 {
-  "generatedAt": "2026-12-19T02:38:13.939Z",
+  "generatedAt": "2026-12-19T08:33:33.482Z",
   "candidates": [
+    {
+      "id": "t_315464072",
+      "title": "GNSS - trimble.com",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8zTmZzeHNnbExlNWNoTWE4cGFKaGlfeWRFTl9KLUU1VVhBb0tRR2NDbkpPbXp1aHIzOTg2LVRWbWplZ0kzMFBqcm1xWmZ0N3o1OWJ0ZVo3UEZ5SEJmNHc?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 16:15:12 GMT",
+      "discoveredAt": "2026-12-19T08:33:03.438Z",
+      "sourceName": "trimble.com",
+      "discoveredVia": {
+        "query": "site:trimble.com (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "Trimble",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
     {
       "id": "t_115223641",
       "title": "Lands PS Korir lauds staff as department wins multiple public service awards - Citizen Digital",
