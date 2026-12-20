@@ -1,6 +1,42 @@
 {
-  "generatedAt": "2026-12-20T11:08:09.822Z",
+  "generatedAt": "2026-12-20T16:13:04.269Z",
   "candidates": [
+    {
+      "id": "t_963155228",
+      "title": "NLC loses bid to freeze Sh503m Expressway land compensation https://t.co/LIz2mwA6uN - X",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tSFNyek4yalIxc0dWOGlEeFliZHgwdUpvUVYwa25sM3NodnJBQ1RNNHl0MVpVLXh4bW5DNlg5S0IyeU5LR3pkWDU2cTVfV2pDZHgwN0pxQmlHd0xyQlE?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 14:23:32 GMT",
+      "discoveredAt": "2026-12-20T16:12:06.068Z",
+      "sourceName": "X",
+      "discoveredVia": {
+        "query": "Kenya land (site:twitter.com OR site:x.com)",
+        "origin": "X (Twitter)",
+        "originType": "social_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_987191125",
+      "title": "Moyoni mining dispute: Court stops issuance of licences pending determination of land case - YouTube",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE80b0RKMVdpa0xRQnU0cVJwUUwzTDdjM18tZzFKMlhYZ1YwVzRJUEd6Q0RxbXp3SU1MYXU1ejg0eWdtMmRQRzJBLXdRUS1uMEhPdTBqVzd3?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 10:51:02 GMT",
+      "discoveredAt": "2026-12-20T16:12:07.030Z",
+      "sourceName": "YouTube",
+      "discoveredVia": {
+        "query": "Kenya land site:youtube.com",
+        "origin": "YouTube",
+        "originType": "social_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
     {
       "id": "t_1495309839",
       "title": "NLC loses bid to freeze Sh503m Nairobi Expressway land compensation - Daily Nation",
