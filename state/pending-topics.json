@@ -1,6 +1,78 @@
 {
-  "generatedAt": "2026-12-20T05:37:36.046Z",
+  "generatedAt": "2026-12-20T11:08:09.822Z",
   "candidates": [
+    {
+      "id": "t_1495309839",
+      "title": "NLC loses bid to freeze Sh503m Nairobi Expressway land compensation - Daily Nation",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPc29mUnZYdEVyUXQxV2xuS2ROTk9hQTEwSWstVC1UVGtMMC1mdGlFT1dzSWc3dDR1eDd4SjFzeTljNzBieFgyNnJUbWcxbmdTNU51a192cmNwR2tvNFFsUktfZFdySExNaGJCVGlRM1REdDRZaUpmQUlUWFExSW5nOFdTdXlCR3IzY0UtajRVeFRpR3lwN1pzZm5HQnVEdVAtVTlMeFh0UF9XUm1pMmc?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 10:11:54 GMT",
+      "discoveredAt": "2026-12-20T11:06:49.917Z",
+      "sourceName": "Daily Nation",
+      "discoveredVia": {
+        "query": "National Land Commission (NLC) Kenya",
+        "origin": "National Land Commission (NLC)",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_691651044",
+      "title": "Why NLC Failed to Stop Sh503m Payment to Private Company - Howl.link",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5hS2Q2eUo1YmRyTmhVUXpsT1AtalBNWmEtNk05amZCZDZqY0ZxQlpuMDduTW5BQTdlR2sw?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 10:20:51 GMT",
+      "discoveredAt": "2026-12-20T11:06:49.917Z",
+      "sourceName": "Howl.link",
+      "discoveredVia": {
+        "query": "National Land Commission (NLC) Kenya",
+        "origin": "National Land Commission (NLC)",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_1685846949",
+      "title": "Court rejects NLC bid to freeze Sh503.2 million Nairobi Expressway compensation - Howl.link",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBWZkZiTmtzNWNaaXNqaDN3YXYzenk0YnRSMlR2azFLU21XRUpTWjJaWk1CaDMyVGpIRmFF?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 08:38:40 GMT",
+      "discoveredAt": "2026-12-20T11:07:07.201Z",
+      "sourceName": "Howl.link",
+      "discoveredVia": {
+        "query": "National Land Commission Kenya",
+        "origin": "National Land Commission",
+        "originType": "facebook_page"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_15531240",
+      "title": "There can never/will never be justice in Kenya without LAND JUSTICE. We can’t talk about land injustice without mentioning Kenyatta family. Looking at the photo clearly all the people who died in 2024 fighting for change all died in vain. Today everybody who - X",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPRzhfcHN4U1BRaEhINUh1RGY0WjlleEF3SGZYSmc4R3Q0aHRfRTI5TnFFVmJLUHJhVXZFOWR2V0VtTXdCTUZ5VnNIaEhHcDZhb3h4U3hyZHlIclZuVDNjSTNCblo?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 20:39:58 GMT",
+      "discoveredAt": "2026-12-20T11:07:11.739Z",
+      "sourceName": "X",
+      "discoveredVia": {
+        "query": "Kenya land (site:twitter.com OR site:x.com)",
+        "origin": "X (Twitter)",
+        "originType": "social_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
     {
       "id": "t_1493864334",
       "title": "Lidar collections - Esri",
