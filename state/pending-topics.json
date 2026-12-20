@@ -1,6 +1,42 @@
 {
-  "generatedAt": "2026-12-20T20:09:29.317Z",
+  "generatedAt": "2026-12-20T23:40:18.103Z",
   "candidates": [
+    {
+      "id": "t_1034865642",
+      "title": "Plugins by Ariesplus Geospatial Solution - QGIS Plugins",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPR0Rmc2wwMUwzVzktdVBlLWdkSjA5Rmg4cGxyd1FpZmk1djhDeDZvSllqbExnOEE1cHZ2SHJBMDE0M0N6OUY0Rkw1ZmNTZ0hLR013QUtQRE1pSVgzNWFMUDZDUGR1SFZWNlRMSTV1bUZXb3BuNmdSRjZJQ0FYak5XUDdaWUk?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 02:02:58 GMT",
+      "discoveredAt": "2026-12-20T23:39:57.725Z",
+      "sourceName": "QGIS Plugins",
+      "discoveredVia": {
+        "query": "site:qgis.org (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "QGIS",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 2
+    },
+    {
+      "id": "t_1878372076",
+      "title": "NLC suspends valuation director, seeks probe into Sh17b irregularity - The Standard",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQakk5alM4NkRqTjEyWUJ3SXFhYVg2YVQ0SVZvWUtta0pEU0EyWGhqYVk3VTRqTTNsU0RmeHNfTF92WTU5cnIwS1FJbGQta0lJY2ZwNF9hTS1SVldOVW9sQzhjc1lQQU5YRGR3VGZ4SnhqaGlXODVvMXA0dHhKaHhPdVlLLS1ub2pxOEZ3NEd0MV85Qnk1Ym1Sak94bS1lelZzaTl3b3VSZFQyWnV2RHdEOEpCTVYtaHFRVzU1V0h4dDNsX21hRGc?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 21:00:00 GMT",
+      "discoveredAt": "2026-12-20T23:39:00.639Z",
+      "sourceName": "The Standard",
+      "discoveredVia": {
+        "query": "site:standardmedia.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Standard Digital - Land & Property",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
     {
       "id": "t_1522719674",
       "title": "| Land & Property Diary | 20TH DEC 2026 | - YouTube",
