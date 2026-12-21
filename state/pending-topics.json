@@ -1,6 +1,60 @@
 {
-  "generatedAt": "2026-12-20T23:40:18.103Z",
+  "generatedAt": "2026-12-21T02:40:53.590Z",
   "candidates": [
+    {
+      "id": "t_1134272635",
+      "title": "Court quashes NLC plot allocation notice for Mandera municipality - The Star, Kenya",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQLWdCbFpEMEN1MnU4a0VKSnFrY3VyMm5QdDM5TTFtWVZLdXgtV1RMcl9jQmpGMExmQUZQRU56dkphZU51TlpYM0pScG1TdFdkOW9mdlY3bXM5bWMtdklJa05nR3UxbXAxdGlWS3FCdGVCSlVMVDdfSHhRSktvY1JjMFJqUk1VQ1dzdUwtYVZyS1hfVUJqcmxhdEdpblRXaVBUeVItWmV5UlFON0d6SHBWRzdIT1dLaUlhZ3VGQQ?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 02:26:00 GMT",
+      "discoveredAt": "2026-12-21T02:39:37.142Z",
+      "sourceName": "The Star, Kenya",
+      "discoveredVia": {
+        "query": "site:the-star.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "The Star Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_1063915309",
+      "title": "PS Korir praises Lands staff for exemplary performance, commitment to service delivery - The Star, Kenya",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMF9jekR6ZXctLW1YSVM1ZGVFaGxKTVY3ZzZOZVFVWWNPOVItN25VTUpSZGlHTlZNaTVXbGpTSW1YZHZiMnFPYXpYVmpDbGN3VFBfcG5mM3ZWWWcwenBYR2RoM21EYlRfSUZaX3B6dDlUNnl3RkEzZm1qcUFjR09YQi0ybGZjVjVxM1JDLUxMcXFEa2h3TXFvWXdISUlpUmdSd3p5M3VqSzNQdlBISzhIS0lLQmV5bk9aWFE?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 15:48:00 GMT",
+      "discoveredAt": "2026-12-21T02:39:37.142Z",
+      "sourceName": "The Star, Kenya",
+      "discoveredVia": {
+        "query": "site:the-star.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "The Star Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_1055408011",
+      "title": "BACHELOR’S DIARY: Misery lands me in the arms of a jinni - the-star.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVktVRlhYaHNMaThtcUkxZEJKcTA5eXQwZjRPUE1sc0VhLUFwUVAzRHlPSlYtU21iMWtsMnd4bUpySThRNnJSbkk1dVNNeldHdU4tWHRaVUxaRHh1Uzd3M19wN3hQRUE1a2x6UHZPYzgtdlgxMXVrOFE0c1FJdnNaVzZZZFQtVVh3aGl5Uk94U21rYWVHTjlBdTVZVk9ocHhhY0lzcS1LRjZXd1lLQXJWOHFrYUtGUThlcWlZMFQ0MA?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 01:00:00 GMT",
+      "discoveredAt": "2026-12-21T02:39:37.142Z",
+      "sourceName": "the-star.co.ke",
+      "discoveredVia": {
+        "query": "site:the-star.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "The Star Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
     {
       "id": "t_1034865642",
       "title": "Plugins by Ariesplus Geospatial Solution - QGIS Plugins",
