@@ -1,6 +1,42 @@
 {
-  "generatedAt": "2026-12-21T02:40:53.590Z",
+  "generatedAt": "2026-12-21T09:41:43.507Z",
   "candidates": [
+    {
+      "id": "t_1488126673",
+      "title": "Judges, lawyers warn of land rights gaps in Kenya’s carbon market boom - Daily Nation",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdF8yZTIyV0pYdXB2eF9mdGFpd2pTbGtyY1JmYkNlVklfR3dNTC1lQXo4VlF1eE5Pb0tqYUJBTkxYVzhFZlo1T0sxbzhYMW1mOV92blVSZG9WYjRwbkFGaVpIZzFhNEhpeGNHQ1FfaDJ2eWZrQkJDOElSSVlXQkwwRk1LQ3RRa205VDI4a0JKR3hmV3VkZ3dTTE9zZGkydXRjWnZianBCbjJNcmw3eFVWMWZVVWs?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 05:41:22 GMT",
+      "discoveredAt": "2026-12-21T09:40:57.080Z",
+      "sourceName": "Daily Nation",
+      "discoveredVia": {
+        "query": "land dispute Kenya",
+        "origin": "general_land_watch_term",
+        "originType": "general_land"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": true,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_2093923503",
+      "title": "Pastor Ng’ang’a’s Grand Arrival in KSh 15m Land Cruiser for Citizen TV Interview Excites Kenyans - Tuko News",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNWlBR0N1QjY3NGlhaU9yNHdpbU9xQlIzT0hrVDZzVEJaWTlvODJvR0NhQUcxeVBiTFhRQ2YxRmFwN0lJZVlEcGczWWpqWUhvVXJ5clQtMkNTN08zdHRhbGlIdXdqVmxNRjBVMWQ2TTN6TXRDaEQ1LTVOcEVTWXEwX3lZV2dJOUFUV2pqcmhHN2had0dfWDRDb3doVnRoQUUzZnRoY0JFVGpWaTVBWkVEbld4c0lVWjNVVGx5LUNzSE9jRWxjNGIzZ0ozSWhHRko1ZHdfUW1nTlo?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 05:40:00 GMT",
+      "discoveredAt": "2026-12-21T09:40:34.225Z",
+      "sourceName": "Tuko News",
+      "discoveredVia": {
+        "query": "site:tuko.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Tuko Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
     {
       "id": "t_1134272635",
       "title": "Court quashes NLC plot allocation notice for Mandera municipality - The Star, Kenya",
