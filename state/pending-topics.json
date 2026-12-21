@@ -1,6 +1,114 @@
 {
-  "generatedAt": "2026-12-21T09:41:43.507Z",
+  "generatedAt": "2026-12-21T19:28:33.280Z",
   "candidates": [
+    {
+      "id": "t_385024046",
+      "title": "How to collect calibration data for airborne LiDAR? - Chcnav",
+      "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNUDV6RDdmSUpFZXhSTThabWhzc3ZWSGZDLUpGVGF4M2ltcGlta0IxUlY1OFBoZ05xX095WlR3Qzd3cGVLWjdvV0kzVFNET0EySE96bGdibnpOX3NpNWg1ZVlTcnFVdFZCVGloWGFMRG14SnFGQ19RZ3hJdU1yZ0I5clpxY1JseERITy1ieURYTlZuQWIzMS0xemtJQ05CRkZaLVhZWnlpRHV4ZmtORURTNmNERnNVX0JOQmxxZEhvREFyM1c1aXFPVFB0QlRwemRLU0RHUzl4cWcxMTd5NWdjWjFCM2JSTFBIcTFyZFRXQkd5NTZmYm0wRnB0OFpiVXVCcGh5N1JIUUFxc0RPejIzMmxrY0l6Z25mWWhOWGdJWVlTYTFNQ19JbWZlNkhxV2d0WTkybi1DbmV4NG1VLUttdm5tRVphRDVfOG4w?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 03:15:32 GMT",
+      "discoveredAt": "2026-12-21T19:28:09.069Z",
+      "sourceName": "Chcnav",
+      "discoveredVia": {
+        "query": "site:chcnav.com (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "CHCNav",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_1878145318",
+      "title": "Integration of Digital Photogrammetry within GIS Workflows: Guidance for Undergraduate GIS Students - Esri Community",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOVpGMGZGdjNRQXNBVDV2RkQtd3QxTXJOcHREQkhURUdaUkJyUzhabnVjOG4wVWFfOTBmbGNhQk9OMVB6ZzE4TzN0UGFMYWRvdXd4QmNyQ014OERQbkh2UTdGSHQwYlhnYXdNcUZYdW1URVVQczUtNWFJVjB1RFo0ckxaWjJIYlhqLXF2OHNOQnNLSHltRmVSUlFJQVFwQm9fMmp6dHVBMEhnSmhtVEltejVIU2MyTlJLNm90ZEktYjY4UEZZcTcxSDFKZE81TmtWdy1iZk1PT2M1NVhqTnM3SQ?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 12:53:28 GMT",
+      "discoveredAt": "2026-12-21T19:28:10.946Z",
+      "sourceName": "Esri Community",
+      "discoveredVia": {
+        "query": "site:esri.com (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "Esri",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_1002572698",
+      "title": "Hello from Sri Lanka - New Member, BSc GIS Student, Learning programming,GIS, data management and remote sensing. - Esri Community",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOSmFweGdqU0FEQ1lTejJoTHF0TzNPWDgtM1lJV0U3dGs4R251dWhZcU5CU2E0UkFOQm5UX1BRa0VJWWhobnFCajJqZVJSaW03NG4wNWhjN1VBeXBYX0c0U1A2SmxxeXFDMGNTZjRvZjhlVWpGU2ticlRTOEpBZGxhb0RNbWI4bWhDbnNtNFhBcVZVTDJIVGdHaURFTG9wNnp2UmpXZ0FWc1FKQjI3WU9zcm9rWGhZeFlYQU5fdmZqRzc5ekFkU29Mdkg1RVRqaHRzLXFCTTlreHpFbEY0NkM3azQ3S3JjMlpPNFpGYQ?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 12:53:17 GMT",
+      "discoveredAt": "2026-12-21T19:28:10.946Z",
+      "sourceName": "Esri Community",
+      "discoveredVia": {
+        "query": "site:esri.com (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "Esri",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_882728377",
+      "title": "KCAA renews bid to recover land from Ruto's Weston Hotel - standardmedia.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWm1tZ2VKbWo5Y3JoandqeHQ4ZVBVTDhMeVZmMkJkR090YTctZVlOR3F5a0dWbHFLMC1hbEk5d3k5UV9aY3ZqZ3dQRXNXbVNhN2pCcEFQbkVleVJLRXZVY1ZUU1VQOVRRRUlLcUpZUFNLM21oeW5JMU9lUUFEZFJlVU9rbklwZGpKVHpBRjRacWtzWnhTRDRlaWVETnB6RUw3ZDkyZTBGQjBRQTdVVGxseHZLYkZ2OGpOaHRwQQ?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 18:27:00 GMT",
+      "discoveredAt": "2026-12-21T19:27:14.465Z",
+      "sourceName": "standardmedia.co.ke",
+      "discoveredVia": {
+        "query": "site:standardmedia.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Standard Digital - Land & Property",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_1907029274",
+      "title": "Court declines to certify fresh Mandera land titling application as urgent - The Star, Kenya",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZm00N1docWcwTmtCTk95TWJ6Y1VrT1FjeDZyV2h6WWYxSy1yTlFFNnFBWW1ZSW1yLUFzQnNaQ0gwYnlGWEUzS1Q4ZFItelA4TE1mYzRoQWFIRlM5QjBrNE9XZTc2Q1MwYVo4ZzhjUmkweU5kSXNsdFNYMXhERFBiZVAtTFdmS01rR19KUHBNMUJNSm9WWFU4RTZqU0xjelJ5SFBXQjlLTTM5LUJDOGdKbjBRWWlRU0NPOXlubmVHdHh3MjNfZnVzb1UzUl9wZXlp?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 11:50:00 GMT",
+      "discoveredAt": "2026-12-21T19:27:15.352Z",
+      "sourceName": "The Star, Kenya",
+      "discoveredVia": {
+        "query": "site:the-star.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "The Star Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_1509967994",
+      "title": "New twist: DCI holds 2 Land Cruisers for 6 months over chassis number queries - Tuko News",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNGJ3WU82alZFdUlaU0xXcGl4MmpIZHpxa3JadUFpdlhrdTJHQUQ2b3JQdnFPZVl2NV9tWDR6OTRNalRqaUVjaUx6R2ZkZUsycXZJbDExclBMWl93SEh6M29MaFc2T2Q4V3hzUk84LTlONFp0Znp4MmI2RE9kOTVRcG9NQ0FycGhLTFZLUjNqUmMwck4xdk9BckIxTTFtUQ?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 12:44:28 GMT",
+      "discoveredAt": "2026-12-21T19:27:19.271Z",
+      "sourceName": "Tuko News",
+      "discoveredVia": {
+        "query": "site:tuko.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Tuko Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
     {
       "id": "t_1488126673",
       "title": "Judges, lawyers warn of land rights gaps in Kenya’s carbon market boom - Daily Nation",
