@@ -1,6 +1,78 @@
 {
-  "generatedAt": "2026-12-22T01:51:48.896Z",
+  "generatedAt": "2026-12-22T08:26:19.078Z",
   "candidates": [
+    {
+      "id": "t_1867188642",
+      "title": "Evicted, homeless and still waiting for answers over Sh275b land deal - The Standard",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNT0lrX0tlZ09qNWtGaTFvT1hnam55VW5jcXNBdUQ3Zm5CTUM3S3lBMHViTFRhWXE1YXVnbm5ERjFhSWtHTTB4azE0Wm1meG5nTS1CcGFlc0E5YVVITFp0d3pwa3RUdHV6MXFZLWdSWlV0UjhyMGxwVl81QXdWT09mRHNBZjBtSm9JdEJYWEtLQjFQVGFvTTNmaTFtWkNyVEdlZHNZM1BZTFhpaWoxeHl6N2JkUkFoODYweE9zd2RCWkFWdnU4dTh3?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 06:00:00 GMT",
+      "discoveredAt": "2026-12-22T08:25:02.179Z",
+      "sourceName": "The Standard",
+      "discoveredVia": {
+        "query": "site:standardmedia.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Standard Digital - Land & Property",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_1551296419",
+      "title": "Adjustment options for Reality mapping drone imagery - Esri",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdGZHMmlnYzBwUlpid0tDcjJXUnJ4YmVFMURvQkFZb3N1VGlIbnRRNmJhLWs3WGVuYXBfSmtPb1lKUUVIRlNnY1BDSHFORDZwaVJlbm1uYllUdHItLU55ekFPc2ZQQlF5UVVSRDNBVVhTb1kwRXA3ZVhlampwRm1mT2pxWVBwTms2S0wtNHRXU0N5eUZxb0I5SERiYTVTS0J4UXVqQU5vUFBibjlsUndyR09fZFQ?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 14:55:59 GMT",
+      "discoveredAt": "2026-12-22T08:25:57.688Z",
+      "sourceName": "Esri",
+      "discoveredVia": {
+        "query": "site:esri.com (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "Esri",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_911249014",
+      "title": "Camden Council secures $60,000 for LiDAR program - Spatial Source",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc2MxYmphSHZ4OGtKbGhUUTlWaEtydllfbnQ5eExfWDhYbU1RNmx2YlZIQTJ1SzVHX2Vkbk9naU4wT2JHdHFCZDBUU3ZmNFctUEhGdDhKZWVLZWlkbnZmZjA2ZHBLVHRYLXI4WTRRM3ZfTDBGc01qam9RR01FamNCZWRRNlJZUk0?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 02:00:02 GMT",
+      "discoveredAt": "2026-12-22T08:26:05.150Z",
+      "sourceName": "Spatial Source",
+      "discoveredVia": {
+        "query": "Spatial Source",
+        "origin": "Spatial Source",
+        "originType": "tech_publication"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_1649403265",
+      "title": "Hobbyist-Level 3D Scanning And The Curse Of Learning Curves - Hackaday",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ2VlNTU5ZmtVaGlzemQ3RldYRGZVWFlCTWFLSzVaT2thaEhjVWg0QmJYRDBTUFdiUVU0aHNlOHNVRlFEZjlxRE51YkFybXg2Z1N0RF8xcXdxRUJGek54eUZna2VoclRSZ29ORjhsems4amFHMmJYaFl6bWdUMzdiMlN4V3FxSlFHTFVCWDNKZW9KTFhIampz?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 18:00:00 GMT",
+      "discoveredAt": "2026-12-22T08:26:16.196Z",
+      "sourceName": "Hackaday",
+      "discoveredVia": {
+        "query": "point cloud processing software",
+        "origin": "tech_watch_term",
+        "originType": "tech_watch"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
     {
       "id": "t_1682072707",
       "title": "land rights - the-star.co.ke",
