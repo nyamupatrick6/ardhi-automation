@@ -1,6 +1,114 @@
 {
-  "generatedAt": "2026-12-22T08:26:19.078Z",
+  "generatedAt": "2026-12-22T16:08:59.260Z",
   "candidates": [
+    {
+      "id": "t_1865965973",
+      "title": "Evicted and homeless: The plight of Dupoto settlers in wait for Sh275b land deal - The Standard",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZkxpdTVYZHlMWE1rS1lfd204aHpMQXJQOWI0QVZJMDh0REpwU0ttMzdvay1PZVMxLWZBdmh4djRmblNRMGZLTEVvS1BLNS1oX2YyVlJVSGdWcnc2Q2k4Sm1aQzlCV1J1bGFBNUJhT0ZNR2xsbHEtWE4zcGVDNlp1cXI5aVU2WWRqOWRTTXRBVGtZS1J0NlEyQ28yX3hkdEV0eDF6V2NkemdyS0hTcVJseFNOZlo4M3piOU9MTEhpVHVMbGI2V01BZkpYVnJzd0NRR0dqUHV3?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 12:00:50 GMT",
+      "discoveredAt": "2026-12-22T16:07:42.411Z",
+      "sourceName": "The Standard",
+      "discoveredVia": {
+        "query": "site:standardmedia.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Standard Digital - Land & Property",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_384176098",
+      "title": "Judges, lawyers warn of land rights gaps in Kenya’s carbon market boom https://t.co/aJqR3G4Vr2 - X",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90V3pJU1NBMUhsMWdEaVRGZWM2VTlFWEJaMGFPbkRlYkNLTWRJLVdrVWF5MXVjSEt4cFRyWHNtTTdZRFZmUWJfTnhUMU1FTXp0MUdENXRIc19FTUYzc0E?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 14:00:36 GMT",
+      "discoveredAt": "2026-12-22T16:07:59.301Z",
+      "sourceName": "X",
+      "discoveredVia": {
+        "query": "Kenya land (site:twitter.com OR site:x.com)",
+        "origin": "X (Twitter)",
+        "originType": "social_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_980499878",
+      "title": "Geo Week 2027 puts people at the heart of geospatial - GIM International",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNGllMHZ2dkdnQWxCREQ1bVFldk9OSlpQcTdEYnFFM0kzRGJMcjJrZTFONERoQ0JXNmRCXzVXcEp5U1c0ekdrbzRHUkFKYzQ5LXBuemVTZ0RpV1JGVU5tOC11ZTAtVm9pMzUyUm9QVkt1RDRxbzU3MmdNa3pjOWVjTHVzcU5FYmtlY3dudjljVWNnM2VSVXc?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 11:31:04 GMT",
+      "discoveredAt": "2026-12-22T16:08:40.270Z",
+      "sourceName": "GIM International",
+      "discoveredVia": {
+        "query": "GIM International",
+        "origin": "GIM International",
+        "originType": "tech_publication"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_440163372",
+      "title": "Can Gaussian splatting be trusted for geospatial applications? - GIM International",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUGxBRk4ydHMzU3F6RXdQeVcyMFJubzl5bnp0dXl6QVROajktc0ZxOHpHZXRwU1R6eHNQMTlHanV1b0hoQ0FEZXVyc21CLXFKWWk0VUR6MmRVSi1MdkpHOF9leWlyMGYwcU9uRG5LaFJvUmJuNXdpQ01GUGpVN3JLVE1TTGJqdFU2ZTRWOFpQLWlUMEpxbEJPWDlRclJ4WlZNbGxRenBn?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 14:15:35 GMT",
+      "discoveredAt": "2026-12-22T16:08:40.270Z",
+      "sourceName": "GIM International",
+      "discoveredVia": {
+        "query": "GIM International",
+        "origin": "GIM International",
+        "originType": "tech_publication"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_417647739",
+      "title": "Lidar drones help to protect Aboriginal heritage in the Blue Mountains - GIM International",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdkZ0NGw5M0l6ZjhoVFVCeTl5T3JOVDZBR1l0ZG5iOWZSRExhNkljelRHb290a1hPcXdKcm0yRmxad0dRanZNdFBGSllPVjN3VEVJcUJVTnloY0JaQVlrTC1OQ2x3NGl2UEFtQ2Z4Q0NrVjhlMUFhTnhOanlCUmY5XzhvVmhLVV8xYjhwQzk4Yy00RXVPME5KTGJ6TDhkdVBnZnZkSDlqNWpLOE9NaXc?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 13:50:20 GMT",
+      "discoveredAt": "2026-12-22T16:08:40.270Z",
+      "sourceName": "GIM International",
+      "discoveredVia": {
+        "query": "GIM International",
+        "origin": "GIM International",
+        "originType": "tech_publication"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_1999747409",
+      "title": "Wachangamwe want more recognition, employment opportunities and land - The Star, Kenya",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWUltU3NVa1E4QkFaNEFHYWFBTF9zUG5NbW93VzNwc2pBbUVUU1F2WUFhYnRNWDRLNUl1TmlNUE5ERUNfbFBBU200bTN3SmY0OWRmUXA5dzhwOXFXQmRvOEN2Z3M1aHhkUU4yUWZKcnh5UXBYeTNyaWpreGlfLWVST21yZVZsM0VrcDkxdGszbE5YcDRYM1BJdmJxX0YxaFNoWnd5Qk1wRzFZVllEWlFxYlcwN2VheFJScDdqRQ?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 07:00:00 GMT",
+      "discoveredAt": "2026-12-22T16:07:43.312Z",
+      "sourceName": "The Star, Kenya",
+      "discoveredVia": {
+        "query": "site:the-star.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "The Star Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
     {
       "id": "t_1867188642",
       "title": "Evicted, homeless and still waiting for answers over Sh275b land deal - The Standard",
