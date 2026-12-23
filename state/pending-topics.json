@@ -1,6 +1,33 @@
 {
-  "generatedAt": "2026-12-23T08:16:47.665Z",
+  "generatedAt": "2026-12-23T15:51:28.030Z",
   "candidates": [
+    {
+      "id": "t_764916869",
+      "title": "Privatisation plan for Kilifi, Kwale & Lamu beaches raises red flags over public land grab - HapaKenya -",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUDdOM3FGYVdsYm5zaWFScUJMUW5yV1JkampjaDhJeGF4M2x1aExrVVZQM212WDQ2ZmZzSXJ1SUxVVzNVRXF2Szlxa19xUWV3OEtERUxPOHlqbnJzYldPYnJ5RWtmUEFwdEZfbkx3dmU5VjlUMG9sR1d6RWZySlJOd0xacHY0bnA0WUtna0lNRHNSeTJ2MDc1WGNEQllTd1ROVno3UlFGZ3NNVnQzMTUwVGlPLU9CaGRBUGVpRWV3?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 09:04:26 GMT",
+      "discoveredAt": "2026-12-23T15:50:36.400Z",
+      "sourceName": "HapaKenya -",
+      "discoveredVia": {
+        "query": "land grabbing Kenya",
+        "origin": "evergreen_watch_term",
+        "originType": "evergreen"
+      },
+      "category": "land_news",
+      "backlogMatches": [
+        {
+          "seriesPartId": 7,
+          "seriesPartTitle": "Public land grabs (riparian/road reserves)",
+          "matchedKeywords": [
+            "land grab"
+          ],
+          "weight": 1
+        }
+      ],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 2
+    },
     {
       "id": "t_530491442",
       "title": "SERVIR-South Asia wins the Geospatial Excellence Award - ICIMOD - International Centre for Integrated Mountain Development",
