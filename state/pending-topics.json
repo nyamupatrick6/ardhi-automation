@@ -1,6 +1,42 @@
 {
-  "generatedAt": "2026-12-23T01:44:14.893Z",
+  "generatedAt": "2026-12-23T08:16:47.665Z",
   "candidates": [
+    {
+      "id": "t_530491442",
+      "title": "SERVIR-South Asia wins the Geospatial Excellence Award - ICIMOD - International Centre for Integrated Mountain Development",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQVVudDRXZGZnTy1sVWxPUmcxWkR3S1AyMU9ZRldIYm83SEhJVDN2NUYtU25JMEFzUWNaZF9rMG9abjlUbkdOazlmdlI4VkFDWlZtemZDQXl6TDQyUFpKeXlOUkx4Z1NRXzlEeFJza1VxZ1JUNHdfS0tqWFhRSTVMT0Rpa1V2T3pTRllxdjFoLWRYMGR4?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 05:06:43 GMT",
+      "discoveredAt": "2026-12-23T08:16:30.353Z",
+      "sourceName": "ICIMOD - International Centre for Integrated Mountain Development",
+      "discoveredVia": {
+        "query": "Geospatial World",
+        "origin": "Geospatial World",
+        "originType": "tech_publication"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_1609151071",
+      "title": "Coast’s endless struggle for titles - Daily Nation",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQY2JfYy1qOFFrdWJwQUJZaG5vazVjeS1JNEZfSkZid0JTV2ZxQ2k2dW9NMmh3M1ItTllMNlVwUkFpaGoyODZPUzNDeWwtZU1tRThnS3dRdEZ5LUthdUNSMEFidVBOTVRZYTF6N0RPXzY1UVR5VzJvM05hV0xTNGt0bUhvRGFkbGkx?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 14:17:05 GMT",
+      "discoveredAt": "2026-12-23T08:15:31.699Z",
+      "sourceName": "Daily Nation",
+      "discoveredVia": {
+        "query": "site:nation.africa (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Daily Nation - Land & Property",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
     {
       "id": "t_1430659755",
       "title": "Former Lands boss's Sh6b estate faces depletion as heirs squabble - The Standard",
