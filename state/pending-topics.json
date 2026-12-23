@@ -1,6 +1,24 @@
 {
-  "generatedAt": "2026-12-22T21:32:29.075Z",
+  "generatedAt": "2026-12-23T01:44:14.893Z",
   "candidates": [
+    {
+      "id": "t_1430659755",
+      "title": "Former Lands boss's Sh6b estate faces depletion as heirs squabble - The Standard",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcWl0UW45NGlBM3hWbnBneGlfTTlTXzRWRGJFbUdvYVN4RlA4cHpheFZpcXZUNndxbVcwckdhY1E2TnRKWlJ5SmxHbUtrWEsxR05MdTJIb0pJTDdwWXdsXzFXd0k3YkgyVDJyanJpaDF5aUpKZWNMLTJhcVlvTjRkazl3VDhoYUtvNE9NTHJOVGI2WktYVy1zcGF2SmZOWFZrZkdkZGFhVHRrMzVTYW5GMGVmZEY3X2RTelI3a3B2Vml0WmhTQl9Rc3BhTUR4dw?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 21:00:00 GMT",
+      "discoveredAt": "2026-12-23T01:42:56.740Z",
+      "sourceName": "The Standard",
+      "discoveredVia": {
+        "query": "site:standardmedia.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Standard Digital - Land & Property",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
     {
       "id": "t_1865965973",
       "title": "Evicted and homeless: The plight of Dupoto settlers in wait for Sh275b land deal - The Standard",
