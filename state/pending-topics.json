@@ -1,6 +1,24 @@
 {
-  "generatedAt": "2026-12-23T15:51:28.030Z",
+  "generatedAt": "2026-12-23T21:02:17.596Z",
   "candidates": [
+    {
+      "id": "t_2028188961",
+      "title": "Kisimenyi residents appeal to Ruto to resolve decades-long ancestral land dispute - YouTube",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BQkxRdURaVXgxamQzTGEtcVF2SXZTN29BU0h1Q1k5VEk2bVBoT2ZVdkxuU3prdVRpTGhkVG15MFJRdnR4LTdnMTgxV21hQVpVOVNwU0tR?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 10:27:10 GMT",
+      "discoveredAt": "2026-12-23T21:01:18.102Z",
+      "sourceName": "YouTube",
+      "discoveredVia": {
+        "query": "Kenya land site:youtube.com",
+        "origin": "YouTube",
+        "originType": "social_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
     {
       "id": "t_764916869",
       "title": "Privatisation plan for Kilifi, Kwale & Lamu beaches raises red flags over public land grab - HapaKenya -",
