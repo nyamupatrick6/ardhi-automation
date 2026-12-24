@@ -1,6 +1,24 @@
 {
-  "generatedAt": "2026-12-24T15:23:14.760Z",
+  "generatedAt": "2026-12-24T20:51:07.908Z",
   "candidates": [
+    {
+      "id": "t_2134267650",
+      "title": "Esri Expands Gaussian Splats Across the ArcGIS Platform - Esri",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOc2tKN0J4ay13T2NXd0NLd1NpV2NhSlpUWE00QkJUYlJKYzZSOUJocEJLYklHT1oxblljMnBpVEVEbFVhWFZ6R0VsSFVHdWZGc1hoRHBKYWtidE05MU96NXFGNFFlTXhLLW5QVHFvVGpKQU9RTE5NWVhsZmlOay1kWWN1T1hIYVB4cURBSjhTb2VIaHRUZDRBSmdlNENHS3NHUVBhb0tybEgzT1ZOd3RabnVCYzI5ak9SSFlJdDBhQ1ZyOWpaaXI1Tl9rVWdOUQ?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 19:04:46 GMT",
+      "discoveredAt": "2026-12-24T20:50:46.360Z",
+      "sourceName": "Esri",
+      "discoveredVia": {
+        "query": "site:esri.com (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "Esri",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
     {
       "id": "t_1029198722",
       "title": "Coast’s endless struggle for titles Land question has been shaped by historical dispossession, colonial policies, and ineffective post-independence administration https://t.co/uVqJ4jh30x - X",
