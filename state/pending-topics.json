@@ -1,6 +1,24 @@
 {
-  "generatedAt": "2026-12-23T21:02:17.596Z",
+  "generatedAt": "2026-12-24T01:32:54.416Z",
   "candidates": [
+    {
+      "id": "t_868750304",
+      "title": "Thailand changes travel rules: 8 categories of foreigners exempt from new fee - Tuko News",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOXzNvVGZTUHl6X0pDaXd4NzFtWENGWjNwdXBuVXNncVJOUjVIVWtGQmpnNGpfMk44Y1dic3ltbE8yOTZmMDZoOUhRek5jUjFkOG93Qkk0ZEc3WVZYS0l4ekV5dFFwWFVBOHJ3ZUZUc2lWWGZQdWlPWlBMd1ZJWlJ6TWIwTEVBQU9Pd2Y0dERxV3gzQ1VwTnFYV28zVzdBT3RVOHVmcS1pY3pSUkk?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 18:50:23 GMT",
+      "discoveredAt": "2026-12-24T01:31:44.918Z",
+      "sourceName": "Tuko News",
+      "discoveredVia": {
+        "query": "site:tuko.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Tuko Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
     {
       "id": "t_2028188961",
       "title": "Kisimenyi residents appeal to Ruto to resolve decades-long ancestral land dispute - YouTube",
