@@ -1,6 +1,78 @@
 {
-  "generatedAt": "2026-12-24T07:51:56.590Z",
+  "generatedAt": "2026-12-24T15:23:14.760Z",
   "candidates": [
+    {
+      "id": "t_1029198722",
+      "title": "Coast’s endless struggle for titles Land question has been shaped by historical dispossession, colonial policies, and ineffective post-independence administration https://t.co/uVqJ4jh30x - X",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBLRklaNjgzcmhUWXBCUVJTTkxTVFQ1bGsyeXVPSkd6el9oT2N5ajlMRF9USmVDN2taLURubzdtY09nekE3dGVRTFE1OEV0ZndBQ29FMFVubmk4RHRVOFE?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 17:15:36 GMT",
+      "discoveredAt": "2026-12-24T15:22:15.590Z",
+      "sourceName": "X",
+      "discoveredVia": {
+        "query": "Kenya land (site:twitter.com OR site:x.com)",
+        "origin": "X (Twitter)",
+        "originType": "social_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_470670588",
+      "title": "The ‘mbuzi and discount’ economy: Are festive plot offers bankable bargains? - Daily Nation",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNnNmVjY2b1RIdVNVVUI0aFlDejc4aDB2ei0yLXZMcUFSOFIxN282YWJFM1ltQXFZNkFvR3YxSTNMY0ZzNFg3SXBOak9mSEY5b2FLOTV2VWVfd01xcXh3OGkzQkd0QVdOZEY5eGVrOGZHdVVJSWo1ZWo0NlAzRkhENTRfaHRPdlRYQ1c1TnhLUzVaTTNCdW96T0JFSEtNTVZfM1pHUmRXV2NuTUYxbjQzbE1CUnV1LWNaY2xr?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 03:00:00 GMT",
+      "discoveredAt": "2026-12-24T15:21:57.646Z",
+      "sourceName": "Daily Nation",
+      "discoveredVia": {
+        "query": "site:nation.africa (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Daily Nation - Land & Property",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_1907243265",
+      "title": "Land stalls Vision 2030 resort cities dream - www.standardmedia.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOU3kzQU5WakV3aXdYWlpCcWRZRnZNU3k3ZnZ2cnBKeWMtUXpibkJHc1Bld3lzaEtwUTBIVWg4WVFLdHg2Rm1RbmR5Yk1DMmF3ZGVOVGZXS2JBQTVFOGU4b2h2VUpDQVE5N2RBOVktVTJEWTF2QnRmNEwwemtjQW11NDA0MU9vS1JCX00yN1V1SFdRaXE3dzlKODBKdWduR0tLNWh2ZzZB?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 07:00:00 GMT",
+      "discoveredAt": "2026-12-24T15:21:58.591Z",
+      "sourceName": "www.standardmedia.co.ke",
+      "discoveredVia": {
+        "query": "site:standardmedia.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Standard Digital - Land & Property",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_509228679",
+      "title": "Eastern Equatoria has allocated land to the South Sudan Revenue Authority for a dry port at Nadapal on the Kenya border, with parking, storage and cargo clearance. SSRA says work should start in 2027. Source: Eye Radio #SouthSudan #Kenya - X",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBySjZhVzNtWjJOTXBtUEl4UUtVb0l1MF9YYzZUMXZ3ZWg3UXJzWVBBQmV5WTI1N0JaaG1kNlJ5cXZtR0oyTFczMU5DRXE5cmFLYTBaaUVRRGlKaThZZXlaY05VWGc?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 01:55:01 GMT",
+      "discoveredAt": "2026-12-24T15:22:15.590Z",
+      "sourceName": "X",
+      "discoveredVia": {
+        "query": "Kenya land (site:twitter.com OR site:x.com)",
+        "origin": "X (Twitter)",
+        "originType": "social_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
     {
       "id": "t_1275319833",
       "title": "Land stalls Vision 2030 resort cities dream - The Standard",
