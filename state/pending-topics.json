@@ -1,6 +1,42 @@
 {
-  "generatedAt": "2026-12-25T15:27:29.795Z",
+  "generatedAt": "2026-12-25T20:51:24.636Z",
   "candidates": [
+    {
+      "id": "t_169262286",
+      "title": "Kipsigis, Talai clans fight for land compensation 60 years on - standardmedia.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQR3RxR0x5MUtENlVWR3ZkOTVOY0hKTlRqQkF4UXBrbE9Kc0ZOVUtTSWRnakM3SXFNSmdxSnhjcmItV1VUWGRhVzhPSzRQSDYwSm5XQ2hXa2pyS01sbU83LU1RVV84MEJzU3lmTWpMWDlZMk5ucmFnUUEwOTJoblJKdmJVeGVTV0pTcHljWkNhQUVhMU1WQm5abHY3Qk9OX1EwWVJyM3RwRXUtMXNJM3V1bElSa3pHOG82QkdTSUN6OE9DT0tf?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 12:20:28 GMT",
+      "discoveredAt": "2026-12-25T20:50:10.959Z",
+      "sourceName": "standardmedia.co.ke",
+      "discoveredVia": {
+        "query": "site:standardmedia.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Standard Digital - Land & Property",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_1753631008",
+      "title": "Big Car Treatment is a real thing, and Land Cruiser Prado sits at the helm. Let me know your BCT experiences 🫠 - TikTok",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBZYkF6UHQ2eHROTzRMejJ5MlNUU0dySk1KU0RNQkxiOEFVZnhNNjg1WWt6cVZlNVIyUWdTY0NhVmhGdFcyZG9BdFFlT3lLQVVmdXFUUVVpUWQ5X1NmcTRDNFpZX21idXUza0ZyZFpR?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 17:05:47 GMT",
+      "discoveredAt": "2026-12-25T20:50:29.192Z",
+      "sourceName": "TikTok",
+      "discoveredVia": {
+        "query": "Kenya land site:tiktok.com",
+        "origin": "TikTok",
+        "originType": "social_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
     {
       "id": "t_707598398",
       "title": "Bangladesh ex-PM Hasina to return home via land border on Monday: party - The Standard",
