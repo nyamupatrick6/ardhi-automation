@@ -1,6 +1,60 @@
 {
-  "generatedAt": "2026-12-26T00:52:33.773Z",
+  "generatedAt": "2026-12-26T06:58:26.894Z",
   "candidates": [
+    {
+      "id": "t_2144402319",
+      "title": "Decoding SatNet: How Trimble reverse-engineered China’s LEO GNSS signals - positioningservices.trimble.com",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTnFFOXpjYTNMUzdmVnVlZGxMZ0NCaEFNVkVqbUwweDBSR1JZQV8xeTAxMUJqN1oxbGZqdHp5QUEwRVowT2tiN1RlcWkzaXQtRi1DVWFnb0N6cUFtdmNsc0hOOTVrLWhjTVU0QlFDaUx1MDZpemE0YzctVk02TVdsanRSMUlMR05KNDVOa0NrS01iaWNwcFA2c290WHk1QU5LLThFY0dsekVpZEpLaGJiMW11OHVoekc2UFN3OElzUkpEX25PbzFfSXdzMWxkcklt?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 21:26:51 GMT",
+      "discoveredAt": "2026-12-26T06:57:57.103Z",
+      "sourceName": "positioningservices.trimble.com",
+      "discoveredVia": {
+        "query": "site:trimble.com (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "Trimble",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_955253763",
+      "title": "How job scammers fleeced Nyamira parents of land and millions - Daily Nation",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYV82c2tid0xFSnR1UE5LaXM2bVZ4RnM5bS0tZFdoMmtQekplUGRNNjcxVmdGVTNMaDZnVlNqQjlubGRGSE0zbDFkejdZN3RLa195UXNtMmNmSldCZjBiVU0zMGZVanNYSjZDdVJLYlM4ZHdXSVdvankxVU9XUXJXRXMxN2dDTHZ3V0lFWGdQQnUwNXN6TlFEdkl0dDQwSnl1elZvSjJ0VVBrTW5WVUJwUQ?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 03:00:00 GMT",
+      "discoveredAt": "2026-12-26T06:57:10.756Z",
+      "sourceName": "Daily Nation",
+      "discoveredVia": {
+        "query": "site:nation.africa (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Daily Nation - Land & Property",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_828557099",
+      "title": "Court of Appeal affirms Green Park Estate not on riparian land - standardmedia.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNUZ2MGlRbDV5QkY0S3phX0E2cGJOSXN1WVl2TnBwS0RHV2RBdkhXcUZzNUNqZ1lRWDNMczVNU2l3YlJoVjJXLUVGWEVZcW4yM0MxbmJub0Z0cUJGMHl4WDVSUUpsZXhFd1VIcWtXTlZVbnRrVW1GbjZrYzQzS3V3VnRXLXNnMktDNVJ3QnRtQTNRTzFzSVZqNjVBTHUyY0hlQUpnWDRfc2tETXpPWkNlTEpjeDV0T1lyU2VKbk14aVN5UVhSWkJkUmRjQQ?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 13:08:14 GMT",
+      "discoveredAt": "2026-12-26T06:57:11.665Z",
+      "sourceName": "standardmedia.co.ke",
+      "discoveredVia": {
+        "query": "site:standardmedia.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Standard Digital - Land & Property",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
     {
       "id": "t_169262286",
       "title": "Kipsigis, Talai clans fight for land compensation 60 years on - standardmedia.co.ke",
