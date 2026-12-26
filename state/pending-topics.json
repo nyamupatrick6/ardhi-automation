@@ -1,6 +1,24 @@
 {
-  "generatedAt": "2026-12-26T13:59:42.392Z",
+  "generatedAt": "2026-12-26T18:43:04.793Z",
   "candidates": [
+    {
+      "id": "t_1939255656",
+      "title": "Introducing the ArcGIS Agentic Developer Toolkit: Livestream recap - Esri",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcUdGV1Y5SThmUktPYVd1VXNLVHdwOFIweHFpTWZRcHNYdHJKTm95TnRBcnJTQ3BKTEg1SllIZ1dGc1FMZC13WUtNUVJTM09SaEFiWndKdFhSaDl1RkM5RDdwNWprOWh2Y3lxckhrbUlSU2psWlJMRDZkdWxaaW1OczJOVzJ6eW1YZnE2d3IydVBKZWwxdHlmQm1KU2FQLUxGVHBqNGFEOXJUc2R2SUVLZGdaQ0ZYTV9lUjFEN3FIM0dQVmhNWWF3Qw?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 20:19:47 GMT",
+      "discoveredAt": "2026-12-26T18:42:43.230Z",
+      "sourceName": "Esri",
+      "discoveredVia": {
+        "query": "site:esri.com (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "Esri",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
     {
       "id": "t_196155653",
       "title": "UK-Based Kenyan Successfully Buys Land in Ruiru-Kamakis. We surprised her by picking her at the airport and delivered her title deed. To invest in Ruiru-Kamakis, call @@JohnMugo via 0745 333 312. #testimonials #plotsforsaleinkamakis #landforsaleinka - TikTok",
