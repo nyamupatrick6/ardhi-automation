@@ -1,6 +1,24 @@
 {
-  "generatedAt": "2026-12-26T18:43:04.793Z",
+  "generatedAt": "2026-12-26T22:37:46.660Z",
   "candidates": [
+    {
+      "id": "t_12238852",
+      "title": "Zimbabwe should press on with fair land reform - Britain - www.the-star.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNHgzTWZyZUpKVGxTeENfaE9zZDhtX2s4ZXFtVmpCM2FmRnpHYUpjaGxkYWt0RWpIVHZIU1ViMXRydHlzX1REY0NIWG5OZTlUTXFiZkhPdjdYRUhiM0NpT0VoeHVHdVBpRWNJUll3ZXJHNExJclU4NXBtMzR0aEp6Wmg5WDlTZVRPemtaRHlfcUZ4dzVpSVZhMnhWcUU2QlN1VDh2eg?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 16:41:00 GMT",
+      "discoveredAt": "2026-12-26T22:36:29.302Z",
+      "sourceName": "www.the-star.co.ke",
+      "discoveredVia": {
+        "query": "site:the-star.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "The Star Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
     {
       "id": "t_1939255656",
       "title": "Introducing the ArcGIS Agentic Developer Toolkit: Livestream recap - Esri",
