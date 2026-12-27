@@ -1,6 +1,24 @@
 {
-  "generatedAt": "2026-12-27T20:00:15.042Z",
+  "generatedAt": "2026-12-27T23:38:11.933Z",
   "candidates": [
+    {
+      "id": "t_866507284",
+      "title": "Land and Property Diary [part 1] - YouTube",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55bmFjS0pscmxoRHVyNFNQYjE4ZDB5MXVqNENzOFBMMEZEYUZaNy1iR1VFZm55Tkl3RmZfb0xhR0loU25MUFZKaktIeDFIQWJPRGw5QTVB?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 16:09:01 GMT",
+      "discoveredAt": "2026-12-27T23:37:14.626Z",
+      "sourceName": "YouTube",
+      "discoveredVia": {
+        "query": "Kenya land site:youtube.com",
+        "origin": "YouTube",
+        "originType": "social_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
     {
       "id": "t_743740109",
       "title": "Kashani Residents Protest Over 917-Acre Land Dispute, Appeal to Ruto for Title Deeds - YouTube",
