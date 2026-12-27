@@ -1,6 +1,42 @@
 {
-  "generatedAt": "2026-12-26T22:37:46.660Z",
+  "generatedAt": "2026-12-27T01:54:43.783Z",
   "candidates": [
+    {
+      "id": "t_1811297166",
+      "title": "Senator’s stalls demolished for taking railway land - www.the-star.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOY0pwa0ZkQndpUkZkRWN1azhiUThId19qVktXcEdRbXNGN0F2T0tvUUlUbEhncGVHS2tGdHcyRXEtRngxNkZtY1NNQS14WXlpeF9ubTlrMG1GdW5NaS1teXVwMk43dTZSQ3EwbFlyb2FWeGVNb3c3Ri1veXlOVXRtMkVsZzYxWHBkeWUzdXg5bVdVOUU4Um8tdVZ4LWZFTnc5dnZMMzJn?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 21:44:32 GMT",
+      "discoveredAt": "2026-12-27T01:53:26.565Z",
+      "sourceName": "www.the-star.co.ke",
+      "discoveredVia": {
+        "query": "site:the-star.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "The Star Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_1539995311",
+      "title": "Chief bars church from building orphanage on Lang’ata land - the-star.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZWk1S2xyLUVuZTlob2NqeXE4TXdkdTVZUXBlYnNXN0xWVmFnY0ZLNVU1VWs0SUN1c0wyR1dqZGpORW91Q28ybzhvM0NmcG84OEhyWWZfdEV4ZnpwMTNXWWRaRlRhWnVIZjdpQ2F6aFpUS1llT25CRXpTVUlGS2JxMG8yODZwYlZQcktSdFdQOUFBLUpvWG5jQzdjMjJYOEowSXNwVm00RF91U01VTTE2Uld4dG5McnNqRGc?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 16:54:15 GMT",
+      "discoveredAt": "2026-12-27T01:53:26.565Z",
+      "sourceName": "the-star.co.ke",
+      "discoveredVia": {
+        "query": "site:the-star.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "The Star Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
     {
       "id": "t_12238852",
       "title": "Zimbabwe should press on with fair land reform - Britain - www.the-star.co.ke",
