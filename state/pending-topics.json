@@ -1,6 +1,42 @@
 {
-  "generatedAt": "2026-12-27T23:38:11.933Z",
+  "generatedAt": "2026-12-28T03:17:48.953Z",
   "candidates": [
+    {
+      "id": "t_1926332836",
+      "title": "NLC balancing act over landowners’ rights and president’s mega projects - Daily Nation",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONi1qT053bkJWRjlUU1JZNjNDcWRvUE1LdzhXeTdub0FzX01aSlJOU0dzeXFmZ3loZEV0OVppUFpwaXhMLVpvU0sxSVZWLVM0Y2treThpUVRDbUs4d1RVUjlxbFQ3ckZOdmVyQkluMEQzTlNsOUZUeDJIekFzTXdBTkU5NjZXT1BpXy03Z21HSXNPX2tZR0VrM1hLRkMzelFWRTg3YTAyb0t2OUxIMlpn?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 03:00:00 GMT",
+      "discoveredAt": "2026-12-28T03:16:26.010Z",
+      "sourceName": "Daily Nation",
+      "discoveredVia": {
+        "query": "National Land Commission (NLC) Kenya",
+        "origin": "National Land Commission (NLC)",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_156915204",
+      "title": "The land bill hanging over Ruto’s mega projects https://t.co/AG1VAmyGKY - X",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9OdEtKcUVESi1uQ1BOVlVaVnhnRU5HUTdXcGJNT09ieEp1X1ltTVMzc1hYZ0JtYzdUamEybUlWREFyNHVHMUtwZVJoTVZJNWFuY0hXcW52TXVHSjB0T1E?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 12:30:00 GMT",
+      "discoveredAt": "2026-12-28T03:16:48.791Z",
+      "sourceName": "X",
+      "discoveredVia": {
+        "query": "Kenya land (site:twitter.com OR site:x.com)",
+        "origin": "X (Twitter)",
+        "originType": "social_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
     {
       "id": "t_866507284",
       "title": "Land and Property Diary [part 1] - YouTube",
