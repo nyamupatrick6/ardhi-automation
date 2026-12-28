@@ -1,6 +1,107 @@
 {
-  "generatedAt": "2026-12-28T11:51:20.425Z",
+  "generatedAt": "2026-12-28T21:57:29.545Z",
   "candidates": [
+    {
+      "id": "t_1786314305",
+      "title": "NLC raises alarm over high rate of public land grabbing in Busia - standardmedia.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNN2dlaFJzU2Ntc2lkVFFjNGpRU2ZVVkJjWDB2ZmdPUTNRNUNxbGRpY3hkam8wVmhzVG5kVElGNTdsbU4wQmxqZUNKVmxXZ2tyLVhfdGxCbnpLV28xWXIyV3g0RHBYR0lNZGpHTnFVTEpOaS05ZFByMkFwNHRnLVoxSDJUNnBYeTlBTXY1Q2NrdV82d0JPelFEY3lKSmlQZGdVenJrNzRGTDVJMGNCOERvWF81dTdfODVsTUpaZzNXRFlsdHVQQ1lJ?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 06:58:19 GMT",
+      "discoveredAt": "2026-12-28T21:56:11.525Z",
+      "sourceName": "standardmedia.co.ke",
+      "discoveredVia": {
+        "query": "site:standardmedia.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Standard Digital - Land & Property",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [
+        {
+          "seriesPartId": 7,
+          "seriesPartTitle": "Public land grabs (riparian/road reserves)",
+          "matchedKeywords": [
+            "public land grabbing",
+            "land grab",
+            "land grabbing"
+          ],
+          "weight": 3
+        }
+      ],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 4
+    },
+    {
+      "id": "t_1085561092",
+      "title": "𝐉𝐮𝐧𝐝𝐚 𝐬𝐪𝐮𝐚𝐭𝐭𝐞𝐫𝐬 𝐬𝐞𝐞𝐤 𝐬𝐭𝐚𝐭𝐞 𝐚𝐜𝐭𝐢𝐨𝐧 𝐭𝐨 𝐬𝐞𝐜𝐮𝐫𝐞 𝐥𝐚𝐧𝐝\n\nMore than 1,000 families living on a 32.2-acre parcel of land in Junda, Kisauni Sub-County, have appealed to President William Ruto to fast-track their settlement, saying they have endured more than 50 years of uncertainty over ownership.\n\nThe residents of Plot No. 222/Junda/Kasarani want the government to use part of the Sh5 billion allocated to the Coast region in the 2026/2027 financial year budget to complete the land buyout and facilitate issuance of title deeds.\n\nThey said they had been left out of the National Titling Programme.\n\nAli Juma, chairman of the Junda Kasarani Community-Based Organisation (CBO), said more than 1,000 families occupying about 600 houses had lived on the land for over five decades as squatters.\n\n“We have endured challenges for many years over this land with the landowners. We had protracted legal cases and in 2014, the court ruled that we should vacate within 30 days,” Juma said.\n\nHe said the residents lat - Facebook",
+      "link": "https://news.google.com/rss/articles/CBMiuAZBVV95cUxPX1JFSTBYRFkxNGtxNTBzT2lCQVlvY2E1Z2JSOU5RT0RMVEYtQ211OVd3V3dxNENua1VFY3BVWWJNbHI0VWJaUHNBbzY2UXFaNEJlSnJwX05uclRkcXdKb1JZVEhyVVB5VHJxMklVbV9ZSWthVmJkWjgwaWloRHp4cnhieFZJVlZCZzBJM05STVA3b2VuclRJakZDNll4SDV3a0Q5WUVRS0RNd0tTNExLMm5zaHVsZFN3eDl1Y0dpZVpLN0Q1bEF0R1BWRk5WMmg3ZVFlN3FYcUZtOG85OTY1aXVTUzJkOFc5Wk8ydnN5NmZqUWpSWHVNdGNQTHFpUkRkUmVBUm1BaFh3MHdzTDlsVEJMN1pPU0JSV0hIUnBlZ1JUV0g3SzY0a1VFTnVsb2JjWmNMVHpBcWFvMnNPMGpXY0NUSGsxOFg0eUNseXhadnNRd2NYWmpsQzVpaFdhbVFRczJ6aThvM3RFNmtwaGtSeExidWI0MmlJanhTOWJzQVBKVDNDcDhqb2dpWEtURnA0UW9Eck80S1NvYjI2V3lMdERMQVljWVlqdzFrejJKNk9kRTN5QXpVYnRMajdBVldMRUZIb2hlLTBjTGhnMGdYU3ZVdzRxV1N4ekc5YjlFaVJobFVnNGNaMlRzcEd3T005VTBhcU1HV2Y5S05fQkpScHd2eGtMX3I4azY3SHZrcE9WNWV4bHdvRWpNeS1Lb01ESjVPV2FDMkZZRWhlUnFyWDIybFYxQ2t6akFubkV3TXlBT1N0dlpQbVdpNmlTN0Q0LVVnRVNyMzFCamJUeTBicUw0Zk44SmlWQzFlSXQ4bDhxUlBlS25wS18tTW12SWRuTnE2ek1FWEhHOGVjRWVIaHlaVWNtdlAyVkd6UTdxNFFkSEJtYnFhVk1MN1hRNldaYzhmcEloYkdraFBEeUVQUEZRdTFMVGVfOGVjbEJvUjhJM2tWRmhBX3o0al8td1h5ZXFDRUJzRGxEbXY0c2YxMjkwbFZlUXl6YUNkeW0zYThQdEkwdzVhQXlBNkRacmttaU53UmdNWEszVmJ1bXdEa0U4a21ud3czZzlTQU1lSmotVzZoN1k3dQ?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 16:44:56 GMT",
+      "discoveredAt": "2026-12-28T21:56:05.416Z",
+      "sourceName": "Facebook",
+      "discoveredVia": {
+        "query": "National Land Commission (NLC) Kenya",
+        "origin": "National Land Commission (NLC)",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_628938367",
+      "title": "Junda squatters seek state action to secure land - KBC Digital",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5WLUNZUHJFX0czUHlmS0dlMkdYelZ3bDFVNzhkRFBMdUI5bkdmUGFrc2dIYlctQ3RJbnRDeElGNmlTMGRNU3VTVTlmaU5jLVZTelRwOEs2ejhNMHhac3ptS3d1UVBUUUZCZHI1ZElQM2JzbGMzOFVCNnRRNA?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 11:22:11 GMT",
+      "discoveredAt": "2026-12-28T21:56:17.922Z",
+      "sourceName": "KBC Digital",
+      "discoveredVia": {
+        "query": "site:kbc.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "KBC Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_2142979182",
+      "title": "Best of 2026: Applying geospatial AI to solve global problems - Spatial Source",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM1J6UzFLdUp3NGN1dEo3TG54LWJ1TWJreDhlSUtSWk5fYUh2UUszSnlyQ1JlVnBIVy1TWXJMSEJqakc2TkU3cThXTmh4Rl90NnVXclByNDNIMVdONlhpQ0YwX0txX2Z4Q2J3UXVQdTVJYmloS1pEREQwYk1FdWowSDRDcS03QUhHTlc0TkhzRjVURm9reWlrbHJR?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 13:39:33 GMT",
+      "discoveredAt": "2026-12-28T21:57:15.180Z",
+      "sourceName": "Spatial Source",
+      "discoveredVia": {
+        "query": "Spatial Source",
+        "origin": "Spatial Source",
+        "originType": "tech_publication"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_2097181641",
+      "title": "Things to Check Before Buying Land in Kenya A land site visit helps you make an informed investment decision and avoid costly mistakes. Looking for land in Kamakis, Ruiru, Juja ? Book a FREE site visit @Jecinter Wangari via 0717 88 00 88 #FanakaRealEst - TikTok",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBDQWdOVkRvQWxGYlFKMXZyVjN1MVJIVmpGTUV1WXBYSzdaZzZ0SVNfNXRZSzdqcTFTYThXbTdIRjBpbHgwQS1UdWlnckNFdGs5TkstbzExOE5NODdIQlEtTDdJQkFWTDZiTXl0dmFmQ3dsbXp0?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 08:42:47 GMT",
+      "discoveredAt": "2026-12-28T21:56:31.078Z",
+      "sourceName": "TikTok",
+      "discoveredVia": {
+        "query": "Kenya land site:tiktok.com",
+        "origin": "TikTok",
+        "originType": "social_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
     {
       "id": "t_88734942",
       "title": "Man, 30, dies after alleged assault by cousin in Busia land dispute - The Star, Kenya",
