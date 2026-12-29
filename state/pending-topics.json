@@ -1,6 +1,42 @@
 {
-  "generatedAt": "2026-12-29T12:43:43.001Z",
+  "generatedAt": "2026-12-29T20:37:42.227Z",
   "candidates": [
+    {
+      "id": "t_1586169031",
+      "title": "Supreme Court stops eviction of billionaire Peter Munga's school from Del Monte land - The Standard",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMVREbDJCSGdJMnZVQkdfUWoyVXJzcVVHVld5eU53NlhYSUJzeXZPeEZVeVdKamtkUk16QkUzZF9rZzQ4STdXakdNM2F2RXBJcW5wZGgtQ3UzRWtWSlRUaXJuM1A4VURZSGpvX3RGa0lZZG5uaVI2bndDM0JOUjVsd2d3a2NGbE9vdjFQMWIwVTFtc0x3QmN3SjVrSlByYkpKSmZIYXVZZHlJZkk5NWZ0SngyNHhuYmRXemdVankxLVZ2Ry0zeFY3R0c1b3Y3bjVY?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 17:58:52 GMT",
+      "discoveredAt": "2026-12-29T20:36:24.913Z",
+      "sourceName": "The Standard",
+      "discoveredVia": {
+        "query": "site:standardmedia.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Standard Digital - Land & Property",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_758889238",
+      "title": "Best of 2026: Connecting geospatial innovation to real-world impact - Spatial Source",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY3FQcHBaXzNlQWcyLVd6ZVJoOFdfM1VIZk1OYzZVLXlNcEJYdGdZNFJ2alBDZ0E5cDV0bm9rT2hUcmhjTDYxZTRTc1FENVpqYzhBaFlfTnZGNUd6eHRnQVQ1ZlgyVmYxMGhJQW1SM1l5bVNZOXZzcVMwTEpyUFREN2pONEVYS3ZaUU9DUUJxdllFdW9OZEdCT1Y4bWxXeXVMaHc?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 13:50:03 GMT",
+      "discoveredAt": "2026-12-29T20:37:28.802Z",
+      "sourceName": "Spatial Source",
+      "discoveredVia": {
+        "query": "Spatial Source",
+        "origin": "Spatial Source",
+        "originType": "tech_publication"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
     {
       "id": "t_1482630204",
       "title": "Relief as Narok County settles land compensation for ECDE centres - Education News",
