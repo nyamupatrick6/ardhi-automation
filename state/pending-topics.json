@@ -1,6 +1,42 @@
 {
-  "generatedAt": "2026-12-29T04:08:58.657Z",
+  "generatedAt": "2026-12-29T12:43:43.001Z",
   "candidates": [
+    {
+      "id": "t_1482630204",
+      "title": "Relief as Narok County settles land compensation for ECDE centres - Education News",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTzg0cWJ5YzY1bTFnMW1WWFdKQlhNeUVqVW9FQ1hSc0ExazhSNWNseGtGSnVxcFJrYzBIZXF5VnZtNURQTFJhV1FUT2VFX1QtRzQ0V3FXYk54MnpWcEc3NGU2ZVQxVTdKWjRraDJmM3VBbmJOWEJBaGVHRHR0Q0J5STd4UnNMQ01pVmwxajhwS09xb1JOYkFob1dUYUt6WTQ?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 16:35:08 GMT",
+      "discoveredAt": "2026-12-29T12:42:58.389Z",
+      "sourceName": "Education News",
+      "discoveredVia": {
+        "query": "land compensation Kenya",
+        "origin": "general_land_watch_term",
+        "originType": "general_land"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": true,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_750424079",
+      "title": "Putin admits 'responsibility' for missile entering Finland - Citizen Digital",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPREs1ckIycUxWalhHaTQyM1lzVy0yR2RMSEN2UGl3dlZZYXN5UHhEa3hId240NDd0NmU5X0ttcS1KVHk2WXVaTTBCajN2MFpMOXVjbGZZOFpkbUxFZ2FCOVpfQWRsbEJUSTZ4Ykp4THFFOXZaQ0duYUZzTjVTLXlJcUVzUVRGUUJyU0hva0xubEdVQ0NSZThxZlFuem0?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 08:00:00 GMT",
+      "discoveredAt": "2026-12-29T12:42:27.530Z",
+      "sourceName": "Citizen Digital",
+      "discoveredVia": {
+        "query": "site:citizen.digital (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Citizen Digital Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
     {
       "id": "t_662012637",
       "title": "InnoPhase IoT Launches Very Small GNSS-Enabled Wi-Fi 7 Connected MCU - GPS World",
