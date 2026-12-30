@@ -1,6 +1,42 @@
 {
-  "generatedAt": "2026-12-30T16:30:11.679Z",
+  "generatedAt": "2026-12-30T22:27:42.796Z",
   "candidates": [
+    {
+      "id": "t_1394564639",
+      "title": "The Supreme Court has temporarily stopped the eviction of Pioneer International Schools, associated with billionaire Peter Munga, from a 75-acre parcel of land in Thika owned by Del Monte Kenya Limited. A five-judge bench suspended the decision of the Co - X",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9YaU5nN3AzdU1NcmlIWHRVZy0zczh1d0NpLVBJdkxqY3NEWXVFc1JIZFRpVFlRbW9kTVo1SzBmVzNGNmlvc3NZTDU5WDRZUlNEcW9ENGhVVElyMXAzaV9GelE4dw?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 10:07:18 GMT",
+      "discoveredAt": "2026-12-30T22:26:45.536Z",
+      "sourceName": "X",
+      "discoveredVia": {
+        "query": "Kenya land (site:twitter.com OR site:x.com)",
+        "origin": "X (Twitter)",
+        "originType": "social_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_1387529458",
+      "title": "Kenya Supreme Court Halts Pioneer School Eviction From Del Monte Land: 11 outlets compared - NewsCord",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWDFPbWRKeGNZZmhvMXNpYl95SHh4YmxGN2tSNjh3VmFpbWxuektKQW8yNFdieGlEdnZNNHpoZm1QX1NaMDM1TGhzWWtmXzdwaDJqREJtcnVLd1N2VjIxdW84WlNHdk5EUm1HWVpHNEJBdFItMC11SmViVEFqX2VQVkM4RFVNUncwWVd5X3A1aDQybVpVUlhVTHZLUXV4LS00R1R4U3IzQi1wRzAzazQ1bjA3Ti1STzlfVC1uRmp2N0xabzI1Unk1TFdaZ3pZU2MySi12NjhZR1F6OGs?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 20:26:21 GMT",
+      "discoveredAt": "2026-12-30T22:26:59.150Z",
+      "sourceName": "NewsCord",
+      "discoveredVia": {
+        "query": "eviction Kenya land",
+        "origin": "general_land_watch_term",
+        "originType": "general_land"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": true,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
     {
       "id": "t_677111616",
       "title": "Tycoon Peter Munga vs Del Monte: Supreme Court saves top school from Thika land eviction - Daily Nation",
