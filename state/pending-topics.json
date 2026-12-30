@@ -1,6 +1,42 @@
 {
-  "generatedAt": "2026-12-30T01:35:42.737Z",
+  "generatedAt": "2026-12-30T08:36:50.660Z",
   "candidates": [
+    {
+      "id": "t_729194726",
+      "title": "Why Supreme Court saved Murang'a's Pioneer International Girls School from eviction - The Standard",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNeTlVOXNhdjlpUHh0OG5XZ04yZkZjTTd1YkUwRWI2cXM5WVBWdHd0YXp6UnNxOFdfQnBDWGN2N0ZBSUI2N2JXbS14cElyeHFLbnZsRWRzeV9pa212OTl5clNvZC1wN29INXVLdHlva0Y1V1U1dVRQdXp2bzZsaVZWbmxMZWVWZklKMW9hWnlXVVgxMklpbkp2ejZpQWFDNmxvb01yenNoclNaQWFLajBzb1B4WXJpNDFXd2dIdlZ4UXJucVNvLUd5UDhUNThsVThzai1qUU41U3NMUQ?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 07:10:00 GMT",
+      "discoveredAt": "2026-12-30T08:35:36.424Z",
+      "sourceName": "The Standard",
+      "discoveredVia": {
+        "query": "site:standardmedia.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Standard Digital - Land & Property",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_1149109360",
+      "title": "Supreme Court stops eviction of Pioneer Girls School by Del Monte - The Star, Kenya",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYnBKLXFFa0UtWEFTMVJsRGdBMWViOG1UNTM4RFh0Z243SThacFRCQzRrSUNUMU5lYW1aTm94QXR1N1hEaUNQd3c5OUFfanJwcFFSTm9DQVZFa3VGQ1Q2ZE9XbXBFdm1LaHowdUFvaWE0SWxHeUJwcUNySUVhWW5uOVdMaGRpZkdET1k1eTVsNUl3U29tblA5MUJSX3kxZzk0MGpJaDVXamMtUVBz?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 07:00:00 GMT",
+      "discoveredAt": "2026-12-30T08:35:37.358Z",
+      "sourceName": "The Star, Kenya",
+      "discoveredVia": {
+        "query": "site:the-star.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "The Star Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
     {
       "id": "t_1586169031",
       "title": "Supreme Court stops eviction of billionaire Peter Munga's school from Del Monte land - The Standard",
