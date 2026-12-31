@@ -1,6 +1,42 @@
 {
-  "generatedAt": "2026-12-30T22:27:42.796Z",
+  "generatedAt": "2026-12-31T03:02:48.773Z",
   "candidates": [
+    {
+      "id": "t_1591034389",
+      "title": "Sifuna Challenges Ruto to Public Debate, Accuses President of Land-Grabbing - YouTube",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0aE5MTVlXQTM1UEdScGVERDFaZzRIQjBvdHdGcGxvMlZzaTNNekkwVm1hNXFXR1RLdV9XY0ROaUx2aWNIR0hNdW9oU2Vma0R0N3ZydlZ3?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 18:30:51 GMT",
+      "discoveredAt": "2026-12-31T03:01:50.034Z",
+      "sourceName": "YouTube",
+      "discoveredVia": {
+        "query": "Kenya land site:youtube.com",
+        "origin": "YouTube",
+        "originType": "social_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_1368358089",
+      "title": "Supreme Court temporarily stops eviction of Pioneer Girls School in Murang'a - Citizen Digital",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNnQ1VUotRkNCNGEwOGc3ZDhxLVdVRkRqTXRTdENVMXllc0hrTW1EQlY1MHZfaWhwT3ltS0NHV0s4Q0RneWw5aW5BNGNSQTI3SXJoakhKWEdfb0hmeDhfVGdyU0RiMGk3dU5uUUNvaUFMdkIyM2xCM0xtVXBOYW5EUDMwMTZJcFhqdWdyQkQxNkJaZTc4c1VHaHpaQlJxbDEtSWlUUGhPUUdrbXJTenJ5WG44WW9oZw?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 07:30:00 GMT",
+      "discoveredAt": "2026-12-31T03:01:33.470Z",
+      "sourceName": "Citizen Digital",
+      "discoveredVia": {
+        "query": "site:citizen.digital (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Citizen Digital Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
     {
       "id": "t_1394564639",
       "title": "The Supreme Court has temporarily stopped the eviction of Pioneer International Schools, associated with billionaire Peter Munga, from a 75-acre parcel of land in Thika owned by Del Monte Kenya Limited. A five-judge bench suspended the decision of the Co - X",
