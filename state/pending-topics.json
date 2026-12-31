@@ -1,6 +1,60 @@
 {
-  "generatedAt": "2026-12-31T03:02:48.773Z",
+  "generatedAt": "2026-12-31T11:11:20.654Z",
   "candidates": [
+    {
+      "id": "t_314925661",
+      "title": "Tragedy as man kills son with panga over land dispute in Nakuru - The Star, Kenya",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTXdQRVhlN1FpY19tWVdhOEtOTjhIN29yZ3Y1YjFaU3Nid2NUMGJuVkpwbTFJMzNwWHlUenFrZkJsb3ZHNVVTaVZyTUlaVEJJYk9qYm96VEs3dVdyZENqWGc2ekFQaTJsOEpOblJ0c1BheEZVa0FDTnpGUUxuczNScDVfOFludllMaERHV0Rab0RYSi1DWTNFZmI2ZVp6RGdYX1FiLW91RVlSUQ?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 07:00:00 GMT",
+      "discoveredAt": "2026-12-31T11:10:04.909Z",
+      "sourceName": "The Star, Kenya",
+      "discoveredVia": {
+        "query": "site:the-star.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "The Star Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_245222349",
+      "title": "\"I’m grateful\": Kenyan professor lands top job to lead Africa's green growth - Tuko News",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRzdmMkI4M05KeG9sLTFzZEF5dVczUTYtemh3ZkFSZFRwQkNzUVdmb19aQ1VBWW5DTlJFNzkzWWpTcFhraHNhaWVlRzhoT19rNG55czFoUnZUSkdxUk5xc2JZbmtXdy1aMng5TjZyUFgtenFxQXNHZkIzRWVvRXFvSmlERWpaTkRnQUlsU253endZTTdVOVBWenYyS0JPRDZHc2JBODBFRQ?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 10:09:57 GMT",
+      "discoveredAt": "2026-12-31T11:10:08.706Z",
+      "sourceName": "Tuko News",
+      "discoveredVia": {
+        "query": "site:tuko.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Tuko Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": true,
+      "score": 1
+    },
+    {
+      "id": "t_1780648923",
+      "title": "Nigerian billionaire Dangote’s ambitious refinery plan in Kenya faces land rights test - Mongabay",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTlYzOVVaRlU3THZCNFZoclkxeElkY2JkczRBdXFQM3RvNW8xOHdMaU1XR0x2M0J3TFdxYThUY2dXc2ktbDFkLURNMkY3UjlJLXh5S1YtZ3dFTDlwYXE5cjVnbEhMYldVbmNwWFJsYm9kTGRMVTR1MXZSTElLa3RjUGg4dzlkMC1kZ3RVZ3lqbTgyQ1lhRFF2ajVHZFp3eHo3cE1Lam02ZkoyUTNqd2JMS1ZPcWp2REZlMmZLM9IBwgFBVV95cUxOanhjd1lXcURjeTNTWWlUSkFyeW5BX2htcmpZaWpnbnAwc0kzaHNVUWZ4bFJxbkJqY3pXMVZYSGM0WWFDODhid2h1T3RJT3h5cnU0TXZuSktwT1ZnUkVfZFhRcFhVSFcyR0dIZk9hZ3ZkZm1oQnFxN09GbjlrRmJBSGxBSmg1NGliU184Z3dXX0FZcGNmXzk4ZkprOGNpdzUtM2ZoZ2JUS3RwUXdOU1JaUllzWnNzRHpDNmkxQjRrZm11dw?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 09:27:29 GMT",
+      "discoveredAt": "2026-12-31T11:10:36.652Z",
+      "sourceName": "Mongabay",
+      "discoveredVia": {
+        "query": "land compensation Kenya",
+        "origin": "general_land_watch_term",
+        "originType": "general_land"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": true,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
     {
       "id": "t_1591034389",
       "title": "Sifuna Challenges Ruto to Public Debate, Accuses President of Land-Grabbing - YouTube",
