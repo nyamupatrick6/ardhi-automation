@@ -1,6 +1,42 @@
 {
-  "generatedAt": "2026-12-31T11:11:20.654Z",
+  "generatedAt": "2026-12-31T18:52:39.488Z",
   "candidates": [
+    {
+      "id": "t_1526062648",
+      "title": "Plugins from abhishek-GIS - QGIS Plugins",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBCd2NmNmpPTW5jT0ZNQmZvYnltdzF1cGh6ZzNqbHBqSkt4SGtwaEJmVXNldDBDS2JHTGZ1ZEtXbHdaRy14elNHbVU1Mk9vMUtad0phV3RfUWRmb3hwN0NuMVR5MGg3TXM?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 05:37:27 GMT",
+      "discoveredAt": "2026-12-31T18:52:19.473Z",
+      "sourceName": "QGIS Plugins",
+      "discoveredVia": {
+        "query": "site:qgis.org (GNSS OR RTK OR survey OR surveying OR drone OR UAV OR LiDAR OR \"total station\" OR GIS OR mapping OR geospatial OR photogrammetry)",
+        "origin": "QGIS",
+        "originType": "tech_manufacturer"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
+    {
+      "id": "t_1132815992",
+      "title": "Portland loses Sh506m claim in murram fight with Nairobi Expressway contractors - Business Daily",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOU93aEdOQjkxUGZGdmRKYTJKTFJFSmhVeVdjQUpKdVJ6YUJQd0tOVUNaODRVRmlMWDVaSnFlMUtJSUVQS19jeVhNUVo3QnVJdWRLMmxpV0hJNFc5dUxXVFNNVklKcnI5LTNnNDUteDV2cWNyN0ZYN1pmelUwc2drWlVCbDFEUEV2NUdfVFlNS245TC1KS2tmY0tsR0hYN1NDaVhNVERYVGVDVDJnSmh3Nmp1NHpNRUdCV3RteXJHMXNldw?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 14:00:00 GMT",
+      "discoveredAt": "2026-12-31T18:51:25.955Z",
+      "sourceName": "Business Daily",
+      "discoveredVia": {
+        "query": "site:businessdailyafrica.com (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Business Daily Africa",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
     {
       "id": "t_314925661",
       "title": "Tragedy as man kills son with panga over land dispute in Nakuru - The Star, Kenya",
