@@ -1,6 +1,24 @@
 {
-  "generatedAt": "2026-12-31T18:52:39.488Z",
+  "generatedAt": "2026-12-31T23:59:25.788Z",
   "candidates": [
+    {
+      "id": "t_717456199",
+      "title": "At least 37 flights set to take off in 2027 and land in 2026 - Citizen Digital",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOVFxV09mQkRoY1RKUlpwN2tlemJObEJWU0tLSnp6a0pXNGFsZlh4U2lfTVg2d1pjUkJ4bmptMGZudk9zbzk2UHpWWU5PVGJmdjRXLWk0M3cyenNjRktoYjFUbEN0OUJxMUY5ZU9yY0R6dEtFdUdfeV9rRmN6dVJPejI5N1Z0Q1BnQXJVaUp4VmJXYWlUSVA4a0tkTkl4RzhTWHc?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 11:33:43 GMT",
+      "discoveredAt": "2026-12-31T23:58:09.146Z",
+      "sourceName": "Citizen Digital",
+      "discoveredVia": {
+        "query": "site:citizen.digital (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Citizen Digital Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
     {
       "id": "t_1526062648",
       "title": "Plugins from abhishek-GIS - QGIS Plugins",
