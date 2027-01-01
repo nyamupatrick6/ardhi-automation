@@ -1,6 +1,24 @@
 {
-  "generatedAt": "2026-12-31T23:59:25.788Z",
+  "generatedAt": "2027-01-01T05:58:52.642Z",
   "candidates": [
+    {
+      "id": "t_456725079",
+      "title": "JAVAD GNSS Launches Compact Receiver for High-Dynamic Contested Environments - GPS World",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSks2RUhEU185b1VIMjdqLUdJZWtOVEtPSnZab3ctY3o5MFdfQVZGWTk4dDk4YndJMWhQZTVVbWpvX2ZXYTlidjloUkZ0VXlWUW9COE5iMVlHUUhfSUx5LVd2d3JIZnV1dy05b1pnTC1CTk5VblIwNkxhT2ZwRGFvZVZlLXRMd0ZmdURfZkFIWU0wa2hnZk5pLVpJYjIxYmdRNU9JRA?oc=5",
+      "pubDate": "Fri, 01 Jan 2027 01:15:08 GMT",
+      "discoveredAt": "2027-01-01T05:58:35.201Z",
+      "sourceName": "GPS World",
+      "discoveredVia": {
+        "query": "GPS World",
+        "origin": "GPS World",
+        "originType": "tech_publication"
+      },
+      "category": "surveying_tech",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 1
+    },
     {
       "id": "t_717456199",
       "title": "At least 37 flights set to take off in 2027 and land in 2026 - Citizen Digital",
