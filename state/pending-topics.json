@@ -1,6 +1,42 @@
 {
-  "generatedAt": "2027-01-01T05:58:52.642Z",
+  "generatedAt": "2027-01-01T14:41:54.570Z",
   "candidates": [
+    {
+      "id": "t_583859593",
+      "title": "Gold rush puts Ramula families at crossroads over ancestral land - The Star, Kenya",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYzlWVHZNRXlIWmdHTXRZY1IwTHlBX3E4QnlORFNnd29XTmMxLU43bG9BV3Rkc2FIRHV5eTg3WVdoNHhEcTB5VWlhT292VW0yN1gtblI1bllhUnFJMlhHZjVpWkdGOXU2QjlvajN1Q1YxMWdIeUZsdGZLeTZTNDkwSGVtbUx3ZjZQZjZBbmgySzhlOEhtSDdYcEd1bFE3OFIxWTBWZEVuR25VOTg?oc=5",
+      "pubDate": "Fri, 01 Jan 2027 11:00:00 GMT",
+      "discoveredAt": "2027-01-01T14:40:37.315Z",
+      "sourceName": "The Star, Kenya",
+      "discoveredVia": {
+        "query": "site:the-star.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "The Star Kenya",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
+    {
+      "id": "t_313949607",
+      "title": "Benni McCarthy Lands New Job Weeks After Harambee Stars Exit - Kenyans.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQY3JxTEQ5d1ZXYmhMRHBGbDNmYWlPZ3MyVDJYR2RGZXEyMnlmeVFMLVNVUTBIbUhhNnVROUJ6b0plZzUzUHpCTmd0SDhiS1V2Q2U3X2lGTmdtR0RmQXdSbTZsOVV3d09aQWEyaTd1SlZoR2NhU0xsWktMYjlRS0tQYW9JR1pra0R3TUFzSWpHSWQ2ZUo3bThhenRWcDJId2xs?oc=5",
+      "pubDate": "Fri, 01 Jan 2027 08:53:07 GMT",
+      "discoveredAt": "2027-01-01T14:40:40.095Z",
+      "sourceName": "Kenyans.co.ke",
+      "discoveredVia": {
+        "query": "site:kenyans.co.ke (land OR \"title deed\" OR Ardhisasa OR NLC OR \"land fraud\" OR \"land dispute\" OR eviction OR \"land grab\" OR surveyor OR \"compulsory acquisition\" OR \"land compensation\")",
+        "origin": "Kenyans.co.ke",
+        "originType": "official_platform"
+      },
+      "category": "land_news",
+      "backlogMatches": [],
+      "isGeneralLandStory": false,
+      "hasLandConflictSignal": false,
+      "score": 0
+    },
     {
       "id": "t_456725079",
       "title": "JAVAD GNSS Launches Compact Receiver for High-Dynamic Contested Environments - GPS World",
